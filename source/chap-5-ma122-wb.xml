@@ -12,13 +12,13 @@
 <!-- their respective owners.                                              -->
 <!-- **********************************************************************-->
 <chapter xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="C-5">
-  <title>Evaluating Integrals</title>
+  <title>Evaluating and Using Integrals</title>
   <xi:include href="./sec-5-1-antid-graphs-wb.xml"/>
   <xi:include href="./sec-5-2-FTC2-wb.xml"/>
   <!--<xi:include href="./sec-5-3-substitution-wb.xml"/>-->
   <!--<xi:include href="./sec-5-4-parts-wb.xml"/>-->
   <!--<xi:include href="./sec-5-5-other-opt-wb.xml"/>-->
   <xi:include href="./sec-5-6-num-int-wb.xml"/>
-  <!-- MA 122: area and arc length (section 6.1 of the original) closes this chapter -->
-  <xi:include href="./sec-6-1-area-wb.xml"/>
+  <!-- MA 122: area (from section 6.1 of the original) closes this chapter -->
+  <xi:include href="./sec-6-1-area-ma122-wb.xml"/>
 </chapter>
