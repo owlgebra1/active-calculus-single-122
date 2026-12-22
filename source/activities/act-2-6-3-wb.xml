@@ -1,0 +1,165 @@
+<!-- **********************************************************************-->
+<!-- Copyright 2012-2019                                                   -->
+<!-- Matthew Boelkins                                                      -->
+<!--                                                                       -->
+<!-- This file is part of Active Calculus.                                 -->
+<!--                                                                       -->
+<!-- Permission is granted to copy, distribute and/or modify this document -->
+<!-- under the terms of the Creative Commons BY-SA license.  The work      -->
+<!-- may be used for free by any party so long as attribution is given to  -->
+<!-- the author(s), the work and its derivatives are used in the spirit of -->
+<!-- "share and share alike".  All trademarks are the registered marks of  -->
+<!-- their respective owners.                                              -->
+<!-- **********************************************************************-->
+<worksheet label="ws-act-2-6-3">
+   
+    <activity xml:id="act-2-6-3" workspace="5cm">
+      <introduction>
+        <p>
+      Determine the derivative of each of the following functions.
+
+      </p>
+      </introduction>
+      <task workspace="4.5cm" xml:id="act-2-6-3-task-0">
+        <statement>
+          <p>
+            <m>\displaystyle f(x) = x^3 \log_2(x) + e^x \ln(x)</m>
+          </p>
+        </statement>
+        <hint>
+          <p>
+            Use the sum rule followed by the product rule on each term in the sum.
+          </p>
+        </hint>
+        <answer>
+          <p>
+            <m>f'(x) = \left[x^3 \cdot \frac{1}{x \ln(2)} + \log_2(x) \cdot 3x^2 \right] + \left[e^x \cdot \frac{1}{x} + \ln(x) \cdot e^x\right]</m>.
+          </p>
+        </answer>
+        <solution>
+          <p>
+            By the sum rule followed by two applications of the product rule,
+            <md><mrow>f'(x) =\mathstrut \amp  \frac{d}{dx}[x^3 \log_2(x)] + \frac{d}{dx}[e^x \ln(x)]</mrow><mrow>=\mathstrut \amp  \left[x^3 \cdot \frac{1}{x \ln(2)} + \log_2(x) \cdot 3x^2 \right] + \left[e^x \cdot \frac{1}{x} + \ln(x) \cdot e^x\right]</mrow></md>
+          </p>
+        </solution>
+      </task>
+      <task workspace="4.5cm" xml:id="act-2-6-3-task-1">
+        <statement>
+          <p>
+            <m>\displaystyle p(t) = 2^{t\ln(t)}</m>
+          </p>
+        </statement>
+        <hint>
+          <p>
+            Use the chain rule first.
+            What rule is needed to differentiate <m>t\ln(t)</m>?
+          </p>
+        </hint>
+        <answer>
+          <p>
+            <m>p'(t) = 2^{t\ln(t)} \ln(2) \left[t \cdot \frac{1}{t} + \ln(t) \cdot 1\right]</m>.
+          </p>
+        </answer>
+        <solution>
+          <p>
+            Using the chain rule followed by the product rule,
+            <md><mrow>p'(t) =\mathstrut \amp  2^{t\ln(t)} \ln(2) \frac{d}{dt}[t\ln(t)]</mrow><mrow>=\mathstrut \amp  2^{t\ln(t)} \ln(2) \left[t \cdot \frac{1}{t} + \ln(t) \cdot 1\right]</mrow></md>
+          </p>
+        </solution>
+      </task>
+      <task workspace="4.5cm" xml:id="act-2-6-3-task-2">
+        <statement>
+          <p>
+            <m>\displaystyle h(z) = (\ln(5z) + \log_3(4-z))^{27}</m>
+          </p>
+        </statement>
+        <hint>
+          <p>
+            Note that the chain rule is needed to differentiate <m>\log_3(4-z)</m>.
+          </p>
+        </hint>
+        <answer>
+          <p>
+            <m>h'(z) = 27(\ln(5z) + \log_3(4-z))^{26} \left[\frac{1}{5z} \cdot 5 + \frac{1}{(4-z)\ln(3)} \cdot (-1) \right]</m>.
+          </p>
+        </answer>
+        <solution>
+          <p>
+            Applying the chain rule twice,
+            <md><mrow>h'(z) =\mathstrut \amp  27(\ln(5z) + \log_3(4-z))^{26} \frac{d}{dz}[\ln(5z) + \log_3(4-z)]</mrow><mrow>=\mathstrut \amp  27(\ln(5z) + \log_3(4-z))^{26} \left[\frac{1}{5z} \cdot \frac{d}{dz}[5z] + \frac{1}{(4-z)\ln(3)} \cdot \frac{d}{dz}[4-z] \right]</mrow><mrow>=\mathstrut \amp  27(\ln(5z) + \log_3(4-z))^{26} \left[\frac{1}{5z} \cdot 5 + \frac{1}{(4-z)\ln(3)} \cdot (-1) \right]</mrow></md>
+          </p>
+        </solution>
+      </task>
+      <task workspace="4.5cm" xml:id="act-2-6-3-task-3">
+        <statement>
+          <p>
+            <m>\displaystyle s(y) = \ln\left(e^{y^2}\right)</m>
+          </p>
+        </statement>
+        <hint>
+          <p>
+            You can use the fact that <m>\ln(x)</m> and <m>e^x</m> are inverse functions to simplify the function first.
+          </p>
+        </hint>
+        <answer>
+          <p>
+            <m>s'(y) = 2y</m>.
+          </p>
+        </answer>
+        <solution>
+          <p>
+            Because the natural logarithm and the natural exponential function are inverses,
+            <m>\ln\left(e^{y^2}\right) = y^2</m>.
+            As such, <m>s'(y) = 2y</m>.
+          </p>
+        </solution>
+      </task>
+      <task workspace="5cm" xml:id="act-2-6-3-task-4">
+        <statement>
+          <p>
+            <m>\displaystyle m(v) = \ln\left((\ln(v))^2+1\right)</m>
+          </p>
+        </statement>
+        <hint>
+          <p>
+            Use the chain rule twice.
+          </p>
+        </hint>
+        <answer>
+          <p>
+            <m>m'(v) = \frac{1}{(\ln(v))^2+1} \cdot \left[ 2\ln(v) \cdot \frac{1}{v} \right]</m>.
+          </p>
+        </answer>
+        <solution>
+          <p>
+            By two applications of the chain rule, we have
+            <md><mrow>m'(v) =\mathstrut \amp  \frac{1}{(\ln(v))^2+1} \cdot \frac{d}{dv} \left[ (\ln(v))^2 + 1 \right]</mrow><mrow>=\mathstrut \amp  \frac{1}{(\ln(v))^2+1} \cdot \left[ 2\ln(v) \cdot \frac{1}{v} \right]</mrow></md>
+          </p>
+        </solution>
+      </task>
+      <task workspace="5cm" xml:id="act-2-6-3-task-5">
+        <statement>
+          <p>
+            <m>\displaystyle g(w) = \sqrt{ \frac{\ln(w)}{1+w^2} }</m>
+          </p>
+        </statement>
+        <hint>
+          <p>
+            Think about the overall structure of this function.
+          </p>
+        </hint>
+        <answer>
+          <p>
+            <m>g'(w) = \frac{1}{2\sqrt{\frac{\ln(w)}{1+w^2}}} \cdot \left[ \frac{(1+w^2) \frac{1}{w} - \ln(w) \cdot 2w}{(1+w^2)^2} \right]</m>.
+          </p>
+        </answer>
+        <solution>
+          <p>
+            By the chain rule followed by the quotient rule,
+            <md><mrow>g'(w) =\mathstrut \amp  \frac{1}{2\sqrt{\frac{\ln(w)}{1+w^2}}} \cdot \frac{d}{dw} \left[ \frac{\ln(w)}{1+w^2} \right]</mrow><mrow>=\mathstrut \amp  \frac{1}{2\sqrt{\frac{\ln(w)}{1+w^2}}} \cdot \left[ \frac{(1+w^2) \frac{1}{w} - \ln(w) \cdot 2w}{(1+w^2)^2} \right]</mrow></md>
+          </p>
+        </solution>
+      </task>
+    </activity>
+   
+</worksheet>

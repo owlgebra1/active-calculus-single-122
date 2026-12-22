@@ -1,0 +1,183 @@
+<!-- **********************************************************************-->
+<!-- Copyright 2012-2019                                                   -->
+<!-- Matthew Boelkins                                                      -->
+<!--                                                                       -->
+<!-- This file is part of Active Calculus.                                 -->
+<!--                                                                       -->
+<!-- Permission is granted to copy, distribute and/or modify this document -->
+<!-- under the terms of the Creative Commons BY-SA license.  The work      -->
+<!-- may be used for free by any party so long as attribution is given to  -->
+<!-- the author(s), the work and its derivatives are used in the spirit of -->
+<!-- "share and share alike".  All trademarks are the registered marks of  -->
+<!-- their respective owners.                                              -->
+<!-- **********************************************************************-->
+<worksheet label="ws-act-2-6-2">
+   
+    <activity xml:id="act-2-6-2" workspace="3cm">
+      <introduction>
+        <p>
+      The following prompts in this activity will lead you to develop the derivative of the base-<m>a</m> logarithm function, <m>\log_a(x)</m>,
+      where <m>a</m> is a positive constant and <m>a \ne 1</m>.
+
+      </p>
+      </introduction>
+      <task workspace="2cm" xml:id="act-2-6-2-task-0">
+        <statement>
+          <p>
+            Let <m>r(x) = \log_a(x)</m>.
+            Use the relationship between the base-<m>a</m> logarithm and the exponential function <m>a^x</m> to rewrite this equation using only the exponential function.
+          </p>
+        </statement>
+        <hint>
+          <p>
+            Recall that for any function and its inverse,
+            writing <m>y = f^{-1}(x)</m> is equivalent to writing <m>f(y) = x</m>.
+          </p>
+        </hint>
+        <answer>
+          <p>
+            <m>a^{r(x)} = x</m>.
+          </p>
+        </answer>
+        <solution>
+          <p>
+            Since <m>r(x) = \log_a(x)</m>,
+            it is equivalent to write <m>a^{r(x)} = x</m>.
+          </p>
+        </solution>
+      </task>
+      <task workspace="5cm" xml:id="act-2-6-2-task-1">
+        <statement>
+          <p>
+            Differentiate both sides of the equation you found in (a).
+            Solve the resulting equation for <m>r'(x)</m>,
+            writing <m>r'(x)</m> in terms of <m>a</m> and <m>r(x)</m>.
+          </p>
+        </statement>
+        <hint>
+          <p>
+            Apply the chain rule to differentiate <m>a^{r(x)}</m>.
+          </p>
+        </hint>
+        <answer>
+          <p>
+            <m>r'(x) = \frac{1}{a^{r(x)} \ln(a)}</m>.
+          </p>
+        </answer>
+        <solution>
+          <p>
+            Differentiating,
+            we have <m>\frac{d}{dx}[a^{r(x)}] = \frac{d}{dx}[x]</m>, so
+            <me>
+            a^{r(x)} \ln(a) \, r'(x) = 1
+            </me>,
+            and thus
+            <me>
+            r'(x) = \frac{1}{a^{r(x)} \ln(a)}
+            </me>.
+          </p>
+        </solution>
+      </task>
+      <task workspace="3cm" xml:id="act-2-6-2-task-2">
+        <statement>
+          <p>
+            Use your equation from (a) to update your expression for <m>r'(x)</m> so that it only involves the constant <m>a</m> and the independent variable <m>x</m>.
+          </p>
+        </statement>
+        <hint>
+          <p>
+            What is a simpler way to write <m>a^{r(x)}</m>?
+          </p>
+        </hint>
+        <answer>
+          <p>
+            <m>r'(x) = \frac{1}{x \ln(a)}</m>.
+          </p>
+        </answer>
+        <solution>
+          <p>
+            Since <m>a^{r(x)} = x</m>,
+            we now have that <m>r'(x) = \frac{1}{x \ln(a)}</m>.
+          </p>
+        </solution>
+      </task>
+      <task workspace="4cm" xml:id="act-2-6-2-task-3">
+        <statement>
+          <p>
+            What does your result in (c) say when <m>a = e</m>?
+            How does this compare with the derivative of <m>\ln(x)</m> that you already know?
+          </p>
+        </statement>
+        <hint>
+          <p>
+            What is the value of <m>\ln(e)</m>?
+          </p>
+        </hint>
+        <answer>
+          <p>
+            It says <m>\frac{d}{dx}[\ln(x)] = \frac{1}{x}</m>, which agrees with the known rule.
+          </p>
+        </answer>
+        <solution>
+          <p>
+            When <m>a = e</m>, <m>\log_e(x) = \ln(x)</m> and <m>\ln(e) = 1</m>, so
+            <me>
+            r'(x) = \frac{1}{x \ln(e)} = \frac{1}{x}
+            </me>.
+            This is exactly the familiar derivative of the natural logarithm.
+          </p>
+        </solution>
+      </task>
+      <task workspace="4cm" xml:id="act-2-6-2-task-4">
+        <statement>
+          <p>
+            The change of base formula says that <m>\log_a(x) = \frac{\ln(x)}{\ln(a)}</m>.
+            Differentiate the right side of this equation to confirm your result in (c).
+          </p>
+        </statement>
+        <hint>
+          <p>
+            Note that <m>\frac{1}{\ln(a)}</m> is a constant.
+          </p>
+        </hint>
+        <answer>
+          <p>
+            <m>\frac{d}{dx}\left[\frac{\ln(x)}{\ln(a)}\right] = \frac{1}{\ln(a)} \cdot \frac{1}{x}</m>, which agrees with (c).
+          </p>
+        </answer>
+        <solution>
+          <p>
+            Because <m>\frac{1}{\ln(a)}</m> is constant, the constant multiple rule tells us
+            <me>
+            \frac{d}{dx}\left[ \frac{1}{\ln(a)} \cdot \ln(x) \right] = \frac{1}{\ln(a)} \cdot \frac{1}{x} = \frac{1}{x \ln(a)}
+            </me>,
+            which is the same result we found in (c).
+          </p>
+        </solution>
+      </task>
+      <task workspace="3cm" xml:id="act-2-6-2-task-5">
+        <statement>
+          <p>
+            Determine the exact slope of the tangent line to the curve <m>y = \log_2(x)</m> at the point where <m>x = 8</m>.
+          </p>
+        </statement>
+        <hint>
+          <p>
+            Use your rule from (c) with <m>a = 2</m>.
+          </p>
+        </hint>
+        <answer>
+          <p>
+            <m>\frac{1}{8\ln(2)} \approx 0.1803</m>.
+          </p>
+        </answer>
+        <solution>
+          <p>
+            With <m>a = 2</m>, we have <m>\frac{d}{dx}[\log_2(x)] = \frac{1}{x \ln(2)}</m>,
+            so the slope of the tangent line at <m>x = 8</m> is <m>\frac{1}{8\ln(2)} \approx 0.1803</m>.
+          </p>
+        </solution>
+      </task>
+    </activity>
+   
+</worksheet>

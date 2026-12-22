@@ -15,6 +15,6 @@
   <title>The Second Fundamental Theorem of Calculus</title>
     <xi:include href="./previews/PA-5-2.xml"/>
     <xi:include href="./activities/act-5-2-1.xml"/>
-    <xi:include href="./activities/act-5-2-2.xml"/>
-    <xi:include href="./activities/act-5-2-3.xml"/>
+    <xi:include href="./activities/act-5-2-2-wb.xml"/>
+    <xi:include href="./activities/act-5-2-3-wb.xml"/>
 </section>

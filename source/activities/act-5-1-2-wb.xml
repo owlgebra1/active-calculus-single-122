@@ -1,0 +1,168 @@
+<!-- **********************************************************************-->
+<!-- Copyright 2012-2025                                                   -->
+<!-- Matthew Boelkins                                                      -->
+<!--                                                                       -->
+<!-- This file is part of Active Calculus.                                 -->
+<!--                                                                       -->
+<!-- Permission is granted to copy, distribute and/or modify this document -->
+<!-- under the terms of the Creative Commons BY-SA license.  The work      -->
+<!-- may be used for free by any party so long as attribution is given to  -->
+<!-- the author(s), the work and its derivatives are used in the spirit of -->
+<!-- "share and share alike".  All trademarks are the registered marks of  -->
+<!-- their respective owners.                                              -->
+<!-- **********************************************************************-->
+<worksheet label="ws-act-5-1-2">
+   
+    <activity xml:id="act-5-1-2" workspace="8cm">
+      <introduction>
+        <p>
+          For each of the following functions,
+          sketch an accurate graph of the continuous antiderivative that satisfies the given initial condition. In addition, sketch the graph of two additional antiderivatives of the given function, and state the corresponding initial conditions that each of them satisfy.
+          <!-- If possible, find an algebraic formula for the antiderivative that satisfies the initial condition. -->
+        </p>
+      </introduction>
+      <task workspace="9cm" xml:id="act-5-1-2-task-0">
+        <statement>
+          <p>
+            original function:
+            <m>g(x) = \left| x \right| - 1</m>; initial condition:
+            <m>G(-1) = 0</m>; interval for sketch: <m>[-2,2]</m></p>
+        </statement>
+        <hint/>
+        <answer>
+          <image width="50%" source="images/5_1_act_2_soln_a1"><description>
+            <p>
+              This image shows three possible antiderivatives of <m>g(x)</m> on the interval <m>[-2,2]</m>.
+            </p>
+            <p>  
+              The first, <m>G(x)</m>, looks like two quadratic functions joined together at <m>x = 0</m>: one that's concave down on the left, and another that's concave up on the right.  Three important points on the graph of <m>G(x)</m> are <m>G(-1) = 0</m>, <m>G(0) = -\frac12</m>, and <m>G(1) = -1</m>.
+            </p>
+            <p>
+              The other two antiderivatives, <m>H(x)</m> and <m>F(x)</m>, are vertical shifts of <m>G(x)</m>.  <m>H(x)</m> satisfies <m>H(-2)=0</m> and <m>F(x)</m> satisfies <m>F(-2)=2</m>.
+            </p>
+          </description></image>
+        </answer>
+        <solution>
+          <p>
+            A possible antiderivative <m>G</m> that satisfies
+            <m>G(-1) = 0</m> is shown in the figure below,
+            with a possible formula being
+            <m>G(x) = -\frac{1}{2}x^2 - x - \frac{1}{2}</m> for <m>x \lt 0</m> and <m>G(x) = \frac{1}{2}x^2 - x - \frac{1}{2}</m> for <m>x \ge 0</m>.
+            Other antiderivatives that satisfy
+            <m>F(0) = 2</m> and <m>H(0) = 0</m> are also shown.
+          </p>
+          <image width="50%" source="images/5_1_act_2_soln_a1"><description>
+            <p>
+              This image shows three possible antiderivatives of <m>g(x)</m> on the interval <m>[-2,2]</m>.
+            </p>
+            <p>  
+              The first, <m>G(x)</m>, looks like two quadratic functions joined together at <m>x = 0</m>: one that's concave down on the left, and another that's concave up on the right.  Three important points on the graph of <m>G(x)</m> are <m>G(-1) = 0</m>, <m>G(0) = -\frac12</m>, and <m>G(1) = -1</m>.
+            </p>
+            <p>
+              The other two antiderivatives, <m>H(x)</m> and <m>F(x)</m>, are vertical shifts of <m>G(x)</m>.  <m>H(x)</m> satisfies <m>H(-2)=0</m> and <m>F(x)</m> satisfies <m>F(-2)=2</m>.
+            </p>
+          </description></image>
+        </solution>
+      </task>
+      <task workspace="9cm" xml:id="act-5-1-2-task-1">
+        <statement>
+          <p>
+            original function: <m>h(x) = 6x - 3x^2</m>; initial condition:
+            <m>H(0) = 1</m>; interval for sketch: <m>[0,3]</m>
+          </p>
+          <p>
+            <alert>Note</alert>: the area bounded by <m>h(x)</m> and the <m>x</m>-axis is exactly <m>4</m> on the interval <m>[0,2]</m>,
+            and is also exactly <m>4</m> on the interval <m>[2,3]</m>.
+          </p>
+        </statement>
+        <hint/>
+        <answer>
+          <figure xml:id="F-act-5-1-2a-ans">
+            <caption>Plot of <m>H(x)</m>.</caption>
+              <image width="35%">
+                <description>
+                  <p>Plot of the antiderivative <m>H(x)</m> that satisfies the prescribed conditions.  It rises from <m>(0,1)</m> to <m>(2,5)</m>, then falls to <m>(3,1)</m>.</p>
+                </description>
+                <prefigure xmlns="https://prefigure.org" label="act-5-1-2a-wb-ans">
+                  <diagram dimensions="(300,300)" margins="5">
+                    <definition>f(x) = 1+3*x^2-x^3</definition>
+                    <coordinates bbox="(-1,-1,4,6)">
+                      <axes xlabel="x" ylabel="y"/>
+                      <graph function="f" domain="(0,3)"/>
+                      <label anchor="(2.8,4.4)"><m>y = H(x)</m></label>
+                      <point p="(0,f(0))"/>
+                    </coordinates>
+                  </diagram>
+                </prefigure>
+              </image>
+          </figure>
+        </answer>
+        <solution>
+          <p>
+            Thinking both graphically and algebraically reveals that the antiderivative we seek is <m>H(x) = 3x^2 - x^3 + 1</m>.
+            In particular, <m>H(2) = 1 + 4 = 5</m> and <m>H(3) = 5 - 4 = 1</m>.
+            Any vertical shift of this function will have the same derivative,
+            but will have a different <m>y</m>-intercept.  The antiderivative that satisfies <m>H(0)=1</m> is shown below.
+          </p>
+          <figure xml:id="F-act-5-1-2a-sol">
+            <caption>Plot of <m>H(x)</m>.</caption>
+              <image width="35%">
+                <description>
+                  <p>Plot of the antiderivative <m>H(x)</m> that satisfies the prescribed conditions.  It rises from <m>(0,1)</m> to <m>(2,5)</m>, then falls to <m>(3,1)</m>.</p>
+                </description>
+                <prefigure xmlns="https://prefigure.org" label="act-5-1-2a-wb-sol">
+                  <diagram dimensions="(300,300)" margins="5">
+                    <definition>f(x) = 1+3*x^2-x^3</definition>
+                    <coordinates bbox="(-1,-1,4,6)">
+                      <axes xlabel="x" ylabel="y"/>
+                      <graph function="f" domain="(0,3)"/>
+                      <label anchor="(2.8,4.4)"><m>y = H(x)</m></label>
+                      <point p="(0,f(0))"/>
+                    </coordinates>
+                  </diagram>
+                </prefigure>
+              </image>
+          </figure>
+        </solution>
+      </task>
+      <task workspace="8cm" xml:id="act-5-1-2-task-2">
+        <statement>
+          <p>
+            original function:
+            <me>p(x) = \begin{cases}x^2, \amp \text{ if } 0 \lt x \lt 1 \\ -(x-2)^2, \amp \text{ if } 1 \lt x \lt 2 \\ 0 \amp \text{ if } x \le 0 \text{ or } x \ge 2 \end{cases}</me>;
+            initial condition:
+            <m>P(0) = 1</m>; interval for sketch: <m>[-1,3]</m>
+          </p>
+          <p>
+            <alert>Note</alert>: the area bounded by <m>x^2</m> on <m>0 \lt x \lt 1</m> is <m>\frac13</m>; the region bounded by the other quadratic piece of <m>p(x)</m> is similar.
+          </p>
+        </statement>
+        <hint/>
+        <answer>
+          <image width="50%" source="images/5_1_act_2_soln_c1"><description>
+            <p>
+              This image shows the described antiderivative  <m>P(x)</m> on the interval <m>[-1,3]</m>.
+            </p>
+            <p>  
+              On the intervals <m>[-1,0]</m> and <m>[2,3]</m>, <m>P(x)=0</m>.  On the interval <m>(0,1)</m>, <m>P(x)</m> is increasing and concave up.  There's a corner point on the graph of  <m>P(x)</m> at the point <m>(1,4/3)</m>, and there <m>P(x)</m> changes to become decreasing and concave up on the interval <m>(1,2)</m>.
+            </p>
+          </description></image>
+        </answer>
+        <solution>
+          <p>
+            A possible antiderivative <m>P</m> that satifies
+            <m>P(0) = 1</m> is shown in the figure below.
+          </p>
+          <image width="50%" source="images/5_1_act_2_soln_c1"><description>
+            <p>
+              This image shows the described antiderivative  <m>P(x)</m> on the interval <m>[-1,3]</m>.
+            </p>
+            <p>  
+              On the intervals <m>[-1,0]</m> and <m>[2,3]</m>, <m>P(x)=0</m>.  On the interval <m>(0,1)</m>, <m>P(x)</m> is increasing and concave up.  There's a corner point on the graph of  <m>P(x)</m> at the point <m>(1,4/3)</m>, and there <m>P(x)</m> changes to become decreasing and concave up on the interval <m>(1,2)</m>.
+            </p>
+          </description></image>
+        </solution>
+      </task>
+    </activity>
+   
+</worksheet>

@@ -1,0 +1,183 @@
+<!-- **********************************************************************-->
+<!-- Copyright 2012-2019                                                   -->
+<!-- Matthew Boelkins                                                      -->
+<!--                                                                       -->
+<!-- This file is part of Active Calculus.                                 -->
+<!--                                                                       -->
+<!-- Permission is granted to copy, distribute and/or modify this document -->
+<!-- under the terms of the Creative Commons BY-SA license.  The work      -->
+<!-- may be used for free by any party so long as attribution is given to  -->
+<!-- the author(s), the work and its derivatives are used in the spirit of -->
+<!-- "share and share alike".  All trademarks are the registered marks of  -->
+<!-- their respective owners.                                              -->
+<!-- **********************************************************************-->
+<worksheet label="ws-act-2-5-1">
+   
+    <activity xml:id="act-2-5-1" workspace="6cm">
+      <introduction>
+        <p>
+      For each function given below,
+      identify an inner function <m>g</m> and outer function <m>f</m> to write the function in the form <m>f(g(x))</m>.
+      Determine <m>f'(x)</m>, <m>g'(x)</m>, and <m>f'(g(x))</m>,
+      and then apply the chain rule to determine the derivative of the given function.
+
+      </p>
+      </introduction>
+      <task workspace="6cm" xml:id="act-2-5-1-task-0">
+        <statement>
+          <p>
+            <m>h(x) = e^{x^4}</m>
+          </p>
+        </statement>
+        <hint>
+          <p>
+            The outer function is <m>f(x) = e^x</m>.
+          </p>
+        </hint>
+        <answer>
+          <p>
+            <m>h'(x) = 4x^3 e^{x^4}</m>.
+          </p>
+        </answer>
+        <solution>
+          <p>
+            The outer function is <m>f(x) = e^x</m>,
+            while the inner function is <m>g(x) = x^4</m>,
+            and we know that
+            <me>
+            f'(x) = e^x, \ g'(x) = 4x^3, \ \text{and} \ f'(g(x)) = e^{x^4}
+            </me>.
+            Hence, by the chain rule,
+            <me>
+            h'(x) = f'(g(x))g'(x) = 4x^3 e^{x^4}
+            </me>.
+          </p>
+        </solution>
+      </task>
+      <task workspace="6cm" xml:id="act-2-5-1-task-1">
+        <statement>
+          <p>
+            <m>p(x) = \sqrt{x^2 + 3x}</m>
+          </p>
+        </statement>
+        <hint>
+          <p>
+            The outer function is <m>f(x) = \sqrt{x}</m>.
+          </p>
+        </hint>
+        <answer>
+          <p>
+            <m>p'(x) = \frac{2x + 3}{2\sqrt{x^2 + 3x}}</m>.
+          </p>
+        </answer>
+        <solution>
+          <p>
+            The outer function is <m>f(x) = \sqrt{x}</m>,
+            while the inner function is <m>g(x) = x^2 + 3x</m>,
+            and we know that
+            <me>
+            f'(x) = \frac{1}{2\sqrt{x}}, \ g'(x) = 2x + 3, \ \text{and} \ f'(g(x)) = \frac{1}{2\sqrt{x^2 + 3x}}
+            </me>.
+            Hence, by the chain rule,
+            <me>
+            p'(x) = f'(g(x))g'(x) = \frac{2x + 3}{2\sqrt{x^2 + 3x}}
+            </me>.
+          </p>
+        </solution>
+      </task>
+      <task workspace="6cm" xml:id="act-2-5-1-task-2">
+        <statement>
+          <p>
+            <m>s(x) = 2^{x^3 - x}</m>
+          </p>
+        </statement>
+        <hint>
+          <p>
+            The outer function is <m>f(x) = 2^x</m>.
+          </p>
+        </hint>
+        <answer>
+          <p>
+            <m>s'(x) = 2^{x^3 - x}\ln(2)(3x^2 - 1)</m>.
+          </p>
+        </answer>
+        <solution>
+          <p>
+            The outer function is <m>f(x) = 2^x</m>,
+            while the inner function is <m>g(x) = x^3 - x</m>,
+            and we know that
+            <me>
+            f'(x) = 2^x \ln(2), \ g'(x) = 3x^2 - 1, \ \text{and} \ f'(g(x)) = 2^{x^3 - x}\ln(2)
+            </me>.
+            Hence, by the chain rule,
+            <me>
+            s'(x) = f'(g(x))g'(x) = 2^{x^3 - x}\ln(2)(3x^2 - 1)
+            </me>.
+          </p>
+        </solution>
+      </task>
+      <task workspace="7cm" xml:id="act-2-5-1-task-3">
+        <statement>
+          <p>
+            <m>z(x) = (4x^3 - 7)^5</m>
+          </p>
+        </statement>
+        <hint>
+          <p>
+            The outer function is <m>f(x) = x^5</m>.
+          </p>
+        </hint>
+        <answer>
+          <p>
+            <m>z'(x) = 60x^2(4x^3 - 7)^4</m>.
+          </p>
+        </answer>
+        <solution>
+          <p>
+            The outer function is <m>f(x) = x^5</m>,
+            while the inner function is <m>g(x) = 4x^3 - 7</m>,
+            and we know that
+            <me>
+            f'(x) = 5x^4, \ g'(x) = 12x^2, \ \text{and} \ f'(g(x)) = 5(4x^3 - 7)^4
+            </me>.
+            Hence, by the chain rule,
+            <me>
+            z'(x) = f'(g(x))g'(x) = 60x^2(4x^3 - 7)^4
+            </me>.
+          </p>
+        </solution>
+      </task>
+      <task workspace="7cm" xml:id="act-2-5-1-task-4">
+        <statement>
+          <p>
+            <m>m(x) = (\sqrt{x} + e^x)^9</m>
+          </p>
+        </statement>
+        <hint>
+          <p>
+            The outer function is <m>f(x) = x^9</m>.
+          </p>
+        </hint>
+        <answer>
+          <p>
+            <m>m'(x) = 9(\sqrt{x} + e^x)^8 \left(\frac{1}{2\sqrt{x}} + e^x\right)</m>.
+          </p>
+        </answer>
+        <solution>
+          <p>
+            The outer function is <m>f(x) = x^9</m>,
+            while the inner function is <m>g(x) = \sqrt{x} + e^x</m>,
+            and we know that
+            <me>
+            f'(x) = 9x^8, \ g'(x) = \frac{1}{2\sqrt{x}} + e^x, \ \text{and} \ f'(g(x)) = 9(\sqrt{x} + e^x)^8
+            </me>.
+            Hence, by the chain rule,
+            <me>
+            m'(x) = f'(g(x))g'(x) = 9(\sqrt{x} + e^x)^8 \left(\frac{1}{2\sqrt{x}} + e^x\right)
+            </me>.
+          </p>
+        </solution>
+      </task>
+    </activity>
+   
+</worksheet>

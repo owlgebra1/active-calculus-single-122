@@ -14,7 +14,7 @@
 <section xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="sec-2-6-inverse">
   <title>Derivatives of inverse functions</title>
     <xi:include href="./previews/PA-2-6.xml"/>
-    <xi:include href="./activities/act-2-6-1.xml"/>
-    <xi:include href="./activities/act-2-6-2.xml"/>
-    <xi:include href="./activities/act-2-6-3.xml"/>
+    <xi:include href="./activities/act-2-6-1-wb.xml"/>
+    <xi:include href="./activities/act-2-6-2-wb.xml"/>
+    <xi:include href="./activities/act-2-6-3-wb.xml"/>
 </section>

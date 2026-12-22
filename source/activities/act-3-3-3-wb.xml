@@ -1,0 +1,152 @@
+<!-- **********************************************************************-->
+<!-- Copyright 2012-2019                                                   -->
+<!-- Matthew Boelkins                                                      -->
+<!--                                                                       -->
+<!-- This file is part of Active Calculus.                                 -->
+<!--                                                                       -->
+<!-- Permission is granted to copy, distribute and/or modify this document -->
+<!-- under the terms of the Creative Commons BY-SA license.  The work      -->
+<!-- may be used for free by any party so long as attribution is given to  -->
+<!-- the author(s), the work and its derivatives are used in the spirit of -->
+<!-- "share and share alike".  All trademarks are the registered marks of  -->
+<!-- their respective owners.                                              -->
+<!-- **********************************************************************-->
+<worksheet label="ws-act-3-3-3">
+   
+    <activity xml:id="act-3-3-3" workspace="3cm">
+      <introduction>
+        <p>
+      Consider the family of functions given by <m>h(x) = x^4 + kx^2</m>,
+      where <m>k</m> is an arbitrary real number.
+    </p>
+        <p/>
+      </introduction>
+      <task workspace="1.5cm" xml:id="act-3-3-3-task-0">
+        <statement>
+          <p>
+            Use a graphing utility to sketch the graph of <m>h</m> for several different <m>k</m>-values,
+            including <m>k = -4,-2,0,2,4</m>.
+            Plot <m>h(x) = x^4 - 2x^2</m> on the axes provided.
+            For which of these values of <m>k</m> do you think you can see
+            (just by looking at the graph)
+            at least one inflection point on the graph of <m>h</m>?
+          </p>
+          <image width="47%" source="images/3_1_Act3"><description><p>Blank coordinate axes for plotting <m>h</m>, with <m>x</m> ranging from <m>-4</m> to <m>4</m> and <m>y</m> ranging from <m>-2</m> to <m>14</m>.</p></description></image>
+        </statement>
+        <hint>
+          <p>
+            Look for places where the graph changes from concave up to concave down.
+          </p>
+        </hint>
+        <answer>
+          <p>
+            Inflection points are visible for <m>k = -4</m> and <m>k = -2</m>, but not for <m>k = 0</m>, <m>k = 2</m>, or <m>k = 4</m>.
+          </p>
+        </answer>
+        <solution>
+          <p>
+            The graph of <m>h(x) = x^4 - 2x^2</m> is shaped like the letter W,
+            with low points at <m>(-1,-1)</m> and <m>(1,-1)</m> and a high point at <m>(0,0)</m>.
+            It is concave down near <m>x = 0</m> and concave up farther away,
+            so it has two inflection points.
+            The graph for <m>k = -4</m> is similar.
+            For <m>k = 0</m>, <m>k = 2</m>, and <m>k = 4</m>,
+            the graph appears to be concave up everywhere.
+          </p>
+        </solution>
+      </task>
+      <task workspace="9cm" xml:id="act-3-3-3-task-1">
+        <statement>
+          <p>
+            Explain why the graph of <m>h</m> has no inflection points if <m>k \ge 0</m>,
+            but exactly two inflection points if <m>k \lt 0</m>.
+          </p>
+        </statement>
+        <hint>
+          <p>
+            Treat <m>k</m> as an arbitrary constant in computing <m>h'(x)</m> and <m>h''(x)</m>.
+          </p>
+        </hint>
+        <answer>
+          <p>
+            Treating <m>k</m> as an arbitrary constant,
+            we first observe that <m>h'(x) = 4x^3 + 2kx</m>, and thus
+            <me>
+            h''(x) = 12x^2 + 2k
+            </me>.
+            If <m>k \ge 0</m>, then <m>h''(x) \ge 0</m> for every value of <m>x</m>,
+            so <m>h''</m> never changes sign and <m>h</m> has no inflection points.
+            (When <m>k = 0</m>, <m>h''(0) = 0</m>, but <m>h''</m> is positive on both sides of <m>x = 0</m>.)
+            On the other hand, if <m>k \lt 0</m>,
+            then <m>h''(x) = 0</m> when <m>x^2 = -\frac{k}{6}</m>,
+            which has the two solutions <m>x = \pm \sqrt{-\frac{k}{6}}</m>.
+            Since <m>h''</m> is negative between these two values and positive outside of them,
+            <m>h''</m> changes sign at each,
+            and therefore <m>h</m> has exactly two inflection points.
+          </p>
+        </answer>
+        <solution>
+          <p>
+            Treating <m>k</m> as an arbitrary constant,
+            we first observe that <m>h'(x) = 4x^3 + 2kx</m>, and thus
+            <me>
+            h''(x) = 12x^2 + 2k
+            </me>.
+            If <m>k \ge 0</m>, then <m>h''(x) \ge 0</m> for every value of <m>x</m>,
+            so <m>h''</m> never changes sign and <m>h</m> has no inflection points.
+            (When <m>k = 0</m>, <m>h''(0) = 0</m>, but <m>h''</m> is positive on both sides of <m>x = 0</m>.)
+            On the other hand, if <m>k \lt 0</m>,
+            then <m>h''(x) = 0</m> when <m>x^2 = -\frac{k}{6}</m>,
+            which has the two solutions <m>x = \pm \sqrt{-\frac{k}{6}}</m>.
+            Since <m>h''</m> is negative between these two values and positive outside of them,
+            <m>h''</m> changes sign at each,
+            and therefore <m>h</m> has exactly two inflection points.
+          </p>
+        </solution>
+      </task>
+      <task workspace="8cm" xml:id="act-3-3-3-task-2">
+        <statement>
+          <p>
+            Explain why <m>h</m> has exactly one critical number if <m>k \ge 0</m>,
+            but three critical numbers if <m>k \lt 0</m>.
+          </p>
+        </statement>
+        <hint>
+          <p>
+            Factor <m>h'(x)</m>.
+          </p>
+        </hint>
+        <answer>
+          <p>
+            Critical numbers of <m>h</m> are the solutions of
+            <me>
+            0 = h'(x) = 4x^3 + 2kx = 2x(2x^2 + k)
+            </me>,
+            so either <m>x = 0</m> or <m>x^2 = -\frac{k}{2}</m>.
+            If <m>k \gt 0</m>, the second equation has no solutions,
+            and if <m>k = 0</m>, its only solution is <m>x = 0</m>.
+            In either case, <m>x = 0</m> is the only critical number.
+            If <m>k \lt 0</m>, the second equation has two nonzero solutions,
+            <m>x = \pm \sqrt{-\frac{k}{2}}</m>,
+            so <m>h</m> has three critical numbers.
+          </p>
+        </answer>
+        <solution>
+          <p>
+            Critical numbers of <m>h</m> are the solutions of
+            <me>
+            0 = h'(x) = 4x^3 + 2kx = 2x(2x^2 + k)
+            </me>,
+            so either <m>x = 0</m> or <m>x^2 = -\frac{k}{2}</m>.
+            If <m>k \gt 0</m>, the second equation has no solutions,
+            and if <m>k = 0</m>, its only solution is <m>x = 0</m>.
+            In either case, <m>x = 0</m> is the only critical number.
+            If <m>k \lt 0</m>, the second equation has two nonzero solutions,
+            <m>x = \pm \sqrt{-\frac{k}{2}}</m>,
+            so <m>h</m> has three critical numbers.
+          </p>
+        </solution>
+      </task>
+    </activity>
+   
+</worksheet>

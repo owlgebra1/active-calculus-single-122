@@ -13,8 +13,8 @@
 <!-- **********************************************************************-->
 <section xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="sec-2-5-chain">
   <title>The chain rule</title>
-    <xi:include href="./previews/PA-2-5.xml"/>
-    <xi:include href="./activities/act-2-5-1.xml"/>
-    <xi:include href="./activities/act-2-5-2.xml"/>
+    <xi:include href="./previews/PA-2-5-wb.xml"/>
+    <xi:include href="./activities/act-2-5-1-wb.xml"/>
+    <xi:include href="./activities/act-2-5-2-wb.xml"/>
     <xi:include href="./activities/act-2-5-3.xml"/>
 </section>

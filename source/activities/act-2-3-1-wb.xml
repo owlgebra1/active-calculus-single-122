@@ -1,0 +1,138 @@
+<!-- **********************************************************************-->
+<!-- Copyright 2012-2025                                                   -->
+<!-- Matthew Boelkins                                                      -->
+<!--                                                                       -->
+<!-- This file is part of Active Calculus.                                 -->
+<!--                                                                       -->
+<!-- Permission is granted to copy, distribute and/or modify this document -->
+<!-- under the terms of the Creative Commons BY-SA license.  The work      -->
+<!-- may be used for free by any party so long as attribution is given to  -->
+<!-- the author(s), the work and its derivatives are used in the spirit of -->
+<!-- "share and share alike".  All trademarks are the registered marks of  -->
+<!-- their respective owners.                                              -->
+<!-- **********************************************************************-->
+<worksheet label="ws-act-2-3-1">
+   
+    <activity xml:id="act-2-3-1" workspace="3cm">
+      <introduction>
+        <p>
+      Use the product rule to respond to each of the prompts below.
+      Throughout,
+      be sure to carefully label any derivative you find by name.
+      It is not necessary to algebraically simplify any of the derivatives you compute.
+
+      </p>
+      </introduction>
+      <task workspace="5cm" xml:id="act-2-3-1-task-0">
+        <statement>
+          <p>
+            Let <m>m(w)=3w^{17} 4^w</m>.
+            Find <m>m'(w)</m>.
+          </p>
+        </statement>
+        <hint>
+          <p>
+            Let the first function be <m>3w^{17}</m>.
+          </p>
+        </hint>
+        <answer>
+          <p><m> m'(w) = 3w^{17} \cdot 4^w \ln(4) + 4^w \cdot 51w^{16}</m>.
+          </p>
+        </answer>
+        <solution>
+          <p>
+            By the product rule,
+            <me>
+              m'(w) = 3w^{17} \cdot 4^w \ln(4) + 4^w \cdot 51w^{16}
+            </me>.
+          </p>
+        </solution>
+      </task>
+      <task workspace="6cm" xml:id="act-2-3-1-task-1">
+        <statement>
+          <p>
+            Let <m>h(t) = (\sqrt{t} + 5^t)t^4</m>.
+            Find <m>h'(t)</m>.
+          </p>
+        </statement>
+        <hint>
+          <p>
+            Let the first function be <m>(\sqrt{t} + 5^t)</m>.
+          </p>
+        </hint>
+        <answer>
+          <p>
+            <m>h'(t) = (\sqrt{t} + 5^t) \cdot 4t^3 + t^4 \cdot \left(\frac{1}{2\sqrt{t}} + 5^t \ln(5)\right)</m>.
+          </p>
+        </answer>
+        <solution>
+          <p>
+            By the product rule,
+            <me>
+            h'(t) = (\sqrt{t} + 5^t) \cdot 4t^3 + t^4 \cdot \left(\frac{1}{2\sqrt{t}} + 5^t \ln(5)\right)
+            </me>.
+          </p>
+        </solution>
+      </task>
+      <task workspace="7cm" xml:id="act-2-3-1-task-2">
+        <statement>
+          <p>
+            Determine the slope of the tangent line to the curve
+            <m>y = f(x)</m> at the point <m>(1, f(1))</m> if <m>f</m> is given by the rule <m>f(x) = e^x (x^2 - 3x)</m>.
+          </p>
+        </statement>
+        <hint>
+          <p>
+            Remember that the slope of the tangent line to <m>y = f(x)</m> at
+            <m>(a,f(a))</m> is given by <m>f'(a)</m>.
+          </p>
+        </hint>
+        <answer>
+          <p>
+            <m>f'(1) = -3e \approx -8.155</m>.
+          </p>
+        </answer>
+        <solution>
+          <p>
+            To determine the slope of the tangent line at <m>(1, f(1))</m>,
+            we want to find <m>f'(1)</m>.
+            Since <m>f(x) = e^x (x^2 - 3x)</m>,
+            the product rule tells us that <m>f'(x) = e^x \cdot (2x - 3) + (x^2 - 3x) \cdot e^x</m>.
+            Thus,
+            <m>f'(1) = e^1 \cdot (-1) + (-2) \cdot e^1 = -3e \approx -8.155</m>.
+          </p>
+        </solution>
+      </task>
+      <task workspace="6cm" xml:id="act-2-3-1-task-3">
+        <statement>
+          <p>
+            Find the tangent line approximation <m>L(x)</m> to the function
+            <m>y = g(x)</m> at the point <m>(-1,g(-1))</m> if <m>g</m> is given by the rule <m>g(x) = (x^2 + x) 2^x</m>.
+          </p>
+        </statement>
+        <hint>
+          <p>
+            Remember that <m>L(x) = g(a) + g'(a)(x-a)</m>.
+          </p>
+        </hint>
+        <answer>
+          <p><m> L(x) = -\frac{1}{2}(x+1)</m>.
+          </p>
+        </answer>
+        <solution>
+          <p>
+            First,
+            observe that <m>g(-1) = ((-1)^2 - 1) \cdot 2^{-1} = 0</m>.
+            Further, by the product rule,
+            <m>g'(x) = (x^2 + x) \cdot 2^x \ln(2) + 2^x \cdot (2x + 1)</m>,
+            and therefore <m>g'(-1) = ((-1)^2 - 1) \cdot 2^{-1} \ln(2) + 2^{-1} \cdot (2(-1) + 1) = 0 + \frac{1}{2}(-1) = -\frac{1}{2}</m>.
+            Therefore,
+            <me>
+              L(x) = g(-1) + g'(-1)(x+1) = 0 - \frac{1}{2}(x+1) = -\frac{1}{2}(x+1)
+            </me>.
+          </p>
+        </solution>
+      </task>
+    </activity>
+   
+</worksheet>

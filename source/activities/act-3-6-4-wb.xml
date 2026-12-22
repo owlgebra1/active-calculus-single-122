@@ -1,0 +1,100 @@
+<!-- **********************************************************************-->
+<!-- Copyright 2012-2025                                                   -->
+<!-- Matthew Boelkins                                                      -->
+<!--                                                                       -->
+<!-- This file is part of Active Calculus.                                 -->
+<!--                                                                       -->
+<!-- Permission is granted to copy, distribute and/or modify this document -->
+<!-- under the terms of the Creative Commons BY-SA license.  The work      -->
+<!-- may be used for free by any party so long as attribution is given to  -->
+<!-- the author(s), the work and its derivatives are used in the spirit of -->
+<!-- "share and share alike".  All trademarks are the registered marks of  -->
+<!-- their respective owners.                                              -->
+<!-- **********************************************************************-->
+<worksheet label="ws-act-3-6-4">
+   
+    <activity xml:id="act-3-6-4" workspace="3cm">
+      <statement>
+        <p>
+          A trough is being constructed by bending a <m>4 \times 24</m>
+          (measured in feet)
+          rectangular piece of sheet metal.
+          Two symmetric folds 2 feet apart will be made parallel to the longest side of the rectangle so that the trough has cross-sections in the shape of a trapezoid,
+          as pictured in the provided figure.
+          Let <m>x</m> be the horizontal distance (in feet) that each side of the trough extends beyond the base.
+          What value of <m>x</m> produces the trough of maximum volume?
+          How wide is the top of this trough?
+        </p>
+
+        <image width="60%">
+          <description>
+            <p>
+              A trapezoidal cross-section of the trough.  The base has length 2, and each slanted side has length 1.  The sides lean outward so that each extends a horizontal distance <m>x</m> beyond the base.
+            </p>
+          </description>
+          <prefigure xmlns="https://prefigure.org" label="act-3-6-4-wb">
+            <diagram dimensions="(360,140)" margins="5">
+              <coordinates bbox="(-1.8,-0.4,1.8,1.0)">
+                <line endpoints="((-1.366,0),(1.366,0))" stroke="gray" thickness="1"/>
+                <line endpoints="((-1.366,0),(-1.366,0.931))" stroke="gray" thickness="1" dash="4 4"/>
+                <line endpoints="((1.366,0),(1.366,0.931))" stroke="gray" thickness="1" dash="4 4"/>
+                <polygon points="((-1.366,0.931),(-1,0),(1,0),(1.366,0.931))" stroke="black" thickness="2" fill="none" closed="no"/>
+                <label anchor="(0,0)" alignment="south"><m>2</m></label>
+                <label anchor="(-1.183,0)" alignment="south"><m>x</m></label>
+                <label anchor="(1.183,0)" alignment="south"><m>x</m></label>
+                <label anchor="(-1.15,0.5)" alignment="east"><m>1</m></label>
+                <label anchor="(1.15,0.5)" alignment="west"><m>1</m></label>
+              </coordinates>
+            </diagram>
+          </prefigure>
+        </image>
+
+      </statement>
+      <hint>
+        <p>
+          Drop altitudes from the top of the trough to the level of the base.
+          In the two right triangles that are formed,
+          use the Pythagorean Theorem to write the height of the trough in terms of <m>x</m>.
+        </p>
+      </hint>
+      <answer>
+        <p>
+          <m>x = \frac{-1 + \sqrt{3}}{2} \approx 0.366</m> feet,
+          which makes the top of the trough approximately <m>2.732</m> feet wide.
+        </p>
+      </answer>
+      <solution>
+        <p>
+          Each of the two right triangles has a hypotenuse of length <m>1</m> and a horizontal leg of length <m>x</m>,
+          so by the Pythagorean Theorem the height of the trough is <m>\sqrt{1-x^2}</m>.
+          The sum of the areas of the two triangles is <m>x\sqrt{1-x^2}</m>,
+          and the area of the rectangle between them is <m>2\sqrt{1-x^2}</m>.
+          Hence, the area of the trapezoidal cross-section is <m>A(x) = (2+x)\sqrt{1-x^2}</m>.
+          Because the length of the trough is constant,
+          the trough's volume will be maximized by maximizing cross-sectional area.
+          Note, too, that the domain for <m>x</m> is <m>0 \le x \le 1</m>.
+        </p>
+        <p>
+          Differentiating with the product and chain rules, we find that
+          <me>
+            A'(x) = (2+x) \cdot \frac{-2x}{2\sqrt{1-x^2}} + \sqrt{1-x^2} = \frac{-x(2+x) + (1-x^2)}{\sqrt{1-x^2}} = \frac{1 - 2x - 2x^2}{\sqrt{1-x^2}}
+          </me>.
+        </p>
+        <p>
+          Thus <m>A'(x) = 0</m> when <m>2x^2 + 2x - 1 = 0</m>, so that
+          <me>
+            x = \frac{-1 \pm \sqrt{3}}{2} \approx 0.3660, -1.3660
+          </me>,
+          and only <m>x = \frac{-1 + \sqrt{3}}{2}</m> lies in the interval <m>[0,1]</m>.
+        </p>
+        <p>
+          Finally, we compare the value of <m>A</m> at this critical number to its values at the endpoints:
+          <m>A(0) = 2</m>, <m>A(1) = 0</m>,
+          and <m>A(0.3660) \approx 2.2018</m>,
+          which is the absolute maximum possible cross-sectional area.
+          The width of the top of the trough is <m>2 + 2x = 1 + \sqrt{3} \approx 2.732</m> feet.
+        </p>
+      </solution>
+    </activity>
+   
+</worksheet>

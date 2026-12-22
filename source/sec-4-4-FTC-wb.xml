@@ -14,7 +14,7 @@
 <section xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="sec-4-4-FTC">
   <title>The Fundamental Theorem of Calculus</title>
     <xi:include href="./previews/PA-4-4.xml"/>
-    <xi:include href="./activities/act-4-4-1.xml"/>
-    <xi:include href="./activities/act-4-4-2.xml"/>
+    <xi:include href="./activities/act-4-4-1-wb.xml"/>
+    <xi:include href="./activities/act-4-4-2-wb.xml"/>
     <xi:include href="./activities/act-4-4-3.xml"/>
 </section>
