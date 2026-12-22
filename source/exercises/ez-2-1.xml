@@ -251,93 +251,86 @@
   </exercise>
   <exercise permid="vrl">
     <statement>
-      <p permid="elW">
-        Consider the functions <m>r(t) = t^t</m> and <m>s(t) = \arccos(t)</m>,
+      <p>
+        Consider the functions <m>r(t) = t^t</m> and <m>s(t) = \sqrt{1-t^2}</m>,
         for which you are given the facts that
-        <m>r'(t) = t^t(\ln(t) + 1)</m> and <m>s'(t) = -\frac{1}{\sqrt{1-t^2}}</m>.
+        <m>r'(t) = t^t(\ln(t) + 1)</m> and <m>s'(t) = -\frac{t}{\sqrt{1-t^2}}</m>.
         Do not be concerned with where these derivative formulas come from.
         We restrict our interest in both functions to the domain <m>0 \lt t \lt 1</m>.
 
-        <ol marker="a." permid="OeJ">
-          <li permid="RJj">
-            <p permid="YSj">
-              Let <m>w(t) = 3t^t - 2\arccos(t)</m>.
-              Determine <m>w'(t)</m>.
+        <ol marker="a.">
+          <li>
+            <p>
+              Let <m>w(t) = 3t^t - 2\sqrt{1-t^2}</m>. Determine <m>w'(t)</m>.
             </p>
           </li>
-          <li permid="xQs">
-            <p permid="EZs">
-              Find an equation for the tangent line to
-              <m>y = w(t)</m> at the point <m>(\frac{1}{2}, w(\frac{1}{2}))</m>.
+          <li>
+            <p>
+              Find an equation for the tangent line to <m>y = w(t)</m> at the point <m>(\frac{1}{2}, w(\frac{1}{2}))</m>.
             </p>
           </li>
-          <li permid="dXB">
-            <p permid="lgB">
-              Let <m>v(t) = t^t + \arccos(t)</m>.
-              Is <m>v</m> increasing or decreasing at the instant <m>t = \frac{1}{2}</m>?
-              Why?
+          <li>
+            <p>
+              Let <m>v(t) = t^t + \sqrt{1-t^2}</m>. Is <m>v</m> increasing or decreasing at the instant <m>t = \frac{1}{2}</m>? Why?
             </p>
           </li>
         </ol>
       </p>
     </statement>
-    <answer permid="Mpw">
-      <p permid="tuU">
-        <ol marker="a." permid="pBZ">
-          <li permid="KeK">
-            <p permid="RnK">
-              <m>w'(t) = 3t^t(\ln(t) + 1) + 2\frac{1}{\sqrt{1-t^2}}</m>.
+    <answer>
+      <p>
+        
+        <ol marker="a.">
+          <li>
+            <p>
+              <m>w'(t) = 3t^t(\ln(t) + 1) + \frac{2t}{\sqrt{1-t^2}}</m>.
             </p>
           </li>
-          <li permid="qlT">
-            <p permid="xuT">
-              <m>
-              L(t) = (\frac{3}{\sqrt{2}} - \frac{2\pi}{3}) + (\frac{3}{\sqrt{2}}(\ln(\frac{1}{2}) + 1) + \frac{4}{\sqrt{3}})(t-\frac{1}{2})</m>.
+          <li>
+            <p>
+              <m>L(t) = \left(\frac{3}{\sqrt{2}} - \sqrt{3}\right) + \left(\frac{3}{\sqrt{2}}\left(\ln\left(\frac{1}{2}\right) + 1\right) + \frac{2}{\sqrt{3}}\right)\left(t-\frac{1}{2}\right)</m>.
             </p>
           </li>
-          <li permid="Wtc">
-            <p permid="dCc">
+          <li>
+            <p>
               <m>v</m> is decreasing at <m>t = \frac{1}{2}</m>.
             </p>
           </li>
         </ol>
       </p>
     </answer>
-    <solution permid="gin">
-      <p permid="USk">
-        <ol marker="a." permid="QZp">
-          <li permid="CAl">
-            <p permid="JJl">
-              We note that <m>w</m> has the structure <m>w(t) = 3r(t) - 2s(t)</m>,
-              so by the sum and constant multiple rules,
-              <m>w'(t) = 3r'(t) - 2s'(t)</m>.
-              Applying the given information about <m>r'</m> and <m>s'</m>,
-              <m>w'(t) = 3t^t(\ln(t) + 1) + 2\frac{1}{\sqrt{1-t^2}}</m>.
+    <solution>
+      <p>
+        
+        <ol marker="a.">
+          <li>
+            <p>
+              We note that <m>w</m> has the structure <m>w(t) = 3r(t) - 2s(t)</m>, so by the sum and constant multiple rules, <m>w'(t) = 3r'(t) - 2s'(t)</m>. Applying the given information about <m>r'</m> and <m>s'</m>, <m>w'(t) = 3t^t(\ln(t) + 1) + \frac{2t}{\sqrt{1-t^2}}</m>.
             </p>
           </li>
-          <li permid="iHu">
-            <p permid="pQu">
-              We see that <m>w(\frac{1}{2}) = 3(\frac{1}{2})^{\frac{1}{2}} - 2\arccos(\frac{1}{2}) = 3 \cdot \frac{1}{\sqrt{2}} - 2 \cdot \frac{\pi}{3} = \frac{3}{\sqrt{2}} - \frac{2\pi}{3}</m>.
+          <li>
+            <p>
+              We see that <m>w(\frac{1}{2}) = 3(\frac{1}{2})^{\frac{1}{2}} - 2\sqrt{1-(\frac{1}{2})^2} = 3 \cdot \frac{1}{\sqrt{2}} - 2 \cdot \frac{\sqrt{3}}{2} = \frac{3}{\sqrt{2}} - \sqrt{3}</m>.
               Similarly,
-              <md permid="COG">
-                <mrow>w'\left(\frac{1}{2}\right) &amp;= 3\left(\frac{1}{2}\right)^{\frac{1}{2}}\left(\ln\left(\frac{1}{2}\right) + 1\right) + 2\frac{1}{\sqrt{1-(\frac{1}{2})^2}}</mrow>
-                <mrow>&amp;= \frac{3}{\sqrt{2}}\left(\ln\left(\frac{1}{2}\right) + 1\right) + \frac{4}{\sqrt{3}}</mrow>
+              <md>
+                <mrow>w'\left(\frac{1}{2}\right) &amp;= 3\left(\frac{1}{2}\right)^{\frac{1}{2}}\left(\ln\left(\frac{1}{2}\right) + 1\right) + \frac{2 \cdot \frac{1}{2}}{\sqrt{1-(\frac{1}{2})^2}}</mrow>
+                <mrow>&amp;= \frac{3}{\sqrt{2}}\left(\ln\left(\frac{1}{2}\right) + 1\right) + \frac{2}{\sqrt{3}}</mrow>
               </md>.
               Using these values,
-              we find that the tangent line to <m>w</m> at the point <m>(\frac{1}{2},w(\frac{1}{2})</m> is
-              <me permid="WHx">
-                L(t) = w\left(\frac{1}{2}\right) + w'\left(\frac{1}{2}\right)\left(t-\frac{1}{2}\right) = \left(\frac{3}{\sqrt{2}} - \frac{2\pi}{3}\right) + \left(\frac{3}{\sqrt{2}}\left(\ln\left(\frac{1}{2}\right) + 1\right) + \frac{4}{\sqrt{3}}\right)\left(t-\frac{1}{2}\right)
+              we find that the tangent line to <m>w</m> at the point <m>(\frac{1}{2},w(\frac{1}{2}))</m> is
+              <me>
+                L(t) = w\left(\frac{1}{2}\right) + w'\left(\frac{1}{2}\right)\left(t-\frac{1}{2}\right) = \left(\frac{3}{\sqrt{2}} - \sqrt{3}\right) + \left(\frac{3}{\sqrt{2}}\left(\ln\left(\frac{1}{2}\right) + 1\right) + \frac{2}{\sqrt{3}}\right)\left(t-\frac{1}{2}\right)
               </me>.
             </p>
           </li>
-          <li permid="OOD">
-            <p permid="VXD">
+          <li>
+            <p>
               To determine whether <m>v</m> is increasing or decreasing at <m>t = \frac{1}{2}</m>,
               we compute <m>v'(\frac{1}{2})</m>.
-              First, <m>v'(t) = t^t(\ln(t) + 1) - \frac{1}{\sqrt{1-t^2}}</m>.
+              First, <m>v'(t) = t^t(\ln(t) + 1) - \frac{t}{\sqrt{1-t^2}}</m>.
               Hence,
-              <me permid="iVP">
-                v'\left(\frac{1}{2}\right) = \left(\frac{1}{2}\right)^{\frac{1}{2}}\left(\ln\left(\frac{1}{2}\right) + 1\right) - \frac{1}{\sqrt{1-(\frac{1}{2})^2}} \approx -0.93772
+              <me>
+                v'\left(\frac{1}{2}\right) = \left(\frac{1}{2}\right)^{\frac{1}{2}}\left(\ln\left(\frac{1}{2}\right) + 1\right) - \frac{\frac{1}{2}}{\sqrt{1-(\frac{1}{2})^2}} \approx -0.36037
               </me>.
               Since <m>v'(\frac{1}{2})</m> is negative,
               <m>v</m> is decreasing at <m>t = \frac{1}{2}</m>.

@@ -45,142 +45,115 @@
   -->
   <exercise permid="QkE">
     <statement>
-      <p permid="yQU">
-        Consider the curve <m>f(x) = 3 \cos(\frac{x^3}{4})</m> and the portion of its graph that lies in the first quadrant between the <m>y</m>-axis and the first positive value of <m>x</m> for which <m>f(x) = 0</m>.
-        Let <m>R</m> denote the region bounded by this portion of <m>f</m>,
-        the <m>x</m>-axis, and the <m>y</m>-axis.
-        Assume that <m>x</m> and <m>y</m> are each measured in feet.
-
-        <ol marker="a." permid="ZEq">
-          <li permid="lSI">
-            <p permid="zWn">
-              Picture the coordinate axes rotated <m>90</m> degrees clockwise so that the positive <m>x</m>-axis points straight down,
-              and the positive <m>y</m>-axis points to the right.
-              Suppose that <m>R</m> is rotated about the <m>x</m> axis to form a solid of revolution,
-              and we consider this solid as a storage tank.
-              Suppose that the resulting tank is filled to a depth of <m>1.5</m> feet with water weighing <m>62.4</m> pounds per cubic foot.
-              Find the amount of work required to lower the water in the tank until it is <m>0.5</m> feet deep,
-              by pumping the water to the top of the tank.
+      <p>
+        Consider the curve <m>f(x) = 3 - \frac{3}{8}x^3</m> and the portion of its graph that lies in the first quadrant between the <m>y</m>-axis and the first positive value of <m>x</m> for which <m>f(x) = 0</m>. Let <m>R</m> denote the region bounded by this portion of <m>f</m>, the <m>x</m>-axis, and the <m>y</m>-axis. Assume that <m>x</m> and <m>y</m> are each measured in feet.
+        <ol marker="a.">
+          <li>
+            <p>
+              Picture the coordinate axes rotated <m>90</m> degrees clockwise so that the positive <m>x</m>-axis points straight down, and the positive <m>y</m>-axis points to the right. Suppose that <m>R</m> is rotated about the <m>x</m> axis to form a solid of revolution, and we consider this solid as a storage tank. Suppose that the resulting tank is filled to a depth of <m>1.5</m> feet with water weighing <m>62.4</m> pounds per cubic foot. Find the amount of work required to lower the water in the tank until it is <m>0.5</m> feet deep, by pumping the water to the top of the tank.
             </p>
           </li>
-
-          <li permid="RZR">
-            <p permid="gdw">
-              Again picture the coordinate axes rotated 90 degrees clockwise so that the positive <m>x</m>-axis points straight down,
-              and the positive <m>y</m>-axis points to the right.
-              Suppose that <m>R</m>,
-              together with its reflection across the <m>x</m>-axis,
-              forms one end of a storage tank that is 10 feet long.
-              Suppose that the resulting tank is filled completely with water weighing <m>62.4</m> pounds per cubic foot.
-              Find a formula for a function that tells the amount of work required to lower the water by <m>h</m> feet.
+          <li>
+            <p>
+              Again picture the coordinate axes rotated 90 degrees clockwise so that the positive <m>x</m>-axis points straight down, and the positive <m>y</m>-axis points to the right. Suppose that <m>R</m>, together with its reflection across the <m>x</m>-axis, forms one end of a storage tank that is 10 feet long. Suppose that the resulting tank is filled completely with water weighing <m>62.4</m> pounds per cubic foot. Find a formula for a function that tells the amount of work required to lower the water by <m>h</m> feet.
             </p>
           </li>
-
-          <li permid="yha">
-            <p permid="MkF">
-              Suppose that the tank described in (b) is completely filled with water.
-              Find the total force due to hydrostatic pressure exerted by the water on one end of the tank.
+          <li>
+            <p>
+              Suppose that the tank described in (b) is completely filled with water. Find the total force due to hydrostatic pressure exerted by the water on one end of the tank.
             </p>
           </li>
         </ol>
       </p>
     </statement>
-    <answer permid="IGf">
-      <p permid="mCC">
-        <ol marker="a." permid="NpY">
-          <li permid="eoj">
-
-            <sidebyside width="75%" permid="Tfk">
-              <image source="images/6_4_Ez1Soln"><description>
+    <answer>
+      <p>
+        
+        <ol marker="a.">
+          <li>
+            <p>
+              <m>W \approx 1185.49</m> foot-pounds, with the tank as shown in the following figure.
+            </p>
+            <sidebyside width="75%">
+              <image source="images/6_4_Ez1_cubic"><description>
                 <p>
-                  The coordinate axes are oriented <m>90^{\degrees}</m> clockwise from what is typical so that the positive <m>y</m>-axis points to the right and the positive <m>x</m>-axis points down.  In the first quadrant, the function <m>f(x) = 3 \cos(\frac{x^3}{4})</m> is plotted with two key points labeled: <m>(0,3)</m> and <m>(1.85427,0)</m>.  The region the function bounds in the first quadrant is then reflected across the positive <m>x</m>-axis to show one end of the described tank, which looks something like the cross section of the hull of a boat.
+                  The coordinate axes are rotated <m>90</m> degrees clockwise from what is typical so that the positive <m>y</m>-axis points to the right and the positive <m>x</m>-axis points down.  The function <m>f(x) = 3 - \frac{3}{8}x^3</m> is plotted with two key points labeled: <m>(0,3)</m> and <m>(2,0)</m>.  The region the function bounds is then reflected across the positive <m>x</m>-axis to show one end of the described tank, which looks something like the cross section of the hull of a boat.
                 </p>
               </description></image>
             </sidebyside>
-
-            <p permid="srO">
-              <m>W \approx 1353.55</m> foot-pounds.
+            <p>
             </p>
           </li>
-
-          <li permid="Kvs">
-            <p permid="YyX">
-              <m>
-              W = \int_0^h 3744 x \cos \left( \frac{x^3}{4} \right) \, dx
-              </m>.
+          <li>
+            <p>
+              <m>W = \int_0^h 1248 x \left( 3 - \frac{3}{8}x^3 \right) \, dx = 1872h^2 - 93.6h^5</m>.
             </p>
           </li>
-
-          <li permid="qCB">
-            <p permid="EGg">
-              <m>
-              F \approx 462.637
-              </m>
-              pounds.
+          <li>
+            <p>
+              <m>F = 449.28</m> pounds.
             </p>
           </li>
         </ol>
       </p>
     </answer>
-    <solution permid="cyW">
-      <p permid="aok">
-        <ol marker="a." permid="BbG">
-          <li permid="WJK">
-            <p permid="kNp">
+    <solution>
+      <p>
+        
+        <ol marker="a.">
+          <li>
+            <p>
               First, we construct a picture of the tank as described.
-              Below we see a sketch of <m>f(x) = 3\cos \left( \frac{x^3}{4} \right)</m> in the setting where the positive <m>x</m>-axis points down;
-              note that this function first crosses the <m>x</m>-axis at about <m>1.84527</m>.
+              Below we see a sketch of <m>f(x) = 3 - \frac{3}{8}x^3</m> in the setting where the positive <m>x</m>-axis points down;
+              note that this function first crosses the <m>x</m>-axis at <m>x = 2</m>.
               We reflect the curve from the first quadrant across the positive <m>x</m>-axis to generate a solid of revolution.
               Cross-sections perpendicular to the <m>x</m>-axis have thickness
               <m>\triangle x</m> and are circular disks.
             </p>
-
-            <sidebyside width="75%" permid="zmt">
-              <image source="images/6_4_Ez1Soln"><description>
+            <sidebyside width="75%">
+              <image source="images/6_4_Ez1_cubic"><description>
                 <p>
-                  The coordinate axes are oriented <m>90^{\degrees}</m> clockwise from what is typical so that the positive <m>y</m>-axis points to the right and the positive <m>x</m>-axis points down.  In the first quadrant, the function <m>f(x) = 3 \cos(\frac{x^3}{4})</m> is plotted with two key points labeled: <m>(0,3)</m> and <m>(1.85427,0)</m>.  The region the function bounds in the first quadrant is then reflected across the positive <m>x</m>-axis to show one end of the described tank, which looks something like the cross section of the hull of a boat.
+                  The coordinate axes are rotated <m>90</m> degrees clockwise from what is typical so that the positive <m>y</m>-axis points to the right and the positive <m>x</m>-axis points down.  The function <m>f(x) = 3 - \frac{3}{8}x^3</m> is plotted with two key points labeled: <m>(0,3)</m> and <m>(2,0)</m>.  The region the function bounds is then reflected across the positive <m>x</m>-axis to show one end of the described tank, which looks something like the cross section of the hull of a boat.
                 </p>
               </description></image>
             </sidebyside>
-
-            <p permid="QUy">
+            <p>
               We now suppose that the resulting tank is filled to a depth of <m>1.5</m> feet with water weighing <m>62.4</m> pounds per cubic foot.
-              Since the bottom of the tank is at <m>1.84527</m>,
+              Since the bottom of the tank is at <m>x = 2</m>,
               being full to a depth of <m>1.5</m> feet means that there is water from
-              <m>x = 0.34527</m> to <m>x = 1.84527</m>.
-              To find the work done to pump the water until <m>0.5</m> feet remain in the tank (i.e. to a level where <m>x = 1.34527</m>),
+              <m>x = 0.5</m> to <m>x = 2</m>.
+              To find the work done to pump the water until <m>0.5</m> feet remain in the tank (i.e. to a level where <m>x = 1.5</m>),
               we have to first find the weight of a typical slice,
               which requires us to know the volume of such a slice.
               Observe that for a slice at depth <m>x</m>,
-              <me permid="Lfm">
-                V_{\text{slice}} \approx \pi \left( 3\cos \left( \frac{x^3}{4} \right) \right)^2 \triangle x
+              <me>
+                V_{\text{slice}} \approx \pi \left( 3 - \frac{3}{8}x^3 \right)^2 \triangle x
               </me>.
               Since water weighs <m>62.4</m> pounds per cubic foot, the weight
               (and thus force to be exerted)
               of such a slice is
-              <me permid="rmv">
-                F_{\text{slice}} \approx 62.4 \cdot 9 \cdot \pi \cos^2 \left( \frac{x^3}{4} \right) \triangle x
+              <me>
+                F_{\text{slice}} \approx 62.4 \pi \left( 3 - \frac{3}{8}x^3 \right)^2 \triangle x
               </me>.
               Finally, the work done to pump such a slice to the top of the tank requires the slice to move <m>x</m> units,
               and thus work for that slice is
-              <me permid="XtE">
-                W_{\text{slice}} \approx x \cdot 561.6 \pi \cos^2 \left( \frac{x^3}{4} \right) \triangle x
+              <me>
+                W_{\text{slice}} \approx x \cdot 62.4 \pi \left( 3 - \frac{3}{8}x^3 \right)^2 \triangle x
               </me>.
               To find the total work accomplished,
-              we use a definite integral to sum the work done on each slice from <m>x = 0.34527</m>
-              (the top of the water when the tank is initially full to <m>1.84527</m> feet)
-              to <m>x = 1.34527</m>
+              we use a definite integral to sum the work done on each slice from <m>x = 0.5</m>
+              (the top of the water when the tank is initially filled to a depth of <m>1.5</m> feet)
+              to <m>x = 1.5</m>
               (the height of the water after <m>1</m> foot has been emptied).
               Thus,
-              <me permid="DAN">
-                W = \int_{0.34527}^{1.34527}  561.6 \pi \cdot x \cos^2 \left( \frac{x^3}{4} \right) \, dx
+              <me>
+                W = \int_{0.5}^{1.5}  62.4 \pi \cdot x \left( 3 - \frac{3}{8}x^3 \right)^2 \, dx
               </me>.
-              Evaluating the integral, we find <m>W \approx 1353.55</m> foot-pounds.
+              Evaluating the integral, we find <m>W \approx 1185.49</m> foot-pounds.
             </p>
           </li>
-
-          <li permid="CQT">
-            <p permid="xbH">
+          <li>
+            <p>
               If instead we envision the tank not as a solid of revolution but as a trough,
               where the two-dimensional figure above forms one end of a tank that is 10 feet long,
               we now have a similar problem but with slices that are thin rectangular slabs,
@@ -188,53 +161,52 @@
               Note that each such slice is <m>2 f(x)</m> wide, <m>10</m> feet long,
               and <m>\triangle x</m> thick.
               Thus, for a slice at depth <m>x</m>,
-              <me permid="jHW">
-                V_{\text{slice}} \approx 2 \left( 3\cos \left( \frac{x^3}{4} \right) \right) \cdot 10 \cdot \triangle x
+              <me>
+                V_{\text{slice}} \approx 2 \left( 3 - \frac{3}{8}x^3 \right) \cdot 10 \cdot \triangle x
               </me>.
               Since water weighs <m>62.4</m> pounds per cubic foot, the weight
               (and thus force to be exerted)
               of such a slice is
-              <me permid="PPf">
-                F_{\text{slice}} \approx 62.4 \cdot 60 \cos \left( \frac{x^3}{4} \right) \triangle x
+              <me>
+                F_{\text{slice}} \approx 62.4 \cdot 20 \left( 3 - \frac{3}{8}x^3 \right) \triangle x = 1248 \left( 3 - \frac{3}{8}x^3 \right) \triangle x
               </me>.
               Finally, the work done to pump such a slice to the top of the tank requires the slice to move <m>x</m> units,
               and thus work for that slice is
-              <me permid="vWo">
-                W_{\text{slice}} \approx x \cdot 3744 \cos \left( \frac{x^3}{4} \right) \triangle x
+              <me>
+                W_{\text{slice}} \approx x \cdot 1248 \left( 3 - \frac{3}{8}x^3 \right) \triangle x
               </me>.
               Assuming that the tank is completely full,
-              to lower the tank by <m>h</m> feet,
+              to lower the water by <m>h</m> feet,
               we consider slices from <m>x = 0</m> to <m>x = h</m>,
               and thus using a definite integral to sum the work required for each slice,
               we find that the total work is
-              <me permid="cdx">
-                W = \int_0^h  3744 x \cos \left( \frac{x^3}{4} \right) \, dx
+              <me>
+                W = \int_0^h  1248 x \left( 3 - \frac{3}{8}x^3 \right) \, dx = \int_0^h \left( 3744x - 468x^4 \right) \, dx = 1872h^2 - 93.6h^5
               </me>.
             </p>
           </li>
-
-          <li permid="iYc">
-            <p permid="diQ">
+          <li>
+            <p>
               For the trough described in (b),
               we now seek to find the total hydrostatic force on one of the ends of the tank when it is completely full.
               First, we note that a typical slice at location <m>x</m> will be at a depth of <m>x</m> feet below the water and have area
-              <me permid="IkG">
-                A_{\text{slice}} \approx 2 f(x) \triangle x = 2 \left( 3\cos \left( \frac{x^3}{4} \right) \right) \triangle x
+              <me>
+                A_{\text{slice}} \approx 2 f(x) \triangle x = 2 \left( 3 - \frac{3}{8}x^3 \right) \triangle x
               </me>.
               At any point on this slice,
               which again lies at depth <m>x</m>, the pressure exerted is
-              <me permid="orP">
+              <me>
                 P_{\text{slice}} \approx 62.4 x
               </me>
               since pressure is the weight density of water times depth.
               Finally, since <m>F = P \cdot A</m>,
               the total force water is exerting on this slice is
-              <me permid="UyY">
-                F_{\text{slice}} = P_{\text{slice}} \cdot A_{\text{slice}} \approx 62.4 x \cdot 6 \cos \left( \frac{x^3}{4} \right) \triangle x
+              <me>
+                F_{\text{slice}} = P_{\text{slice}} \cdot A_{\text{slice}} \approx 62.4 x \cdot 2 \left( 3 - \frac{3}{8}x^3 \right) \triangle x
               </me>.
               Integrating to sum the total force, we find that
-              <me permid="AGh">
-                F = \int_0^{1.84527} 374.4 x \cos \left( \frac{x^3}{4} \right) \, dx \approx 462.637
+              <me>
+                F = \int_0^{2} 124.8 x \left( 3 - \frac{3}{8}x^3 \right) \, dx = 449.28
               </me>
               pounds.
             </p>

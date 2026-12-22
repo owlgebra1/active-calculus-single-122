@@ -18,7 +18,7 @@
       <li>
         <p>
           How do we evaluate indefinite integrals that involve products of basic functions such as
-          <m>\int x \sin(x) \, dx</m> and <m>\int x e^x \, dx</m>?
+          <m>\int x e^x \, dx</m> and <m>\int x \ln(x) \, dx</m>?
         </p>
       </li>
 
@@ -41,7 +41,7 @@
       In <xref ref="sec-5-3-substitution">Section</xref>,
       we learned the technique of <m>u</m>-substitution for evaluating indefinite integrals.
       For example, the indefinite integral
-      <m>\int x^3 \sin(x^4) \, dx</m> is perfectly suited to <m>u</m>-substitution,
+      <m>\int x^3 e^{x^4} \, dx</m> is perfectly suited to <m>u</m>-substitution,
       because one factor is a composite function and the other factor is the derivative
       (up to a constant) of the inner function.
       Recognizing the algebraic structure of a function can help us to find its antiderivative.
@@ -53,17 +53,17 @@
       For instance,
       suppose we are interested in evaluating the indefinite integral
       <me>
-        \int x \sin(x) \, dx
+        \int x e^x \, dx
       </me>.
     </p>
 
     <p>
       The integrand is the product of the basic functions
-      <m>f(x) = x</m> and <m>g(x) = \sin(x)</m>.
+      <m>f(x) = x</m> and <m>g(x) = e^x</m>.
       We know that it is relatively complicated to compute the derivative of the product of two functions,
       so we should expect that antidifferentiating a product should be similarly involved.
       Intuitively, we expect that evaluating
-      <m>\int x \sin(x) \, dx</m> will involve somehow reversing the Product Rule.
+      <m>\int x e^x \, dx</m> will involve somehow reversing the Product Rule.
     </p>
 
     <p>
@@ -71,7 +71,7 @@
       we refresh our understanding of the Product Rule and then investigate some indefinite integrals that involve products of basic functions.
     </p>
 
-    <xi:include href="./previews/PA-5-4-WW.xml"/>
+    
     <xi:include href="./previews/PA-5-4.xml"/>
   </subsection>
 
@@ -145,7 +145,7 @@
         <p>
           Evaluate the indefinite integral
           <me>
-            \int x\cos(x) \, dx
+            \int xe^{3x} \, dx
           </me>
           using integration by parts.
         </p>
@@ -155,8 +155,8 @@
           When we use integration by parts,
           we have a choice for <m>u</m> and <m>dv</m>.
           In this problem,
-          we can either let <m>u = x</m> and <m>dv = \cos(x) \, dx</m>,
-          or let <m>u = \cos(x)</m> and <m>dv = x \, dx</m>.
+          we can either let <m>u = x</m> and <m>dv = e^{3x} \, dx</m>,
+          or let <m>u = e^{3x}</m> and <m>dv = x \, dx</m>.
           While there is not a universal rule for how to choose <m>u</m> and <m>dv</m>,
           a good guideline is this:
           do so in a way that <m>\int v \, du</m> is at least as simple as the original problem <m>\int u \, dv</m>.
@@ -165,27 +165,27 @@
         <p>
           This leads us to choose<fn>
           Observe that if we considered the alternate choice,
-          and let <m>u = \cos(x)</m> and <m>dv = x \, dx</m>,
-          then <m>du = -\sin(x) \, dx</m> and <m>v = \frac{1}{2}x^2</m>,
-          from which we would write <m>\int x\cos(x) \, dx = \frac{1}{2}x^2 \cos(x) - \int \frac{1}{2}x^2 (-\sin(x)) \, dx</m>.
+          and let <m>u = e^{3x}</m> and <m>dv = x \, dx</m>,
+          then <m>du = 3e^{3x} \, dx</m> and <m>v = \frac{1}{2}x^2</m>,
+          from which we would write <m>\int xe^{3x} \, dx = \frac{1}{2}x^2 e^{3x} - \int \frac{1}{2}x^2 \cdot 3e^{3x} \, dx</m>.
           Thus we have replaced the problem of integrating
-          <m>x \cos(x)</m> with that of integrating <m>\frac{1}{2}x^2 \sin(x)</m>;
+          <m>x e^{3x}</m> with that of integrating <m>\frac{3}{2}x^2 e^{3x}</m>;
           the latter is clearly more complicated,
           which shows that this alternate choice is not as helpful as the first choice.
-          </fn> <m>u = x</m> and <m>dv = \cos(x) \, dx</m>,
+          </fn> <m>u = x</m> and <m>dv = e^{3x} \, dx</m>,
           from which it follows that
-          <m>du = 1 \, dx</m> and <m>v = \sin(x)</m>.
+          <m>du = 1 \, dx</m> and <m>v = \frac{1}{3}e^{3x}</m>.
           With this substitution, the rule for integration by parts tells us that
           <me>
-            \int x \cos(x) \, dx = x \sin(x) - \int \sin(x) \cdot 1 \, dx
+            \int x e^{3x} \, dx = x \cdot \frac{1}{3}e^{3x} - \int \frac{1}{3}e^{3x} \cdot 1 \, dx
           </me>.
         </p>
 
         <p>
-          All that remains to do is evaluate the (simpler) integral <m>\int \sin(x) \cdot 1 \, dx</m>.
+          All that remains to do is evaluate the (simpler) integral <m>\int \frac{1}{3}e^{3x} \cdot 1 \, dx</m>.
           Doing so, we find
           <me>
-            \int x \cos(x) \, dx = x \sin(x) - (-\cos(x)) + C = x\sin(x) + \cos(x) + C
+            \int x e^{3x} \, dx = \frac{1}{3}xe^{3x} - \frac{1}{3} \cdot \frac{1}{3}e^{3x} + C = \frac{1}{3}xe^{3x} - \frac{1}{9}e^{3x} + C
           </me>.
           Observe that when we get to the final stage of evaluating the last remaining antiderivative,
           it is at this step that we include the integration constant,
@@ -200,11 +200,10 @@
       <m>\int u \, dv</m> to that of evaluating <m>\int v \, du</m>.
       This clearly shapes our choice of <m>u</m> and <m>v</m>.
       In <xref ref="Ex-5-4-IBP">Example</xref>,
-      the original integral to evaluate was <m>\int x \cos(x) \,dx</m>,
+      the original integral to evaluate was <m>\int x e^{3x} \,dx</m>,
       and through the substitution provided by integration by parts,
-      we were instead able to evaluate <m>\int \sin(x) \cdot 1 \, dx</m>.
-      Note that the original function <m>x</m> was replaced by its derivative,
-      while <m>\cos(x)</m> was replaced by its antiderivative.
+      we were instead able to evaluate <m>\int \frac{1}{3}e^{3x} \cdot 1 \, dx</m>. Note that the original function <m>x</m> was replaced by its derivative,
+      while <m>e^{3x}</m> was replaced by its antiderivative.
     </p>
 
     <xi:include href="./activities/act-5-4-1.xml"/>
@@ -218,33 +217,33 @@
       Integration by parts allows us to replace one function in a product with its derivative while replacing the other with its antiderivative.
       For instance, consider evaluating
       <me>
-        \int \arctan(x) \, dx
+        \int \ln(x) \, dx
       </me>.
     </p>
 
     <p>
       Initially, this problem seems ill-suited to integration by parts,
       since there does not appear to be a product of functions present.
-      But if we note that <m>\arctan(x) = \arctan(x) \cdot 1</m>,
+      But if we note that <m>\ln(x) = \ln(x) \cdot 1</m>,
       and realize that we know the derivative of
-      <m>\arctan(x)</m> as well as the antiderivative of <m>1</m>,
+      <m>\ln(x)</m> as well as the antiderivative of <m>1</m>,
       we see the possibility for the substitution
-      <m>u = \arctan(x)</m> and <m>dv = 1 \, dx</m>.
+      <m>u = \ln(x)</m> and <m>dv = 1 \, dx</m>.
       We explore this substitution further in <xref ref="act-5-4-2">Activity</xref>.
     </p>
 
     <p>
-      In a related problem, consider <m>\int t^3 \sin(t^2) \, dt</m>.
+      In a related problem, consider <m>\int t^3 e^{t^2} \, dt</m>.
       Observe that
-      there is a composite function present in <m>\sin(t^2)</m>,
+      there is a composite function present in <m>e^{t^2}</m>,
       but there is not an obvious function-derivative pair,
       as we have <m>t^3</m> 
       (rather than simply <m>t</m>)
-      multiplying <m>\sin(t^2)</m>.
+      multiplying <m>e^{t^2}</m>.
       In this problem we use both <m>u</m>-substitution and integration by parts.
       First we write <m>t^3 = t \cdot t^2</m> and consider the indefinite integral
       <me>
-        \int t \cdot t^2 \cdot \sin(t^2) \, dt
+        \int t \cdot t^2 \cdot e^{t^2} \, dt
       </me>.
       We let <m>z = t^2</m> so that <m>dz = 2t \, dt</m>,
       and thus <m>t \, dt = \frac{1}{2} \, dz</m>.
@@ -253,7 +252,7 @@
       Under this <m>z</m>-substitution,
       we now have
       <me>
-        \int t \cdot t^2 \cdot \sin(t^2) \, dt = \int z \cdot \sin(z) \cdot \frac{1}{2} \, dz
+        \int t \cdot t^2 \cdot e^{t^2} \, dt = \int z \cdot e^z \cdot \frac{1}{2} \, dz
       </me>.
     </p>
 
@@ -326,62 +325,48 @@
     </p>
 
     <p>
-      Next, we consider the slightly different scenario.
+      Next, we consider a slightly different scenario.
     </p>
 
     <example>
       <statement>
         <p>
-          Evaluate <m>\int e^t \cos(t) \, dt</m>.
+          Evaluate <m>\int \frac{\ln(t)}{t} \, dt</m> using integration by parts.
         </p>
       </statement>
       <solution>
         <p>
-          We can choose to let <m>u</m> be either <m>e^t</m> or <m>\cos(t)</m>;
-          we pick <m>u = \cos(t)</m>, and thus <m>dv = e^t \, dt</m>.
-          With <m>du = -\sin(t) \, dt</m> and <m>v = e^t</m>,
+          We write the integrand as the product <m>\ln(t) \cdot \frac{1}{t}</m>.
+          We pick <m>u = \ln(t)</m>, and thus <m>dv = \frac{1}{t} \, dt</m>.
+          For <m>t \gt 0</m>, <m>du = \frac{1}{t} \, dt</m> and <m>v = \ln(t)</m>, so
           integration by parts tells us that
-          <me>
-            \int e^t \cos(t) \, dt = e^t \cos(t) - \int e^t (-\sin(t))\, dt
-          </me>,
-          or equivalently that
-          <men xml:id="E_IBPtwice">
-            \int e^t \cos(t) \, dt = e^t \cos(t) + \int e^t \sin(t) \, dt
-          </men>.
-        </p>
-
-        <p>
-          The new integral has the same algebraic structure as the original one.
-          While the overall situation isn't necessarily better than what we started with,
-          it hasn't gotten worse.
-          Thus, we proceed to integrate by parts again.
-          This time we let <m>u = \sin(t)</m> and <m>dv = e^t \, dt</m>,
-          so that <m>du = \cos(t) \, dt</m> and <m>v = e^t</m>,
-          which implies
-          <men xml:id="E_IBPtwice2">
-            \int e^t \cos(t) \, dt = e^t \cos(t) + \left( e^t \sin(t) - \int e^t \cos(t) \, dt \right)
+          <men xml:id="E_IBPreturn">
+            \int \frac{\ln(t)}{t} \, dt = \ln(t) \cdot \ln(t) - \int \ln(t) \cdot \frac{1}{t} \, dt
           </men>.
         </p>
 
         <p>
           We seem to be back where we started,
-          as two applications of integration by parts has led us back to the original problem,
-          <m>\int e^t \cos(t) \, dt</m>.
-          But if we look closely at <xref ref="E_IBPtwice2">Equation</xref>,
+          as integration by parts has led us back to the original problem,
+          <m>\int \frac{\ln(t)}{t} \, dt</m>.
+          But if we look closely at <xref ref="E_IBPreturn">Equation</xref>,
           we see that we can use algebra to solve for the value of the desired integral.
-          Adding <m>\int e^t \cos(t) \, dt</m> to both sides of the equation, we have
+          Adding <m>\int \frac{\ln(t)}{t} \, dt</m> to both sides of the equation, we have
           <me>
-            2 \int e^t \cos(t) \, dt = e^t \cos(t) +  e^t \sin(t)
+            2 \int \frac{\ln(t)}{t} \, dt = \left( \ln(t) \right)^2
           </me>,
           and therefore
           <me>
-            \int e^t \cos(t) \, dt = \frac{1}{2} \left( e^t \cos(t) +  e^t \sin(t) \right) + C
+            \int \frac{\ln(t)}{t} \, dt = \frac{1}{2} \left( \ln(t) \right)^2 + C
           </me>.
         </p>
 
         <p>
           Note that since we never actually encountered an integral we could evaluate directly,
           we didn't have the opportunity to add the integration constant <m>C</m> until the final step.
+          We can check this result in another way:
+          <m>\ln(t)</m> and <m>\frac{1}{t}</m> are a function-derivative pair,
+          and the substitution <m>u = \ln(t)</m> leads to the same antiderivative.
         </p>
       </solution>
     </example>
@@ -400,7 +385,7 @@
         <p>
           Evaluate
           <me>
-            \int_0^{\pi/2} t\sin(t) \, dt
+            \int_0^{2} te^{-t} \, dt
           </me>.
         </p>
       </statement>
@@ -410,9 +395,9 @@
           (using indefinite integral notation)
           and then apply the Fundamental Theorem of Calculus to find that
           <md>
-            <mrow>\int_0^{\pi/2} t\sin(t) \, dt =\mathstrut \amp  \left( -t \cos(t) + \sin(t) \right) \bigg\vert_0^{\pi/2}</mrow>
-            <mrow>=\mathstrut \amp  \left( -\frac{\pi}{2} \cos(\frac{\pi}{2}) + \sin(\frac{\pi}{2}) \right) - \left( -0 \cos(0) + \sin(0) \right)</mrow>
-            <mrow>=\mathstrut \amp  1</mrow>
+            <mrow>\int_0^{2} te^{-t} \, dt =\mathstrut \amp  \left( -te^{-t} - e^{-t} \right) \bigg\vert_0^{2}</mrow>
+            <mrow>=\mathstrut \amp  \left( -2e^{-2} - e^{-2} \right) - \left( -0 \cdot e^{0} - e^{0} \right)</mrow>
+            <mrow>=\mathstrut \amp  1 - 3e^{-2}</mrow>
           </md>.
         </p>
 
@@ -421,13 +406,13 @@
           we can apply integration by parts and work with definite integrals throughout.
           With this method,
           we must remember to evaluate the product <m>uv</m> over the given limits of integration.
-          Using the substitution <m>u = t</m> and <m>dv = \sin(t) \, dt</m>,
-          so that <m>du = dt</m> and <m>v = -\cos(t)</m>, we write
+          Using the substitution <m>u = t</m> and <m>dv = e^{-t} \, dt</m>,
+          so that <m>du = dt</m> and <m>v = -e^{-t}</m>, we write
           <md>
-            <mrow>\int_0^{\pi/2} t\sin(t) \, dt =\mathstrut \amp  -t \cos(t) \bigg\vert_0^{\pi/2} - \int_0^{\pi/2} (-\cos(t)) \, dt</mrow>
-            <mrow>=\mathstrut \amp  -t \cos(t) \bigg\vert_0^{\pi/2}  +  \sin(t) \bigg\vert_0^{\pi/2}</mrow>
-            <mrow>=\mathstrut \amp  \left( -\frac{\pi}{2} \cos(\frac{\pi}{2}) + \sin(\frac{\pi}{2}) \right) - \left( -0 \cos(0) + \sin(0) \right)</mrow>
-            <mrow>=\mathstrut \amp  1</mrow>
+            <mrow>\int_0^{2} te^{-t} \, dt =\mathstrut \amp  -te^{-t} \bigg\vert_0^{2} - \int_0^{2} (-e^{-t}) \, dt</mrow>
+            <mrow>=\mathstrut \amp  -te^{-t} \bigg\vert_0^{2}  -  e^{-t} \bigg\vert_0^{2}</mrow>
+            <mrow>=\mathstrut \amp  \left( -2e^{-2} + 0 \cdot e^{0} \right) - \left( e^{-2} - e^{0} \right)</mrow>
+            <mrow>=\mathstrut \amp  1 - 3e^{-2}</mrow>
           </md>.
         </p>
       </solution>
@@ -450,14 +435,14 @@
       For instance,
       neither <m>u</m>-substitution nor integration by parts proves fruitful for the indefinite integrals
       <me>
-        \int e^{x^2} \, dx \ \ \text{and}  \ \ \int x \tan(x) \, dx
+        \int e^{x^2} \, dx \ \ \text{and}  \ \ \int \frac{e^x}{x} \, dx
       </me>.
       While there are other integration techniques,
       some of which we will consider briefly,
-      none of them enables us to find an algebraic antiderivative for <m>e^{x^2}</m> or <m>x \tan(x)</m>.
+      none of them enables us to find an algebraic antiderivative for <m>e^{x^2}</m> or <m>\frac{e^x}{x}</m>.
       We do know from the Second Fundamental Theorem of Calculus that we can construct an integral antiderivative for each function;
       <m>F(x) = \int_0^x e^{t^2} \, dt</m> is an antiderivative of <m>f(x) = e^{x^2}</m>,
-      and <m>G(x) = \int_0^{x} t \tan(t) \, dt</m> is an antiderivative of <m>g(x) = x \tan(x)</m>.
+      and, for <m>x \gt 0</m>, <m>G(x) = \int_1^{x} \frac{e^t}{t} \, dt</m> is an antiderivative of <m>g(x) = \frac{e^x}{x}</m>.
       But finding an elementary algebraic formula that doesn't involve integrals for either <m>F</m> or <m>G</m> turns out not only to be impossible through <m>u</m>-substitution or integration by parts,
       but indeed impossible altogether.
       Antidifferentiation is much harder in general than differentiation.
@@ -471,8 +456,7 @@
         <li>
           <p>
             Through the method of integration by parts,
-            we can evaluate indefinite integrals that involve products of basic functions such as <m>\int x \sin(x) \, dx</m> and
-            <m>\int x \ln(x) \, dx</m>.
+            we can evaluate indefinite integrals that involve products of basic functions such as <m>\int x e^x \, dx</m> and <m>\int x \ln(x) \, dx</m>.
             Using a substitution enables us to trade one of the functions in the product for its derivative,
             and the other for its antiderivative,
             in an effort to find a different product of functions that is easier to integrate.

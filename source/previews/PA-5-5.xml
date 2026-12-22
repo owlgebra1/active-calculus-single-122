@@ -11,7 +11,7 @@
 <!-- "share and share alike".  All trademarks are the registered marks of  -->
 <!-- their respective owners.                                              -->
 <!-- **********************************************************************-->
-<worksheet component="static" label="ws-PA-5-5">
+<worksheet label="ws-PA-5-5">
    
     <exploration xml:id="PA-5-5">
       <introduction>
@@ -28,10 +28,10 @@
       </introduction>
       <task workspace="8cm" xml:id="PA-5-5-task-0">
         <statement>
-          <p><m>\displaystyle \int x^2 \sin(x^3) \, dx</m>,
-          <nbsp/><m>\displaystyle \int x^2 \sin(x) \, dx</m>,
-          <nbsp/><m>\displaystyle \int \sin(x^3) \, dx</m>,
-          <nbsp/><m>\displaystyle \int x^5 \sin(x^3) \, dx</m></p>
+          <p><m>\displaystyle \int x^2 e^{x^3} \, dx</m>,
+          <nbsp/><m>\displaystyle \int x^2 e^x \, dx</m>,
+          <nbsp/><m>\displaystyle \int e^{x^3} \, dx</m>,
+          <nbsp/><m>\displaystyle \int x^5 e^{x^3} \, dx</m></p>
         </statement>
         <hint/>
          
@@ -39,10 +39,10 @@
       </task>
       <task workspace="9cm" xml:id="PA-5-5-task-1">
         <statement>
-          <p><m>\displaystyle \int \frac{1}{1+x^2} \, dx</m>,
+          <p><m>\displaystyle \int \frac{1}{1+x} \, dx</m>,
           <nbsp/><m>\displaystyle \int \frac{x}{1+x^2} \, dx</m>,
-          <nbsp/><m>\displaystyle \int \frac{2x+3}{1+x^2} \, dx</m>,
-          <nbsp/><m>\displaystyle \int \frac{e^x}{1+(e^x)^2} \, dx</m>,
+          <nbsp/><m>\displaystyle \int \frac{2x+3}{x^2+3x+1} \, dx</m>,
+          <nbsp/><m>\displaystyle \int \frac{e^x}{(1+e^x)^2} \, dx</m>
         </p>
         </statement>
         <hint/>
@@ -53,8 +53,8 @@
         <statement>
           <p><m>\displaystyle \int x \ln(x) \, dx</m>,
           <nbsp/><m>\displaystyle \int \frac{\ln(x)}{x} \, dx</m>,
-          <nbsp/><m>\displaystyle \int \ln(1+x^2) \, dx</m>,
-          <nbsp/><m>\displaystyle \int x\ln(1+x^2) \, dx</m>,
+          <nbsp/><m>\displaystyle \int \ln(1+x) \, dx</m>,
+          <nbsp/><m>\displaystyle \int x\ln(1+x^2) \, dx</m>
         </p>
         </statement>
         <hint/>
@@ -64,9 +64,9 @@
       <task workspace="8cm" xml:id="PA-5-5-task-3">
         <statement>
           <p><m>\displaystyle \int x \sqrt{1-x^2} \, dx</m>,
-          <nbsp/><m>\displaystyle \int \frac{1}{\sqrt{1-x^2}} \, dx</m>,
+          <nbsp/><m>\displaystyle \int \frac{1}{\sqrt{1-x}} \, dx</m>,
           <nbsp/><m>\displaystyle \int \frac{x}{\sqrt{1-x^2}}\, dx</m>,
-          <nbsp/><m>\displaystyle \int \frac{1}{x\sqrt{1-x^2}} \, dx</m>,
+          <nbsp/><m>\displaystyle \int \frac{1}{x\sqrt{1-x^2}} \, dx</m>
         </p>
         </statement>
         <hint/>

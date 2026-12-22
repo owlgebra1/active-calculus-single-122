@@ -43,9 +43,8 @@
 
   <subsection><title>Introduction</title>
     <p>
-      So far, we can differentiate power functions (<m>x^n</m>),
-      exponential functions (<m>a^x</m>),
-      and the two fundamental trigonometric functions (<m>\sin(x)</m> and <m>\cos(x)</m>).
+      So far, we can differentiate power functions (<m>x^n</m>)
+      and exponential functions (<m>a^x</m>).
       With the sum rule and constant multiple rules,
       we can also compute the derivative of combined functions.
     </p>
@@ -55,10 +54,10 @@
         <p>
           Find the derivative of
           <me>
-            f(x) = 7x^{11} - 4 \cdot 9^x + \pi \sin(x) - \sqrt{3}\cos(x)
+            f(x) = 7x^{11} - 4 \cdot 9^x + \pi x^2 - \sqrt{3} \, e^x
           </me>.
           Because <m>f</m> is  a sum of basic functions,
-          we can now quickly say that <m>f'(x) = 77x^{10} - 4 \cdot 9^x \ln(9) + \pi \cos(x) + \sqrt{3} \sin(x)</m>.
+          we can now quickly say that <m>f'(x) = 77x^{10} - 4 \cdot 9^x \ln(9) + 2\pi x - \sqrt{3} \, e^x</m>.
         </p>
       </statement>
     </example>
@@ -66,11 +65,11 @@
     <p>
       What about a product or quotient of two basic functions, such as
       <me>
-        p(z) = z^3 \cos(z)
+        p(z) = z^3 \cdot 4^z
       </me>,
       or
       <me>
-        q(t) = \frac{\sin(t)}{2^t}
+        q(t) = \frac{t^2}{2^t}
       </me>?
     </p>
 
@@ -242,27 +241,27 @@
     <example>
       <statement>
         <p>
-          Use the product rule to differentiate <m>P(z) = z^3 \cdot \cos(z)</m>.
+          Use the product rule to differentiate <m>P(z) = z^3 \cdot 4^z</m>.
         </p>  
       </statement>
       <solution>
         <p>
-          In <m>P(z) = z^3 \cdot \cos(z)</m>, 
-          the first function is <m>z^3</m> and the second function is <m>\cos(z)</m>.
+          In <m>P(z) = z^3 \cdot 4^z</m>, 
+          the first function is <m>z^3</m> and the second function is <m>4^z</m>.
           By the product rule, <m>P'</m> will be given by the first,
           <m>z^3</m>,
           times the derivative of the second,
-          <m>-\sin(z)</m>, plus the second,
-          <m>\cos(z)</m>, times the derivative of the first, <m>3z^2</m>.
+          <m>4^z \ln(4)</m>, plus the second,
+          <m>4^z</m>, times the derivative of the first, <m>3z^2</m>.
           That is,
           <me>
-            P'(z) = z^3(-\sin(z)) + \cos(z) 3z^2 = -z^3 \sin(z) + 3z^2 \cos(z)
+            P'(z) = z^3 \cdot 4^z \ln(4) + 4^z \cdot 3z^2
           </me>.
         </p>
       </solution>
     </example>
 
-    <xi:include href="./activities/act-2-3-1.xml"/>
+    <xi:include href="./activities/act-2-3-1-wb.xml"/>
   </subsection>
 
   <subsection>
@@ -341,23 +340,23 @@
     <example>
       <statement>
         <p>
-          Use the quotient rule to differentiate <m>Q(t) = \dfrac{\sin(t)}{2^t}</m>.
+          Use the quotient rule to differentiate <m>Q(t) = \dfrac{t^2}{2^t}</m>.
         </p>
       </statement>
       <solution>
         <p>
-          Since <m>Q(t) = \frac{\sin(t)}{2^t}</m>,
-          we call  <m>\sin(t)</m> the top function and <m>2^t</m> the bottom function.
+          Since <m>Q(t) = \frac{t^2}{2^t}</m>,
+          we call <m>t^2</m> the top function and <m>2^t</m> the bottom function.
           By the quotient rule,
           <m>Q'</m> is given by the bottom,
           <m>2^t</m>,
-          times the derivative of the top, <m>\cos(t)</m>,
-          minus the top, <m>\sin(t)</m>,
+          times the derivative of the top, <m>2t</m>,
+          minus the top, <m>t^2</m>,
           times the derivative of the bottom,
           <m>2^t \ln(2)</m>, all over the bottom squared, <m>(2^t)^2</m>.
           That is,
           <me>
-            Q'(t) = \frac{2^t \cos(t) - \sin(t) 2^t \ln(2)}{(2^t)^2}
+            Q'(t) = \frac{2^t \cdot 2t - t^2 \cdot 2^t \ln(2)}{(2^t)^2}
           </me>.
         </p>
 
@@ -366,7 +365,7 @@
           it is possible to simplify <m>Q'(t)</m> by removing a factor of <m>2^t</m> from both the numerator and denominator,
           so that
           <me>
-            Q'(t) = \frac{\cos(t) - \sin(t) \ln(2)}{2^t}
+            Q'(t) = \frac{2t - t^2 \ln(2)}{2^t}
           </me>.
         </p>
       </solution>
@@ -378,7 +377,7 @@
       as we don't want to execute the quotient rule correctly but then make an algebra error.
     </p>
 
-    <xi:include href="./activities/act-2-3-2.xml"/>
+    <xi:include href="./activities/act-2-3-2-wb.xml"/>
   </subsection>
 
   <subsection>
@@ -392,7 +391,7 @@
         <p>
           Determine the derivative of the function
           <me>
-            f(x) = x\sin(x) + \frac{x^2}{\cos(x) + 2}
+            f(x) = x \cdot 3^x + \frac{x^2}{5^x + 2}
           </me>.
           Clearly state which derivative rules you use and how they were applied.
         </p>
@@ -408,8 +407,8 @@
           This is demonstrated both in this example and the one that follows.
           </fn> to get
           <md>
-            <mrow>f'(x) \amp= \frac{d}{dx} \left[ x\sin(x) + \frac{x^2}{\cos(x) + 2} \right]</mrow>
-            <mrow>\amp= \frac{d}{dx} \left[ x\sin(x) \right] + \frac{d}{dx}\left[ \frac{x^2}{\cos(x) + 2} \right]</mrow>
+            <mrow>f'(x) \amp= \frac{d}{dx} \left[ x \cdot 3^x + \frac{x^2}{5^x + 2} \right]</mrow>
+            <mrow>\amp= \frac{d}{dx} \left[ x \cdot 3^x \right] + \frac{d}{dx}\left[ \frac{x^2}{5^x + 2} \right]</mrow>
           </md>
         </p>
 
@@ -420,8 +419,8 @@
           so the quotient rule is required.
           Applying these rules respectively, we find that
           <md>
-            <mrow>f'(x) \amp= \left( x \cos(x) + \sin(x) \right) + \frac{(\cos(x) + 2) 2x - x^2(-\sin(x))}{(\cos(x) + 2)^2}</mrow>
-            <mrow>\amp= x \cos(x) + \sin(x) + \frac{2x\cos(x) + 4x + x^2\sin(x)}{(\cos(x) + 2)^2}</mrow>
+            <mrow>f'(x) \amp= \left( x \cdot 3^x \ln(3) + 3^x \cdot 1 \right) + \frac{(5^x + 2) \cdot 2x - x^2 \cdot 5^x \ln(5)}{(5^x + 2)^2}</mrow>
+            <mrow>\amp= x \cdot 3^x \ln(3) + 3^x + \frac{2x \cdot 5^x + 4x - x^2 \cdot 5^x \ln(5)}{(5^x + 2)^2}</mrow>
           </md>.
         </p>
       </solution>
@@ -468,7 +467,7 @@
       The best way to become proficient at this process is to do a large number of examples.
     </p>
 
-    <xi:include href="./activities/act-2-3-3.xml"/>
+    <xi:include href="./activities/act-2-3-3-wb.xml"/>
 
     <p>
       As the algebraic complexity of the functions we are able to differentiate continues to increase,

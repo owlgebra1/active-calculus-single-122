@@ -27,17 +27,11 @@
   <exercise label="Library__Michigan__Chap3Sec7__Q11.pg">
     <webwork source="Library/Michigan/Chap3Sec7/Q11.pg"/>
   </exercise>
-  <exercise label="Library__Michigan__Chap3Sec7__Q15.pg">
-    <webwork source="Library/Michigan/Chap3Sec7/Q15.pg"/>
-  </exercise>
   <exercise label="Library__Michigan__Chap3Sec7__Q29.pg">
     <webwork source="Library/Michigan/Chap3Sec7/Q29.pg"/>
   </exercise>
   <exercise label="Library__Michigan__Chap3Sec7__Q25.pg">
     <webwork source="Library/Michigan/Chap3Sec7/Q25.pg"/>
-  </exercise>
-  <exercise label="csafranski__2.7HW_prob9.pg">
-    <webwork source="csafranski/2.7HW_prob9.pg"/>
   </exercise>
   <exercise label="Library__UCSB__Stewart5_3_6__Stewart5_3_6_27__Stewart5_3_6_27.pg">
         <webwork source="csafranski/2.7HW_prob10.pg"/>
@@ -158,53 +152,52 @@
   </exercise>
   <exercise permid="OtE">
     <statement>
-      <p permid="MiS">
-        For the curve given by the equation <m>\sin(x+y) + \cos(x-y) = 1</m>,
-        find the equation of the tangent line to the curve at the point <m>(\frac{\pi}{2}, \frac{\pi}{2})</m>.
+      <p>
+        For the curve given by the equation <m>e^{x-y} + (x+y)^2 = 5</m>,
+        find the equation of the tangent line to the curve at the point <m>(1, 1)</m>.
       </p>
     </statement>
-    <answer permid="Tdx">
-      <p permid="TNr">
-        <m>y = \frac{\pi}{2} - \left(x-\frac{\pi}{2}\right)</m>.
+    <answer>
+      <p>
+        <m>y = 1 - \frac{5}{3}(x-1)</m>.
       </p>
-      <sidebyside width="50%" permid="Rok">
-        <image source="images/2_7_Ez2Soln"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image>
+      <sidebyside width="50%">
+        <image source="images/2_7_Ez2_expcurve"><description><p>A portion of the curve given by <m>e^{x-y} + (x+y)^2 = 5</m>, which opens to the upper left and passes through the point <m>(1,1)</m>.  The tangent line to the curve at <m>(1,1)</m> is also shown; it falls steeply from left to right.</p></description></image>
       </sidebyside>
     </answer>
-    <solution permid="mWo">
-      <p permid="brQ">
+    <solution>
+      <p>
         First we need to find the slope of the line tangent to the curve,
         or <m>\frac{dy}{dx}</m>.
         To do so, we differentiate both sides of the equation with respect to <m>x</m>,
         treating <m>y</m> as a function of <m>x</m> to obtain
-        <md permid="BJN">
-          <mrow>\frac{d}{dx} \left( \sin(x+y) + \cos(x-y) \right) &amp;= \frac{d}{dx}(1)</mrow>
-          <mrow>\cos(x+y) \left(1+\frac{dy}{dx}\right) - \sin(x-y)\left(1-\frac{dy}{dx}\right) &amp;= 0</mrow>
+        <md>
+          <mrow>\frac{d}{dx} \left[ e^{x-y} + (x+y)^2 \right] &amp;= \frac{d}{dx}[5]</mrow>
+          <mrow>e^{x-y} \left(1-\frac{dy}{dx}\right) + 2(x+y)\left(1+\frac{dy}{dx}\right) &amp;= 0</mrow>
         </md>.
         Distributing on the left side of the equation,
-        <me permid="dhd">
-          \cos(x+y) + \cos(x+y)\frac{dy}{dx} - \sin(x-y) + \sin(x-y)\frac{dy}{dx} = 0
+        <me>
+          e^{x-y} - e^{x-y}\frac{dy}{dx} + 2(x+y) + 2(x+y)\frac{dy}{dx} = 0
         </me>.
-        Removing a factor of <m>\frac{dy}{dx}</m> from two terms on the right and moving the other two terms to the righthand side,
-        <me permid="Jom">
-          \frac{dy}{dx} \left(\cos(x+y) + \sin(x-y) \right) =  \sin(x-y) - \cos(x+y)
+        Removing a factor of <m>\frac{dy}{dx}</m> from two terms on the left and moving the other two terms to the righthand side,
+        <me>
+          \frac{dy}{dx} \left(2(x+y) - e^{x-y} \right) =  -2(x+y) - e^{x-y}
         </me>.
         Therefore,
-        <me permid="pvv">
-          \frac{dy}{dx} = \frac{\sin(x-y) - \cos(x+y)}{\cos(x+y) + \sin(x-y)}
+        <me>
+          \frac{dy}{dx} = \frac{-2(x+y) - e^{x-y}}{2(x+y) - e^{x-y}}
         </me>.
-        At the point <m>\left(\frac{\pi}{2}, \frac{\pi}{2}\right)</m> we have that
-        <me permid="VCE">
-          \frac{dy}{dx}\biggm|_{\left(\frac{\pi}{2}, \frac{\pi}{2}\right)} = \frac{\sin(0)-\cos(\pi)}{\cos(\pi) + \sin(0)} = -1
+        At the point <m>(1,1)</m> we have that
+        <me>
+          \left. \frac{dy}{dx} \right|_{(1,1)} = \frac{-2(2) - e^{0}}{2(2) - e^{0}} = -\frac{5}{3}
         </me>.
         Therefore, the equation of the line tangent to the curve at the point
-        <m>\left(\frac{\pi}{2}, \frac{\pi}{2}\right)</m> is <m>y = \frac{\pi}{2} - \left(x-\frac{\pi}{2}\right)</m>.
-        A portion of the graph of the curve defined by
-        <m>\sin(x+y) + \cos(x-y) = 1</m> and the tangent line to the curve at the point
-        <m>\left(\frac{\pi}{2}, \frac{\pi}{2}\right)</m> are shown in the following figure.
+        <m>(1,1)</m> is <m>y = 1 - \frac{5}{3}(x-1)</m>.
+        A portion of the graph of the curve and the tangent line to the curve at the point
+        <m>(1,1)</m> are shown in the following figure.
       </p>
-      <sidebyside width="50%" permid="xvt">
-        <image source="images/2_7_Ez2Soln"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image>
+      <sidebyside width="50%">
+        <image source="images/2_7_Ez2_expcurve"><description><p>A portion of the curve given by <m>e^{x-y} + (x+y)^2 = 5</m>, which opens to the upper left and passes through the point <m>(1,1)</m>.  The tangent line to the curve at <m>(1,1)</m> is also shown; it falls steeply from left to right.</p></description></image>
       </sidebyside>
     </solution>
   </exercise>

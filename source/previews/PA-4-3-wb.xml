@@ -11,7 +11,7 @@
 <!-- "share and share alike".  All trademarks are the registered marks of  -->
 <!-- their respective owners.                                              -->
 <!-- **********************************************************************-->
-<worksheet component="static" label="ws-PA-4-3">
+<worksheet label="ws-PA-4-3">
    
     <exploration xml:id="PA-4-3">
       <introduction>

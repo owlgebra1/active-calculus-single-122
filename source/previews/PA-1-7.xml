@@ -21,8 +21,8 @@
   </p>
   <p>  
     <alert>Note</alert>: to the right of <m>x = 2</m>,
-    the graph of <m>f</m> is exhibiting infinite oscillatory behavior similar to the function
-    <m>\sin(\frac{\pi}{x})</m> <!-- this used to xref to Ex-1-2-Limits from Section 1.2 -->.  Assume that <m>f(2) = -2.5</m>.
+    the graph of <m>f</m> is exhibiting infinite oscillatory behavior:
+    as <m>x</m> gets closer and closer to <m>2</m>, the graph rises and falls more and more rapidly and never settles down to a single value.  Assume that <m>f(2) = -2.5</m>.
   </p>
           <image width="47%" source="images/1_7_PA1"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image>
       </introduction>

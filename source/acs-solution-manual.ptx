@@ -113,8 +113,6 @@
     <xi:include href="./chap-4.xml" />
     <xi:include href="./chap-5.xml" />
     <xi:include href="./chap-6.xml" />
-    <xi:include href="./chap-7.xml" />
-    <xi:include href="./chap-8.xml" />
     <backmatter>
       <xi:include href="app-integral-table.ptx" />
     <colophon>

@@ -49,53 +49,55 @@
       <task workspace="6cm" xml:id="act-5-4-1-task-1">
         <statement>
           <p>
-            <m>\displaystyle \int 4x \sin(3x) \, dx</m>
+            <m>\displaystyle \int 4x e^{3x} \, dx</m>
           </p>
         </statement>
         <hint>
           <p>
-            Let <m>dv=\sin(3x)dx</m></p>
+            Let <m>dv=e^{3x} \, dx</m>.
+          </p>
         </hint>
         <answer>
-          <p><m>\displaystyle  \int 4x \sin(3x) dx = -\dfrac{4}{3} x \cos(3x) + \frac{4}{9} \sin(3x) + c </m>.
+          <p>
+            <m>\displaystyle \int 4x e^{3x} \, dx = \frac{4}{3} x e^{3x} - \frac{4}{9} e^{3x} + c</m>.
           </p>
         </answer>
         <solution>
           <p>
-            Using <m>u = 4x</m> and <m>dv = \sin(3x) dx</m>,
-            we obtain <m>du = 4 dx</m> and <m>v = -\dfrac{1}{3} \cos(3x)</m>.
+            Using <m>u = 4x</m> and <m>dv = e^{3x} \, dx</m>,
+            we obtain <m>du = 4 \, dx</m> and <m>v = \frac{1}{3} e^{3x}</m>.
             So
-            <md><mrow>\int 4x \sin(3x) dx \amp = -\dfrac{4}{3} x \cos(3x) + \dfrac{4}{3} \int \cos(3x) dx</mrow><mrow>\amp = -\dfrac{4}{3} x \cos(3x) + \frac{4}{9} \sin(3x) + c</mrow></md>
+            <md><mrow>\int 4x e^{3x} \, dx \amp = \frac{4}{3} x e^{3x} - \frac{4}{3} \int e^{3x} \, dx</mrow><mrow>\amp = \frac{4}{3} x e^{3x} - \frac{4}{9} e^{3x} + c</mrow></md>
             We check using differentiation as follows:
-            <md><mrow>\frac{d}{dx} \left( -\dfrac{4}{3} x \cos(3x) + \frac{4}{9} \sin(3x) + c \right) \amp = \left( 4x \sin(3x) - \frac{4}{3} \cos(3x) \right) + \frac{4}{3} \cos(3x)</mrow><mrow>\amp = 4x \sin(3x)</mrow></md></p>
+            <md><mrow>\frac{d}{dx} \left[ \frac{4}{3} x e^{3x} - \frac{4}{9} e^{3x} + c \right] \amp = \left( 4x e^{3x} + \frac{4}{3} e^{3x} \right) - \frac{4}{3} e^{3x}</mrow><mrow>\amp = 4x e^{3x}</mrow></md>
+          </p>
         </solution>
       </task>
       <task workspace="6.5cm" xml:id="act-5-4-1-task-2">
         <statement>
           <p>
-            <m>\displaystyle \int z \sec^2(z) \,dz</m>
-          </p>
-          <p>
-            <alert>Note</alert>: after applying integration by parts, we need to evaluate <m>\int \tan(z) \, dz</m>.  To do so, recall that <m>\tan(z) = \frac{\sin(z)}{\cos(z)}</m> and think about a <m>u</m>-substitution that leads to an antiderivative for <m>\tan(z)</m>.
+            <m>\displaystyle \int z \sqrt{z+1} \,dz</m>
           </p>
         </statement>
         <hint>
           <p>
-            Remember that <m>\int \sec^2(z) \,dz = \tan(z)</m>.
+            Remember that <m>\int \sqrt{z+1} \,dz = \frac{2}{3}(z+1)^{3/2} + c</m>.
           </p>
         </hint>
         <answer>
-          <p><m>\displaystyle  \int z \sec^2(z) dz = z \tan(z) + \ln |\cos(z)| + c </m>.
+          <p>
+            <m>\displaystyle \int z \sqrt{z+1} \,dz = \frac{2}{3}z(z+1)^{3/2} - \frac{4}{15}(z+1)^{5/2} + c</m>.
           </p>
         </answer>
         <solution>
           <p>
-            Using <m>u = z</m> and <m>dv = \sec^2(z) dz</m>,
-            we obtain <m>du = dz</m> and <m>v = \tan(z)</m>.
+            Using <m>u = z</m> and <m>dv = \sqrt{z+1} \, dz</m>,
+            we obtain <m>du = dz</m> and <m>v = \frac{2}{3}(z+1)^{3/2}</m>.
             So
-            <md><mrow>\int z \sec^2(z) dz \amp = z \tan(z) - \int \tan(z) dz</mrow><mrow>\amp = z \tan(z) + \ln |\cos(z)| + c</mrow></md>
+            <md><mrow>\int z \sqrt{z+1} \, dz \amp = \frac{2}{3}z(z+1)^{3/2} - \frac{2}{3} \int (z+1)^{3/2} \, dz</mrow><mrow>\amp = \frac{2}{3}z(z+1)^{3/2} - \frac{2}{3} \cdot \frac{2}{5}(z+1)^{5/2} + c</mrow><mrow>\amp = \frac{2}{3}z(z+1)^{3/2} - \frac{4}{15}(z+1)^{5/2} + c</mrow></md>
             We check using differentiation as follows:
-            <md><mrow>\frac{d}{dz} \left( z \tan(z) + \ln (\cos(z)) + c \right) \amp = z\sec^2(z) + \tan(z) - \frac{\sin(z)}{\cos(z)}</mrow><mrow>\amp = z\sec^2(z) + \tan(z) - \tan(z)</mrow><mrow>\amp = z \sec^2(z)</mrow></md></p>
+            <md><mrow>\frac{d}{dz} \left[ \frac{2}{3}z(z+1)^{3/2} - \frac{4}{15}(z+1)^{5/2} + c \right] \amp = \left( z(z+1)^{1/2} + \frac{2}{3}(z+1)^{3/2} \right) - \frac{2}{3}(z+1)^{3/2}</mrow><mrow>\amp = z \sqrt{z+1}</mrow></md>
+          </p>
         </solution>
       </task>
       <task workspace="7cm" xml:id="act-5-4-1-task-3">

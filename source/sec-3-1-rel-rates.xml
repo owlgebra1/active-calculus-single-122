@@ -335,11 +335,10 @@
       we might use the Pythagorean Theorem to relate the legs of the triangle.
       But in the conical tank,
       the fact that the water fills the tank in such a way that that the ratio of radius to depth is constant turns out to be the important relationship.
-      In other situations where a changing angle is involved,
-      trigonometric functions may provide the means to find relationships among various parts of the triangle.
+      In every such problem, drawing a careful figure and labeling both the quantities that change and the quantities that stay constant helps us see which relationship to use.
     </p>
 
-    <xi:include href="./activities/act-3-1-2.xml"/>
+    <xi:include href="./activities/act-3-1-2-wb.xml"/>
 
     <p>
       In addition to finding instantaneous rates of change at specific instants,

@@ -46,13 +46,13 @@
         (in seconds)
         is given by the graph in <xref ref="F-1-1-Ez1">Figure</xref>.
         In this problem,
-        you may base your answers on estimates from the graph or use the fact that the jumper's height function is given by <m>s(t) = 100\cos(0.75t) \cdot e^{-0.2t}+100</m>.
+        you may base your answers on estimates from the graph or use the fact that the jumper's height function is given by <m>s(t) = (100 + 50t - 65t^2 + 8t^3) \cdot e^{-0.5t} + 100</m>.
       </p>
       <figure xml:id="F-1-1-Ez1" permid="nqA">
         <caption>A bungee jumper's height function.</caption>
-        <image width="40%" source="images/1_1_Ez1"><description>
+        <image width="40%" source="images/1_1_Ez1_jump"><description>
           <p>
-            The function <m>s(t) = 100\cos(0.75t) \cdot e^{-0.2t}+100</m> is graphed on the interval <m>0 \le t \le 20</m>.  The corresponding <m>y</m>-values range up to <m>y = 200</m> at the point <m>(0,s(0))</m>.  The curve falls from <m>(0,200)</m> to approximately <m>(4,55)</m>, and then rises again to approximately <m>(8,120)</m>, and then falls and rises once more before mostly leveling off to a height of <m>y = 100</m> around <m>t=20</m>.
+            The function <m>s(t) = (100 + 50t - 65t^2 + 8t^3) \cdot e^{-0.5t} + 100</m> is graphed on the interval <m>0 \le t \le 20</m>.  The corresponding <m>y</m>-values range up to <m>y = 200</m> at the point <m>(0,s(0))</m>.  The curve falls from <m>(0,200)</m> to approximately <m>(3.7,69)</m>, rises again to approximately <m>(10.4,114)</m>, and then falls gradually, leveling off toward a height of <m>y = 100</m> around <m>t=20</m>.
           </p>
         </description></image>
       </figure>
@@ -99,16 +99,16 @@
         <ol marker="a." permid="WdU">
           <li permid="LEP">
             <p permid="pBm">
-              <m>s(15)-s(0) \approx -98.75</m>.
+              <m>s(15)-s(0) \approx -92.69</m>.
             </p>
           </li>
           <li permid="rLY">
             <p permid="VIv">
               <md permid="sat">
-                <mrow>AV_{[0,15]} &amp;= \frac{s(15)-s(0)}{15-0} \approx  -6.58</mrow>
-                <mrow>AV_{[0,2]} &amp;= \frac{s(2)-s(0)}{2-0} \approx  -47.63</mrow>
-                <mrow>AV_{[1,6]} &amp;= \frac{s(6)-s(1)}{6-1} \approx  -13.25</mrow>
-                <mrow>AV_{[8,10]} &amp;= \frac{s(10)-s(8)}{10-8} \approx  -7.35</mrow>
+                <mrow>AV_{[0,15]} &amp;= \frac{s(15)-s(0)}{15-0} \approx -6.18</mrow>
+                <mrow>AV_{[0,2]} &amp;= \frac{s(2)-s(0)}{2-0} \approx -49.26</mrow>
+                <mrow>AV_{[1,6]} &amp;= \frac{s(6)-s(1)}{6-1} \approx -13.39</mrow>
+                <mrow>AV_{[8,10]} &amp;= \frac{s(10)-s(8)}{10-8} \approx 3.08</mrow>
               </md>
             </p>
           </li>
@@ -120,13 +120,12 @@
           </li>
           <li permid="Eaq">
             <p permid="hWN">
-              <m>\frac{21.31+22.25}{2} = 21.78</m> feet per second.
+              <m>\frac{11.11+11.45}{2} = 11.28</m> feet per second.
             </p>
           </li>
           <li permid="khz">
             <p permid="OdW">
-              The average velocities are negative;
-              the instantaneous velocity was positive.
+              The average velocities on <m>[0,15]</m>, <m>[0,2]</m>, and <m>[1,6]</m> are negative; the average velocity on <m>[8,10]</m> and the instantaneous velocity at <m>t = 5</m> are positive.
               Downward motion corresponds to negative average velocity;
               upward motion to positive average velocity.
             </p>
@@ -139,11 +138,11 @@
         <ol marker="a." permid="dIt">
           <li permid="QoI">
             <p permid="ulf">
-              Since <m>s(0) = 100\cos(0)e^{0}+100 = 200</m> and <m>s(15) = 100\cos(11.25)e^{-3}+100 \approx 101.25</m>,
+              Since <m>s(0) = 100e^{0}+100 = 200</m> and <m>s(15) = 13225e^{-7.5}+100 \approx 107.31</m>,
               the bungee jumper's change in vertical position between <m>t=0</m>
               <m>t=15</m> is
               <me permid="YhC">
-                s(15)-s(0) \approx -98.75
+                s(15)-s(0) \approx -92.69
               </me>.
             </p>
           </li>
@@ -153,12 +152,12 @@
               <me permid="EoL">
                 AV_{[a,b]} = \frac{s(b)-s(a)}{b-a}
               </me>.
-              Using the approximations from part (a) and <m>s(1) \approx 159.91, \ \ s(2) \approx 104.74, \ \ s(6) \approx 93.65, \ \ s(8) \approx 119.39, \ \ s(10) \approx 104.69</m>, we have
+              Using the approximations from part (a) and <m>s(1) \approx 156.41, \ \ s(2) \approx 101.47, \ \ s(6) \approx 89.44, \ \ s(8) \approx 107.99, \ \ s(10) \approx 114.15</m>, we have
               <md permid="kvU">
-                <mrow>AV_{[0,15]} &amp;= \frac{s(15)-s(0)}{15-0} \approx  -6.58</mrow>
-                <mrow>AV_{[0,2]} &amp;= \frac{s(2)-s(0)}{2-0} \approx  -47.63</mrow>
-                <mrow>AV_{[1,6]} &amp;= \frac{s(6)-s(1)}{6-1} \approx  -13.25</mrow>
-                <mrow>AV_{[8,10]} &amp;= \frac{s(10)-s(8)}{10-8} \approx  -7.35</mrow>
+                <mrow>AV_{[0,15]} &amp;= \frac{s(15)-s(0)}{15-0} \approx -6.18</mrow>
+                <mrow>AV_{[0,2]} &amp;= \frac{s(2)-s(0)}{2-0} \approx -49.26</mrow>
+                <mrow>AV_{[1,6]} &amp;= \frac{s(6)-s(1)}{6-1} \approx -13.39</mrow>
+                <mrow>AV_{[8,10]} &amp;= \frac{s(10)-s(8)}{10-8} \approx 3.08</mrow>
               </md>
               The units on each of these average velocities are <q>feet per second</q>.
             </p>
@@ -179,20 +178,19 @@
               <m>(5.1, s(5.1))</m> and be a reasonably good approximation to the instantaneous velocity at <m>t = 5</m>.
               Now
               <md permid="wKm">
-                <mrow>AV_{[4.9,5]} &amp;= \frac{s(5)-s(4.9)}{5-4.9} \approx  21.31</mrow>
-                <mrow>AV_{[5,5.1]} &amp;= \frac{s(5.1)-s(5)}{5.1-5} \approx  22.25</mrow>
+                <mrow>AV_{[4.9,5]} &amp;= \frac{s(5)-s(4.9)}{5-4.9} \approx 11.11</mrow>
+                <mrow>AV_{[5,5.1]} &amp;= \frac{s(5.1)-s(5)}{5.1-5} \approx 11.45</mrow>
               </md>
               so the jumper's instantaneous velocity at <m>t=5</m> is about
               <me permid="QDd">
-                \frac{21.31+22.25}{2} = 21.78
+                \frac{11.11+11.45}{2} = 11.28
               </me>
               feet per second.
             </p>
           </li>
           <li permid="oRs">
             <p permid="SNP">
-              The average velocities we calculated were all negative,
-              while the instantaneous velocity was positive.
+              The average velocities we calculated on <m>[0,15]</m>, <m>[0,2]</m>, and <m>[1,6]</m> were negative, while the average velocity on <m>[8,10]</m> and the instantaneous velocity at <m>t = 5</m> were positive.
               When the jumper is moving in the downward direction,
               the average velocity will be negative
               (indicating a decrease in position),

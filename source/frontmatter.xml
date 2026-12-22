@@ -42,9 +42,9 @@
 
     <p permid="Ryf">
       David Austin and Steve Schlicker each wrote a chapter to support the completion 
-      of the material on integral calculus early in the life of the textbook late in 2012. 
-      David wrote <xref ref="C-7">Chapter</xref>
-      and Steve wrote the version of Chapter 8 that appears in the first edition.  The new <xref ref="C-8">Chapter</xref> in this second edition is primarily my own contribution, but with substantial critical feedback and support from Spencer Bagley and Chrissy Safranski.  Chrissy has also authored a considerable number of new <webwork/> exercises and Preview Activities, the latter of which especially support the Runestone implementation of the text.
+      of the material on integral calculus early in the life of the textbook late in 2012;
+      those two chapters, on differential equations and on sequences and series, are not part of this MA 122 adaptation.
+      Spencer Bagley and Chrissy Safranski provided substantial critical feedback and support for the second edition.  Chrissy has also authored a considerable number of new <webwork/> exercises and Preview Activities, the latter of which especially support the Runestone implementation of the text.
       Ted Sundstrom and Steve Schlicker each contributed a large number of exercise and 
       activity solutions and answers.
     </p>
@@ -444,7 +444,7 @@
     </p>
 
     <p permid="Rba">
-      Chapters 1-4 are designed to correspond to what is often called first semester differential calculus.  Chapters 5-8 correspond roughly to what is often called second semester integral calculus, including chapters on differential equations and Taylor series. 
+      Chapters 1-4 are designed to correspond to what is often called first semester differential calculus.  Chapters 5 and 6 take up the evaluation and use of definite integrals.  This version of the text has been adapted for a calculus course that does not use trigonometry: all work with trigonometric functions has been removed or replaced, and the chapters on differential equations and on sequences and series have been omitted. 
     </p>
 
 

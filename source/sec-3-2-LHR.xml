@@ -173,7 +173,7 @@
       we often replace an indeterminate limit with one whose value we can easily determine.
     </p>
 
-    <xi:include href="./activities/act-3-2-1.xml"/>
+    <xi:include href="./activities/act-3-2-1-wb.xml"/>
 
     <p>
       While L'H&#244;pital's Rule can be applied in an entirely algebraic way, 
@@ -314,8 +314,8 @@
     </p>
 
     <figure xml:id="F-2-8-InftyLib">
-      <caption>Graphs of some familiar functions whose end behavior as <m>x \to \pm \infty</m> is known.  In the middle graph, <m>f(x) = x^3 - 16x</m> and <m>g(x) = x^4 - 16x^2 - 8</m>.</caption>
-      <image width="100%" source="images/2_8_InftyLib"><description><p>Graphs of some familiar functions whose end behavior as <m>x \to \pm \infty</m> is known.  In the middle graph, <m>f(x) = x^3 - 16x</m> and <m>g(x) = x^4 - 16x^2 - 8</m>.</p>
+      <caption>Graphs of some functions whose end behavior as <m>x \to \pm \infty</m> is known.  In the middle graph, <m>f(x) = x^3 - 16x</m> and <m>g(x) = x^4 - 16x^2 - 8</m>.  At right, the graph of <m>h</m> repeats the same zigzag pattern forever.</caption>
+      <image width="100%" source="images/2_8_InftyLib_zigzag"><description><p>Three side-by-side graphs.  The left graph shows <m>y = e^x</m> and <m>y = \ln(x)</m>.  The middle graph shows <m>f(x) = x^3 - 16x</m> and <m>g(x) = x^4 - 16x^2 - 8</m>.  The right graph shows a function <m>h</m> that is made of straight line segments; it rises from <m>-1</m> to <m>1</m> and falls back to <m>-1</m> over and over again.</p>
       </description></image>
     </figure>
 
@@ -355,9 +355,9 @@
     <p>
       A function can fail to have a limit as <m>x \to \infty</m>.
       For example,
-      consider the plot of the sine function at right in <xref ref="F-2-8-InftyLib">Figure</xref>.
+      consider the plot of the function <m>h</m> at right in <xref ref="F-2-8-InftyLib">Figure</xref>.
       Because the function continues oscillating between <m>-1</m> and <m>1</m> as <m>x \to \infty</m>,
-      we say that <m>\lim_{x \to \infty} \sin(x)</m> does not exist.
+      we say that <m>\lim_{x \to \infty} h(x)</m> does not exist.
     </p>
 
     <p>
@@ -464,7 +464,7 @@
       </me>.
     </p>
 
-    <xi:include href="./activities/act-3-2-3.xml"/>
+    <xi:include href="./activities/act-3-2-3-wb.xml"/>
 
     <p>
       To evaluate the limit of a quotient of two functions

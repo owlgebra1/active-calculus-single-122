@@ -21,9 +21,6 @@
   <exercise label="Library__Michigan__Chap6Sec2__Q63.pg">
     <webwork source="Library/Michigan/Chap6Sec2/Q63.pg"/>
   </exercise>
-  <exercise label="csafranski__4.4HW_prob4.pg">
-    <webwork source="csafranski/4.4HW_prob4.pg"/>
-  </exercise>
   <exercise label="Library__UVA-Stew5e__setUVA-Stew5e-C05S04-IndefInts__5-4-21.pg">
     <webwork source="csafranski/4.4HW_prob5.pg"/>
   </exercise>

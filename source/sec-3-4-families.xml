@@ -44,9 +44,9 @@
       These constants are called <em>parameters</em>.
     </p>
 
-    <figure xml:id="F-3-2-SineFam">
-      <caption>The graph of <m>f(t) = a \sin(b(t-c)) + d</m> based on parameters <m>a</m>, <m>b</m>, <m>c</m>, and <m>d</m>.</caption>
-      <image width="65%" source="images/3_2_SineFam"><description><p>The graph of <m>f(t) = a \sin(b(t-c)) + d</m> based on parameters <m>a</m>, <m>b</m>, <m>c</m>, and <m>d</m>.</p>
+    <figure xml:id="F-3-2-ExpFam">
+      <caption>The graph of <m>f(t) = ae^{bt} + d</m> for a choice of parameters with <m>a \gt 0</m>, <m>b \lt 0</m>, and <m>d \gt 0</m>.</caption>
+      <image width="65%" source="images/3_2_ExpFam"><description><p>The graph of <m>f(t) = ae^{bt} + d</m> with <m>a \gt 0</m>, <m>b \lt 0</m>, and <m>d \gt 0</m>.  The curve decreases from left to right, crosses the vertical axis at the marked point <m>(0,a+d)</m>, and levels off toward the dashed horizontal line at height <m>d</m>.</p>
       </description></image>
     </figure>
 
@@ -54,16 +54,14 @@
       You are already familiar with certain families of functions.
       For example,
       <me>
-        f(t) = a \sin(b(t-c)) + d
-      </me> 
-      is a stretched and shifted version of the sine function with amplitude <m>a</m>,
-      period <m>\frac{2\pi}{b}</m>,
-      phase shift <m>c</m>, and vertical shift <m>d</m>.
-      We know that <m>a</m> affects the size of the oscillation,
-      <m>b</m> the rapidity of oscillation,
-      and <m>c</m> where the oscillation starts,
-      as shown in <xref ref="F-3-2-SineFam">Figure</xref>,
-      while <m>d</m> affects the vertical positioning of the graph.
+        f(t) = ae^{bt} + d
+      </me>
+      is a stretched and shifted version of the natural exponential function whose graph passes through the point <m>(0,a+d)</m>.
+      We know that <m>a</m> affects the vertical stretch of the graph,
+      <m>b</m> determines whether the function grows or decays and how rapidly it does so,
+      and <m>d</m> affects the vertical positioning of the graph:
+      the line <m>y = d</m> is a horizontal asymptote,
+      as shown in <xref ref="F-3-2-ExpFam">Figure</xref>.
     </p>
 
     <p>

@@ -59,31 +59,31 @@
       </task>
       <task workspace="10cm" xml:id="act-5-5-1-task-2">
         <statement>
-          <p><m>\displaystyle \int \frac{x-2}{x^4 + x^2}\, dx</m>,
-            given that <m>\displaystyle \frac{x-2}{x^4 + x^2} = \frac{1}{x} - \frac{2}{x^2} + \frac{-x+2}{1+x^2}</m></p>
+          <p>
+            <m>\displaystyle \int \frac{1}{x^3 + x}\, dx</m>, given that <m>\displaystyle \frac{1}{x^3 + x} = \frac{1}{x} - \frac{x}{1+x^2}</m>
+          </p>
         </statement>
         <hint>
-          <p><m>\displaystyle \frac{-x+2}{1+x^2} = \frac{-x}{1+x^2}+\frac{2}{1+x^2}</m>,
+          <p>
+            For <m>\displaystyle \int \frac{x}{1+x^2} \, dx</m>, use a <m>u</m>-substitution.
           </p>
         </hint>
         <answer>
-          <p><m>\displaystyle \int \frac{x-2}{x^4 + x^2}\, dx = \ln|x| + 2x^{-1} - \frac{1}{2} \ln|1+x^2| + 2\arctan(x) + C</m>.
+          <p>
+            <m>\displaystyle \int \frac{1}{x^3 + x}\, dx = \ln|x| - \frac{1}{2} \ln(1+x^2) + C</m>.
           </p>
         </answer>
         <solution>
           <p>
             By the partial fractions decomposition,
-            <m>\int \frac{x-2}{x^4 + x^2}\, dx = \int \frac{1}{x} - \frac{2}{x^2} + \frac{-x+2}{1+x^2} \, dx </m>.
-            Observing that <m>\frac{-x+2}{1+x^2} = \frac{-x}{1+x^2}+\frac{2}{1+x^2}</m>,
-            it now follows that
             <me>
-              \int \frac{x-2}{x^4 + x^2}\, dx = \int \frac{1}{x} - \frac{2}{x^2} - \frac{x}{1+x^2} + \frac{2}{1+x^2} \, dx
+              \int \frac{1}{x^3 + x}\, dx = \int \frac{1}{x} - \frac{x}{1+x^2} \, dx
             </me>.
             Noting that <m>\int \frac{x}{1+x^2} \, dx</m> can be evaluated by the <m>u</m>-substitution <m>u=1+x^2</m>,
-            we see that <m>\int \frac{x}{1+x^2} \, dx = \frac{1}{2} \ln|1+x^2| + C</m>.
+            we see that <m>\int \frac{x}{1+x^2} \, dx = \frac{1}{2} \ln(1+x^2) + C</m>.
             Thus
             <me>
-              \int \frac{x-2}{x^4 + x^2}\, dx = \int \frac{1}{x} - \frac{2}{x^2} - \frac{x}{1+x^2} + \frac{2}{1+x^2} \, dx = \ln|x| + 2x^{-1} - \frac{1}{2} \ln|1+x^2| + 2\arctan(x) + C
+              \int \frac{1}{x^3 + x}\, dx = \ln|x| - \frac{1}{2} \ln(1+x^2) + C
             </me>.
           </p>
         </solution>
