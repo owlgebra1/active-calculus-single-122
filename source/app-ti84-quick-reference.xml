@@ -1,0 +1,246 @@
+<!-- TI-84 quick reference for the MA 122 workbook -->
+<!-- Provided by Christopher W. Portwood for MA 122, University of South Carolina -->
+<appendix xml:id="app-ti84">
+    <title>TI-84 and TI-84 Plus Quick Reference Guide</title>
+    <shorttitle>TI-84 Quick Reference</shorttitle>
+
+    <introduction>
+      <p>
+        <em>Note:</em> Ensure MathPrint OS is enabled via <kbd>MODE</kbd> <m>\rightarrow</m> <c>MATHPRINT</c> for fraction and calculus templates.
+      </p>
+    </introduction>
+
+    <section>
+      <title>Algebra Basics</title>
+      <p>
+      <ul>
+      <li>
+        <p><alert>Enter Fractions:</alert> Press <kbd>ALPHA</kbd> <m>\rightarrow</m> <kbd>Y=</kbd> (<c>F1</c>) <m>\rightarrow</m> <c>1: n/d</c> to insert a stacked fraction template.</p>
+      </li>
+      <li>
+        <p><alert>Convert Decimal to Fraction:</alert> Type the decimal, then press <kbd>MATH</kbd> <m>\rightarrow</m> <c>1: ▶Frac</c> <m>\rightarrow</m> <kbd>ENTER</kbd>.</p>
+      </li>
+      <li>
+        <p><alert>Store a Value to a Variable:</alert> Type the number <m>\rightarrow</m> press <kbd>STO▶</kbd> <m>\rightarrow</m> press <kbd>ALPHA</kbd> + letter key (or <kbd>X,T,Θ,n</kbd>) <m>\rightarrow</m> <kbd>ENTER</kbd>.</p>
+      </li>
+      <li>
+        <p><alert>Solve Equations (Numeric Solver):</alert></p>
+        <p>
+        <ul>
+        <li>
+          <p>Press <kbd>MATH</kbd> <m>\rightarrow</m> scroll down to <c>Solver...</c> (or <c>Numeric Solver</c> on newer OS).</p>
+        </li>
+        <li>
+          <p>Set the equation equal to zero (<c>0 = expression</c>), or enter <c>E1</c> and <c>E2</c> on newer models.</p>
+        </li>
+        <li>
+          <p>Press <kbd>ENTER</kbd>, type an initial guess near the expected solution, and press <kbd>ALPHA</kbd> <m>\rightarrow</m> <kbd>ENTER</kbd> (<c>SOLVE</c>).</p>
+        </li>
+        </ul>
+        </p>
+      </li>
+      <li>
+        <p><alert>Solve Systems of Linear Equations (Matrices):</alert></p>
+        <p>
+        <ul>
+        <li>
+          <p>Press <kbd>2nd</kbd> <m>\rightarrow</m> <kbd name="inverse"/> (<c>MATRIX</c>) <m>\rightarrow</m> arrow right to <c>EDIT</c> <m>\rightarrow</m> select <c>[A]</c>.</p>
+        </li>
+        <li>
+          <p>Set dimensions to <m>(\text{rows}) \times (\text{columns})</m> (e.g., <m>2 \times 3</m> for 2 equations in 2 variables) and enter coefficients.</p>
+        </li>
+        <li>
+          <p>Exit to the home screen (<kbd>2nd</kbd> <m>\rightarrow</m> <kbd>MODE</kbd>), then press <kbd>2nd</kbd> <m>\rightarrow</m> <kbd name="inverse"/> (<c>MATRIX</c>) <m>\rightarrow</m> <c>MATH</c> <m>\rightarrow</m> <c>B: rref(</c>.</p>
+        </li>
+        <li>
+          <p>Insert <c>[A]</c> (<kbd>2nd</kbd> <m>\rightarrow</m> <kbd name="inverse"/> <m>\rightarrow</m> <c>1: [A]</c>), close the parenthesis, and press <kbd>ENTER</kbd>.</p>
+        </li>
+        </ul>
+        </p>
+      </li>
+      </ul>
+      </p>
+    </section>
+
+    <section>
+      <title>Graphing Basics</title>
+      <p>
+      <ul>
+      <li>
+        <p><alert>Enter Functions:</alert> Press <kbd>Y=</kbd>, type your equation using <kbd>X,T,Θ,n</kbd> for <m>x</m>, and press <kbd>GRAPH</kbd>.</p>
+      </li>
+      <li>
+        <p><alert>Adjust Viewing Window:</alert></p>
+        <p>
+        <ul>
+        <li>
+          <p>Press <kbd>ZOOM</kbd> <m>\rightarrow</m> <c>6: ZStandard</c> for a standard <m>[-10, 10]</m> grid.</p>
+        </li>
+        <li>
+          <p>Press <kbd>WINDOW</kbd> to manually set <c>Xmin</c>, <c>Xmax</c>, <c>Ymin</c>, and <c>Ymax</c>.</p>
+        </li>
+        </ul>
+        </p>
+      </li>
+      <li>
+        <p><alert>View Table of Values:</alert> Press <kbd>2nd</kbd> <m>\rightarrow</m> <kbd>GRAPH</kbd> (<c>TABLE</c>). Press <kbd>2nd</kbd> <m>\rightarrow</m> <kbd>WINDOW</kbd> (<c>TBLSET</c>) to adjust starting values (<c>TblStart</c>) or step increments (<c>ΔTbl</c>).</p>
+      </li>
+      <li>
+        <p><alert>Find Roots / Zeros (<m>x</m>-intercepts):</alert></p>
+        <p>
+        <ul>
+        <li>
+          <p>Press <kbd>2nd</kbd> <m>\rightarrow</m> <kbd>TRACE</kbd> (<c>CALC</c>) <m>\rightarrow</m> <c>2: zero</c>.</p>
+        </li>
+        <li>
+          <p>Move the cursor to the left of the intercept and press <kbd>ENTER</kbd> (<c>Left Bound?</c>).</p>
+        </li>
+        <li>
+          <p>Move the cursor to the right of the intercept and press <kbd>ENTER</kbd> (<c>Right Bound?</c>).</p>
+        </li>
+        <li>
+          <p>Move close to the intercept and press <kbd>ENTER</kbd> (<c>Guess?</c>).</p>
+        </li>
+        </ul>
+        </p>
+      </li>
+      <li>
+        <p><alert>Find Intersections of Two Graphs:</alert></p>
+        <p>
+        <ul>
+        <li>
+          <p>Enter both equations in <c>Y1</c> and <c>Y2</c>, then press <kbd>GRAPH</kbd>.</p>
+        </li>
+        <li>
+          <p>Press <kbd>2nd</kbd> <m>\rightarrow</m> <kbd>TRACE</kbd> (<c>CALC</c>) <m>\rightarrow</m> <c>5: intersect</c>.</p>
+        </li>
+        <li>
+          <p>Press <kbd>ENTER</kbd> three times to confirm <c>First Curve</c>, <c>Second Curve</c>, and <c>Guess</c>.</p>
+        </li>
+        </ul>
+        </p>
+      </li>
+      <li>
+        <p><alert>Find Local Extrema (Max/Min):</alert></p>
+        <p>
+        <ul>
+        <li>
+          <p>Press <kbd>2nd</kbd> <m>\rightarrow</m> <kbd>TRACE</kbd> (<c>CALC</c>) <m>\rightarrow</m> <c>3: minimum</c> or <c>4: maximum</c>.</p>
+        </li>
+        <li>
+          <p>Set <c>Left Bound</c>, <c>Right Bound</c>, and <c>Guess</c> using the arrow keys and <kbd>ENTER</kbd>.</p>
+        </li>
+        </ul>
+        </p>
+      </li>
+      </ul>
+      </p>
+    </section>
+
+    <section>
+      <title>Derivatives (Numerical)</title>
+      <p><em>Note:</em> The TI-84 evaluates numerical derivatives at a point; it does not output symbolic formulas.</p>
+      <p>
+      <ul>
+      <li>
+        <p><alert>From the Home Screen:</alert></p>
+        <p>
+        <ul>
+        <li>
+          <p>Press <kbd>MATH</kbd> <m>\rightarrow</m> <c>8: nDeriv(</c>.</p>
+        </li>
+        <li>
+          <p>Fill in the template: <m>\left.\frac{d}{dx}(\text{expression})\right|_{x=\text{value}}</m> (Classic OS syntax: <c>nDeriv(expression, X, value)</c>).</p>
+        </li>
+        <li>
+          <p>Press <kbd>ENTER</kbd>.</p>
+        </li>
+        </ul>
+        </p>
+      </li>
+      <li>
+        <p><alert>From a Graph:</alert></p>
+        <p>
+        <ul>
+        <li>
+          <p>Graph the function in <kbd>Y=</kbd>.</p>
+        </li>
+        <li>
+          <p>Press <kbd>2nd</kbd> <m>\rightarrow</m> <kbd>TRACE</kbd> (<c>CALC</c>) <m>\rightarrow</m> <c>6: dy/dx</c>.</p>
+        </li>
+        <li>
+          <p>Type the desired <m>x</m>-value directly and press <kbd>ENTER</kbd>.</p>
+        </li>
+        </ul>
+        </p>
+      </li>
+      <li>
+        <p><alert>Graph the Derivative Function:</alert></p>
+        <p>
+        <ul>
+        <li>
+          <p>In <c>Y1</c>, enter the original function <m>f(x)</m>.</p>
+        </li>
+        <li>
+          <p>In <c>Y2</c>, press <kbd>MATH</kbd> <m>\rightarrow</m> <c>8: nDeriv(</c>, insert <c>Y1</c> (via <kbd>VARS</kbd> <m>\rightarrow</m> <c>Y-VARS</c> <m>\rightarrow</m> <c>1: Function</c> <m>\rightarrow</m> <c>1: Y1</c>), and evaluate at <m>x = x</m>.</p>
+        </li>
+        </ul>
+        </p>
+      </li>
+      </ul>
+      </p>
+    </section>
+
+    <section>
+      <title>Integrals (Definite)</title>
+      <p>
+      <ul>
+      <li>
+        <p><alert>From the Home Screen:</alert></p>
+        <p>
+        <ul>
+        <li>
+          <p>Press <kbd>MATH</kbd> <m>\rightarrow</m> <c>9: fnInt(</c>.</p>
+        </li>
+        <li>
+          <p>Fill in the template: <m>\int_{\text{lower}}^{\text{upper}} (\text{expression}) \, dx</m> (Classic OS syntax: <c>fnInt(expression, X, lower, upper)</c>).</p>
+        </li>
+        <li>
+          <p>Press <kbd>ENTER</kbd>.</p>
+        </li>
+        </ul>
+        </p>
+      </li>
+      <li>
+        <p><alert>From a Graph (Shaded Area):</alert></p>
+        <p>
+        <ul>
+        <li>
+          <p>Graph the function in <kbd>Y=</kbd>.</p>
+        </li>
+        <li>
+          <p>Press <kbd>2nd</kbd> <m>\rightarrow</m> <kbd>TRACE</kbd> (<c>CALC</c>) <m>\rightarrow</m> <c>7: ∫f(x)dx</c>.</p>
+        </li>
+        <li>
+          <p>Type the <c>Lower Limit</c> and press <kbd>ENTER</kbd>, then type the <c>Upper Limit</c> and press <kbd>ENTER</kbd>.</p>
+        </li>
+        </ul>
+        </p>
+      </li>
+      <li>
+        <p><alert>Graph an Accumulation Function (<m>\int_a^x f(t)\,dt</m>):</alert></p>
+        <p>
+        <ul>
+        <li>
+          <p>Enter <m>f(x)</m> in <c>Y1</c>.</p>
+        </li>
+        <li>
+          <p>In <c>Y2</c>, enter <c>fnInt(Y1, X, a, X)</c> (graphs slowly due to repeated numerical integration).</p>
+        </li>
+        </ul>
+        </p>
+      </li>
+      </ul>
+      </p>
+    </section>
+</appendix>

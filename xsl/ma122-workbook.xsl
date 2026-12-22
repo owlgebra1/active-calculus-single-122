@@ -40,6 +40,14 @@
 <xsl:param name="latex.preamble.late">
     <xsl:value-of select="$latex.preamble.late.common" />
     <xsl:text>\let\cleardoublepage\clearpage&#xa;</xsl:text>
+    <xsl:text>%% number appendices "Appendix 1" with sections "A1.1"&#xa;</xsl:text>
+    <xsl:text>\makeatletter\g@addto@macro\appendix{\renewcommand{\thechapter}{\arabic{chapter}}\renewcommand{\thesection}{A\thechapter.\arabic{section}}}\makeatother&#xa;</xsl:text>
+    <xsl:text>%% symbols on calculator keys and menus&#xa;</xsl:text>
+    <xsl:text>\usepackage{newunicodechar}&#xa;</xsl:text>
+    <xsl:text>\newunicodechar{▶}{\ensuremath{\blacktriangleright}}&#xa;</xsl:text>
+    <xsl:text>\newunicodechar{Θ}{\ensuremath{\Theta}}&#xa;</xsl:text>
+    <xsl:text>\newunicodechar{Δ}{\ensuremath{\Delta}}&#xa;</xsl:text>
+    <xsl:text>\newunicodechar{∫}{\ensuremath{\smallint}}&#xa;</xsl:text>
     <xsl:text>%% do not split a short question across two pages&#xa;</xsl:text>
     <xsl:text>\makeatletter\AtBeginDocument{\clubpenalty=10000\@clubpenalty=10000\widowpenalty=10000}\makeatother&#xa;</xsl:text>
 </xsl:param>
@@ -68,5 +76,10 @@
 
 <!-- No half-title page, and no blank page behind it -->
 <xsl:template match="book" mode="half-title-ad-card" />
+
+<!-- Show the calculator's reciprocal key with a true superscript -->
+<xsl:template match="kbd[@name = 'inverse']">
+    <xsl:text>\kbd{\ensuremath{x^{-1}}}</xsl:text>
+</xsl:template>
 
 </xsl:stylesheet>
