@@ -117,6 +117,9 @@
         <li>
           <p>Press <kbd>ENTER</kbd> three times to confirm <c>First Curve</c>, <c>Second Curve</c>, and <c>Guess</c>.</p>
         </li>
+        <li>
+          <p>If the graphs cross more than once, move the cursor near the intersection you want before pressing <kbd>ENTER</kbd> at <c>Guess?</c>.</p>
+        </li>
         </ul>
         </p>
       </li>
