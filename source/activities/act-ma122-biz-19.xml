@@ -1,0 +1,31 @@
+<!-- MA 122: average cost and surplus, problem 19 -->
+<!-- Added for MA 122, University of South Carolina -->
+<worksheet label="ws-act-ma122-biz-19">
+    <activity xml:id="act-ma122-biz-19">
+      <title>Producer surplus and marginal cost</title>
+      <introduction>
+          <p>When a company sells every unit at a fixed market price, its supply price is its marginal cost: <m>S(q)=\MC(q)</m>. It will accept any price that covers the cost of the next unit.</p>
+          <p>A company sells every unit at <m>p^*=\$40</m>. Its marginal cost is <m>\MC(q)=4+0.01q^2</m> and its fixed cost is <m>C(0)=\$500</m>.</p>
+      </introduction>
+      <task workspace="2.5cm" xml:id="act-ma122-biz-19-task-0">
+        <statement>
+          <p>Find <m>\MR(q)</m> and <m>\MP(q)</m>. Find the quantity <m>q^*</m> that maximizes profit.</p>
+        </statement>
+      </task>
+      <task workspace="4.5cm" xml:id="act-ma122-biz-19-task-1">
+        <statement>
+          <p>Evaluate <m>\displaystyle\int_0^{q^*}\MC(q)\,dq</m> and the producer surplus <m>\displaystyle\int_0^{q^*}\bigl(p^*-\MC(q)\bigr)\,dq</m>. What does each integral measure?</p>
+        </statement>
+      </task>
+      <task workspace="3cm" xml:id="act-ma122-biz-19-task-2">
+        <statement>
+          <p>Explain why the producer surplus equals <m>\displaystyle\int_0^{q^*}\MP(q)\,dq</m>, and why it also equals revenue minus the variable cost of making <m>q^*</m> units.</p>
+        </statement>
+      </task>
+      <task workspace="2.5cm" xml:id="act-ma122-biz-19-task-3">
+        <statement>
+          <p>Find the maximum profit <m>\pi(q^*)</m>. How do the producer surplus and the profit differ?</p>
+        </statement>
+      </task>
+    </activity>
+</worksheet>
