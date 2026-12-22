@@ -19,4 +19,5 @@
     <xi:include href="./activities/act-2-3-3-wb.xml"/>
     <!-- MA 122: cost, revenue, and profit -->
     <xi:include href="./activities/act-ma122-biz-10.xml"/>
+    <xi:include href="./activities/act-ma122-biz-16.xml"/>
 </section>

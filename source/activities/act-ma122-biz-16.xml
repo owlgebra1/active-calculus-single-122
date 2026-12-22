@@ -1,0 +1,31 @@
+<!-- MA 122: average cost and surplus, problem 16 -->
+<!-- Added for MA 122, University of South Carolina -->
+<worksheet label="ws-act-ma122-biz-16">
+    <activity xml:id="act-ma122-biz-16">
+      <title>Average cost and marginal cost</title>
+      <introduction>
+          <p>The <em>average cost</em> of producing <m>q</m> units is the cost per unit, <me>\AC(q)=\frac{C(q)}{q},\qquad q\gt 0</me>, measured in dollars per unit. Recall that marginal cost, <m>\MC(q)=C'(q)</m>, estimates the cost of one additional unit.</p>
+          <p>A company has <m>C(q)=100+6q+0.04q^2</m>.</p>
+      </introduction>
+      <task workspace="3cm" xml:id="act-ma122-biz-16-task-0">
+        <statement>
+          <p>Find formulas for <m>\AC(q)</m> and <m>\MC(q)</m>. Then compute both at <m>q=20</m> and at <m>q=80</m>.</p>
+        </statement>
+      </task>
+      <task workspace="4cm" xml:id="act-ma122-biz-16-task-1">
+        <statement>
+          <p>Let <m>C</m> be <em>any</em> differentiable cost function. Use the quotient rule on <m>\AC(q)=\dfrac{C(q)}{q}</m> to show that <me>\AC'(q)=\frac{\MC(q)-\AC(q)}{q}</me>.</p>
+        </statement>
+      </task>
+      <task workspace="3cm" xml:id="act-ma122-biz-16-task-2">
+        <statement>
+          <p>Use the formula in part (b) and your values from part (a) to find <m>\AC'(20)</m> and <m>\AC'(80)</m>. Include units, and interpret each sign.</p>
+        </statement>
+      </task>
+      <task workspace="2.5cm" xml:id="act-ma122-biz-16-task-3">
+        <statement>
+          <p>Suppose the next unit costs less to make than the current average cost per unit. What happens to the average cost when that unit is made? Explain in everyday language, and say how your answer agrees with the formula in part (b).</p>
+        </statement>
+      </task>
+    </activity>
+</worksheet>

@@ -17,4 +17,7 @@
     <xi:include href="./activities/act-6-1-1-wb.xml"/>
     <xi:include href="./activities/act-6-1-2.xml"/>
     <!-- MA 122: arc length (act-6-1-3) omitted -->
+    <!-- MA 122: consumer and producer surplus -->
+    <xi:include href="./activities/act-ma122-biz-18.xml"/>
+    <xi:include href="./activities/act-ma122-biz-19.xml"/>
 </section>

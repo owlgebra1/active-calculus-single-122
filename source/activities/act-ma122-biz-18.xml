@@ -1,0 +1,47 @@
+<!-- MA 122: average cost and surplus, problem 18 -->
+<!-- Added for MA 122, University of South Carolina -->
+<worksheet label="ws-act-ma122-biz-18">
+    <activity xml:id="act-ma122-biz-18">
+      <title>Consumer and producer surplus</title>
+      <introduction>
+          <p>The demand price <m>D(q)</m> is the most a buyer will pay for the <m>q</m>th unit, so it measures buyers' marginal benefit. The supply price <m>S(q)</m> is the least a seller will accept for that unit. The market is in <em>equilibrium</em> at the quantity <m>q^*</m> where <m>D(q^*)=S(q^*)</m>, and every unit then sells for the price <m>p^*=D(q^*)</m>. </p>
+          <p>Buyers who would have paid more than <m>p^*</m> gain the <em>consumer surplus</em>, and sellers who would have accepted less gain the <em>producer surplus</em>: <me>\text{CS}=\int_0^{q^*}\bigl(D(q)-p^*\bigr)\,dq,\qquad \text{PS}=\int_0^{q^*}\bigl(p^*-S(q)\bigr)\,dq</me>.</p>
+          <p>Suppose <m>D(q)=80-0.5q</m> and <m>S(q)=20+0.25q</m>, in dollars per unit.</p>
+      </introduction>
+      <task workspace="3cm" xml:id="act-ma122-biz-18-task-0">
+        <statement>
+          <p>Find the equilibrium quantity and price.</p>
+        </statement>
+      </task>
+      <task workspace="0.5cm" xml:id="act-ma122-biz-18-task-1">
+        <statement>
+          <p>On the graph, draw the horizontal line at the equilibrium price. Shade and label the regions whose areas are the consumer surplus and the producer surplus.</p>
+          <image width="72%">
+            <description><p>The graphs of the decreasing line <m>D(q)</m> and the increasing line <m>S(q)</m> for <m>0 \le q \le 120</m>.  The lines cross once.</p></description>
+            <latex-image>
+\begin{tikzpicture}
+\begin{axis}[worksheet,height=2.7in,xmin=0,xmax=120,ymin=0,ymax=90,
+ xtick={0,20,40,60,80,100,120},ytick={0,20,40,60,80},
+ ylabel={Dollars per unit}]
+ \addplot[very thick,black,domain=0:120]{80-0.5*x};
+ \addplot[very thick,ActiveBlue,dashed,domain=0:120]{20+0.25*x};
+ \node[above right,font=\small] at (axis cs:28,66) {$D(q)$};
+ \node[below right,font=\small] at (axis cs:28,27) {$S(q)$};
+\end{axis}
+\end{tikzpicture}
+            </latex-image>
+          </image>
+        </statement>
+      </task>
+      <task workspace="6cm" xml:id="act-ma122-biz-18-task-2">
+        <statement>
+          <p>Evaluate the integrals for consumer surplus and producer surplus. Include units.</p>
+        </statement>
+      </task>
+      <task workspace="4cm" xml:id="act-ma122-biz-18-task-3">
+        <statement>
+          <p>Write one definite integral, using only <m>D(q)</m> and <m>S(q)</m>, for the total of the two surpluses. Evaluate it and check that it agrees with part (c).</p>
+        </statement>
+      </task>
+    </activity>
+</worksheet>

@@ -1,0 +1,45 @@
+<!-- MA 122: average cost and surplus, problem 17 -->
+<!-- Added for MA 122, University of South Carolina -->
+<worksheet label="ws-act-ma122-biz-17">
+    <activity xml:id="act-ma122-biz-17">
+      <title>Lowest average cost</title>
+      <introduction>
+          <p>The company from <xref ref="act-ma122-biz-16"/> has <m>C(q)=100+6q+0.04q^2</m>, so its average cost is <me>\AC(q)=\frac{C(q)}{q}=\frac{100}{q}+6+0.04q</me>. It can produce between 20 and 100 units.</p>
+          <p>The graph shows <m>\AC(q)</m> and <m>\MC(q)</m>.</p>
+          <image width="70%">
+            <description><p>The graphs of <m>\AC(q)</m> and <m>\MC(q)</m> for <m>20 \le q \le 100</m>.  The average cost curve falls and then rises.  The marginal cost line increases and crosses the average cost curve once, at the lowest point of the average cost curve.</p></description>
+            <latex-image>
+\begin{tikzpicture}
+\begin{axis}[worksheet,height=2.5in,xmin=0,xmax=100,ymin=0,ymax=16,
+ xtick={0,20,40,60,80,100},ytick={0,4,8,12,16},
+ ylabel={Dollars per unit},legend pos=south east]
+ \addplot[very thick,black,domain=20:100,samples=80]{100/x+6+0.04*x};\addlegendentry{$\AC(q)$}
+ \addplot[very thick,ActiveBlue,dashed,domain=20:100]{6+0.08*x};\addlegendentry{$\MC(q)$}
+\end{axis}
+\end{tikzpicture}
+            </latex-image>
+          </image>
+          <p>Round dollar amounts to the nearest cent when needed.</p>
+      </introduction>
+      <task workspace="6cm" xml:id="act-ma122-biz-17-task-0">
+        <statement>
+          <p>Find <m>\AC'(q)</m> and all critical numbers of <m>\AC</m> on <m>[20,100]</m>. Then find the absolute minimum and absolute maximum average cost on this interval.</p>
+        </statement>
+      </task>
+      <task workspace="3cm" xml:id="act-ma122-biz-17-task-1">
+        <statement>
+          <p>Compute <m>\MC(q)</m> at the quantity that minimizes average cost. What do you notice? Mark this point on the graph.</p>
+        </statement>
+      </task>
+      <task workspace="3.5cm" xml:id="act-ma122-biz-17-task-2">
+        <statement>
+          <p>Recall that <m>\AC'(q)=\dfrac{\MC(q)-\AC(q)}{q}</m>. Explain why, for any differentiable cost function, <m>\MC(q)=\AC(q)</m> wherever average cost has a minimum at an interior point of its domain.</p>
+        </statement>
+      </task>
+      <task workspace="6cm" xml:id="act-ma122-biz-17-task-3">
+        <statement>
+          <p>Suppose each unit sells for $12.40. Use <m>\MP(q)=\MR(q)-\MC(q)</m> to find the quantity in <m>[20,100]</m> that maximizes profit. Compare the profit at this quantity with the profit at the quantity that minimizes average cost. Does the lowest average cost give the greatest profit?</p>
+        </statement>
+      </task>
+    </activity>
+</worksheet>

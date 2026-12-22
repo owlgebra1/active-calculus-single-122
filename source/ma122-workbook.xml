@@ -20,6 +20,7 @@
 		\DeclareMathOperator{\erf}{erf}
 
 		\newcommand{\MC}{\mathrm{MC}}
+		\newcommand{\AC}{\mathrm{AC}}
 		\newcommand{\MR}{\mathrm{MR}}
 		\newcommand{\MP}{\mathrm{MP}}
 
