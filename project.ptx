@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <project ptx-version="2">
   <targets>
+    <!-- "122 Textbook" (MA 122, no trigonometry, chapters 1-6): html2e is the website to host, pdf is its PDF -->
     <target name="html2e" format="html" xsl="acs-html.xsl" publication="publication_ed2.ptx" deploy-dir="html2e"/>
     <target name="html1e" format="html" xsl="acs-html.xsl" publication="publication.ptx" deploy-dir="html1e"/>
     <target name="latex" format="latex" xsl="acs-latex.xsl" publication="publication_ed2_print.ptx" />

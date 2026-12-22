@@ -54,6 +54,27 @@ jobs:
                   name: deploy
                   path: output/stage
 
+            # "122 Textbook" is our name for this version of the book (MA 122: no
+            # trigonometry, chapters 1-6).  The title inside the book is unchanged.
+            - name: Bundle 122 Textbook website
+              uses: actions/upload-artifact@v4
+              with:
+                  name: 122-Textbook-Website
+                  path: output/html2e
+                  if-no-files-found: error
+
+            - name: Build 122 Textbook PDF
+              run: |
+                pretext build pdf
+                cp output/pdf/main.pdf 122-Textbook.pdf
+
+            - name: Bundle 122 Textbook PDF
+              uses: actions/upload-artifact@v4
+              with:
+                  name: 122-Textbook-PDF
+                  path: 122-Textbook.pdf
+                  if-no-files-found: error
+
     deploy-cloudflare:
         runs-on: ubuntu-latest
         needs: build
