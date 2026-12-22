@@ -1,0 +1,75 @@
+<!-- **********************************************************************-->
+<!-- Copyright 2012-2025                                                   -->
+<!-- Matthew Boelkins                                                      -->
+<!--                                                                       -->
+<!-- This file is part of Active Calculus.                                 -->
+<!--                                                                       -->
+<!-- Permission is granted to copy, distribute and/or modify this document -->
+<!-- under the terms of the Creative Commons BY-SA license.  The work      -->
+<!-- may be used for free by any party so long as attribution is given to  -->
+<!-- the author(s), the work and its derivatives are used in the spirit of -->
+<!-- "share and share alike".  All trademarks are the registered marks of  -->
+<!-- their respective owners.                                              -->
+<!-- **********************************************************************-->
+<pretext xmlns:xi="http://www.w3.org/2001/XInclude">
+    <!-- Has LaTeX macros, which may be needed       -->
+    <!-- May have some unnecessary stuff, but OK now -->
+<docinfo>
+  <macros>
+		\newcommand{\dollar}{\$}
+		\DeclareMathOperator{\erf}{erf}
+
+                % This macro should only be used in ancillary production!
+                \raggedbottom
+  </macros>
+  <cross-references text="type-global"/>
+  <rename element="exploration" xml:lang="en-US">Preview Activity</rename>
+  <rename element="objectives" xml:lang="en-US">Motivating Questions</rename>
+  <!-- PreTeXt doesn't like renaming to whitespace, so using U+3164 (Hangul Filler) -->
+  <!-- here inside the rename element. -->
+  <rename element="worksheet" xml:lang="en-US">&#8193;</rename>
+</docinfo>
+  <book xml:id="ma122-workbook">
+      <title><line>MA 122 Activities Workbook</line>
+      <line>University of South Carolina</line>
+      </title>
+      <subtitle>Adapted from Active Calculus Single Variable</subtitle>
+    <frontmatter>
+      <xi:include href="./bibinfo-ma122.xml"/>
+      <xi:include href="./titlepage.xml"/>
+      <xi:include href="./colophon.xml"/>
+
+      <preface>
+        <p>
+          This workbook is for MA 122 at the University of South Carolina.
+          It collects the Preview Activities and Activities for the course in one volume, covering Chapters 1<ndash/>6,
+          and provides space for students to write and organize their work.
+          Each Preview Activity and Activity starts on a right-hand page.
+        </p>
+
+        <p>
+          The workbook is adapted from the two-volume Activities Workbook for <pubtitle>Active Calculus Single Variable</pubtitle>, 2nd Edition, by Matthew Boelkins and contributing authors.
+          For this course, some sections have been omitted,
+          and problems that involve trigonometric functions have been replaced.
+          Because of these changes, section and activity numbers in this workbook may differ from those in the textbook.
+        </p>
+      </preface>
+    </frontmatter>
+
+    <xi:include href="./chap-1-wb.xml"/>
+    <xi:include href="./chap-2-wb.xml"/>
+    <xi:include href="./chap-3-wb.xml"/>
+    <xi:include href="./chap-4-wb.xml"/>
+    <xi:include href="./chap-5-wb.xml"/>
+    <xi:include href="./chap-6-wb.xml"/>
+
+    <backmatter>
+      <colophon>
+        <p>
+          This book was authored in <pretext/>.
+        </p>
+      </colophon>
+    </backmatter>
+
+  </book>
+</pretext>

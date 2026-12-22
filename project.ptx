@@ -86,6 +86,20 @@
       publication="publication-workbook-58.ptx"
       latex-engine="xelatex"
       xsl="acs-activity-workbook.xsl" />
+    <!-- MA 122 (University of South Carolina) workbook: chapters 1-6 in one volume -->
+    <target
+      name="ma122-workbook"
+      format="pdf"
+      source="ma122-workbook.xml"
+      publication="publication-workbook-ma122.ptx"
+      latex-engine="xelatex"
+      xsl="acs-activity-workbook.xsl" />
+    <target
+      name="ma122-workbook-latex"
+      format="latex"
+      source="ma122-workbook.xml"
+      publication="publication-workbook-ma122.ptx"
+      xsl="acs-activity-workbook.xsl" />
     <!-- html-hosted is a target specifically for deployment to ActiveCalculus.org -->
     <target 
       name="html-hosted-2e"
