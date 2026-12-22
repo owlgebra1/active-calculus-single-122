@@ -216,8 +216,7 @@
             </li>
 
             <li>
-              <m>g(x) = \sin\left(\frac{\pi}{x}\right)</m>;
-              <m>a = 3</m>, <m>a = 0</m>
+              <m>g(x) = x + \frac{|x|}{x}</m>; <m>a = 3</m>, <m>a = 0</m>
             </li>
           </ol>
         </p>
@@ -398,35 +397,35 @@
               </row>
               <row>
                 <cell><m>2.9</m></cell>
-                <cell><m>0.88351</m></cell>
+                <cell><m>3.9</m></cell>
               </row>
               <row>
                 <cell><m>2.99</m></cell>
-                <cell><m>0.86777</m></cell>
+                <cell><m>3.99</m></cell>
               </row>
               <row>
                 <cell><m>2.999</m></cell>
-                <cell><m>0.86620</m></cell>
+                <cell><m>3.999</m></cell>
               </row>
               <row>
                 <cell><m>2.9999</m></cell>
-                <cell><m>0.86604</m></cell>
+                <cell><m>3.9999</m></cell>
               </row>
               <row>
                 <cell><m>3.1</m></cell>
-                <cell><m>0.84864</m></cell>
+                <cell><m>4.1</m></cell>
               </row>
               <row>
                 <cell><m>3.01</m></cell>
-                <cell><m>0.86428</m></cell>
+                <cell><m>4.01</m></cell>
               </row>
               <row>
                 <cell><m>3.001</m></cell>
-                <cell><m>0.86585</m></cell>
+                <cell><m>4.001</m></cell>
               </row>
               <row>
                 <cell><m>3.0001</m></cell>
-                <cell><m>0.86601</m></cell>
+                <cell><m>4.0001</m></cell>
               </row>
             </tabular>
 
@@ -441,35 +440,35 @@
               </row>
               <row>
                 <cell><m>-0.1</m></cell>
-                <cell><m>0</m></cell>
+                <cell><m>-1.1</m></cell>
               </row>
               <row>
                 <cell><m>-0.01</m></cell>
-                <cell><m>0</m></cell>
+                <cell><m>-1.01</m></cell>
               </row>
               <row>
                 <cell><m>-0.001</m></cell>
-                <cell><m>0</m></cell>
+                <cell><m>-1.001</m></cell>
               </row>
               <row>
                 <cell><m>-0.0001</m></cell>
-                <cell><m>0</m></cell>
+                <cell><m>-1.0001</m></cell>
               </row>
               <row>
                 <cell><m>0.1</m></cell>
-                <cell><m>0</m></cell>
+                <cell><m>1.1</m></cell>
               </row>
               <row>
                 <cell><m>0.01</m></cell>
-                <cell><m>0</m></cell>
+                <cell><m>1.01</m></cell>
               </row>
               <row>
                 <cell><m>0.001</m></cell>
-                <cell><m>0</m></cell>
+                <cell><m>1.001</m></cell>
               </row>
               <row>
                 <cell><m>0.0001</m></cell>
-                <cell><m>0</m></cell>
+                <cell><m>1.0001</m></cell>
               </row>
             </tabular>
 
@@ -477,12 +476,9 @@
           <!--  -->
           <figure xml:id="plot-F-1-2-Ex1g">
             <caption>Plot of <m>g(x)</m> on <m>[-4,4]</m>.</caption>
-            <image source="images/1_2_Ex1g"><description>
+            <image source="images/1_2_Ex1g_abs"><description>
               <p>
-                The graph of <m>g(x) = \sin(\frac{\pi}{x})</m> is shown on <m>[-4,4]</m>.  The graph oscillates like the standard sine function, but does so in a way that it oscillates more and more frequently as we approach <m>x = 0</m>, and oscillates very little once <m>|x| \gt 2</m>.
-              </p>
-              <p>
-                The graph looks a bit like we took a large portion of the standard sine curve, say from <m>x=-200\pi</m> to <m>x=200\pi</m>, and compressed both ends of the graph toward <m>x=0</m>, as one might do with a Slinky.  The closer <m>x</m> is to <m>0</m>, the faster the graph oscillates between <m>y=-1</m> and <m>y=1</m>.  
+                The graph of <m>g(x) = x + \frac{|x|}{x}</m> is shown on <m>[-4,4]</m>.  To the left of <m>x = 0</m>, the graph is the line <m>y = x - 1</m>, which ends at an open circle at <m>(0,-1)</m>.  To the right of <m>x = 0</m>, the graph is the line <m>y = x + 1</m>, which begins at an open circle at <m>(0,1)</m>.  There is no point on the graph with <m>x = 0</m>.
               </p>
             </description></image>
           </figure>
@@ -490,50 +486,42 @@
 
         <p>
           First, as <m>x \to 3</m>, it appears from the table values
-          that the function is approaching a number between <m>0.86601</m> and <m>0.86604</m>.
-          From the graph it appears that <m>g(x) \to g(3)</m> as <m>x \to 3</m>.
-          The exact value of <m>g(3) = \sin(\frac{\pi}{3})</m> is <m>\frac{\sqrt{3}}{2}</m>,
-          which is approximately 0.8660254038.
-          This is convincing evidence that
+          that the function is approaching <m>4</m>.
+          The graph also suggests that <m>g(x) \to g(3)</m> as <m>x \to 3</m>.
+          To confirm this algebraically, we observe that every <m>x</m>-value near <m>3</m> is positive,
+          and that when <m>x</m> is positive, <m>|x| = x</m>.
+          Hence, near <m>x = 3</m>,
           <me>
-            \lim_{x \to 3} g(x) = \frac{\sqrt{3}}{2}
+            g(x) = x + \frac{x}{x} = x + 1
+          </me>,
+          and therefore
+          <me>
+            \lim_{x \to 3} g(x) = 3 + 1 = 4
           </me>.
         </p>
 
         <p>
-          As <m>x \to 0</m>, we observe that
-          <m>\frac{\pi}{x}</m> does not behave in an elementary way.
+          As <m>x \to 0</m>, we first note that <m>g(0)</m> is not defined, since we cannot divide by <m>0</m>.
           When <m>x</m> is positive and approaching zero,
-          we are dividing by smaller and smaller positive values,
-          and <m>\frac{\pi}{x}</m> increases without bound.
-          When <m>x</m> is negative and approaching zero,
-          <m>\frac{\pi}{x}</m> decreases without bound.
-          In this sense, as we get close to <m>x = 0</m>,
-          the inputs to the sine function are growing rapidly,
-          and this leads to increasingly rapid oscillations in the graph of <m>g</m> betweem <m>1</m> and <m>-1</m>.
-          If we plot the function
-          <m>g(x) = \sin\left(\frac{\pi}{x}\right)</m> with a graphing utility and then zoom in on <m>x = 0</m>,
-          we see that the function never settles down to a single value near the origin,
-          which suggests that <m>g</m> does not have a limit at <m>x = 0</m>.
-        </p>
-
-        <p>
-          How do we reconcile the graph with the righthand table above,
-          which seems to suggest that the limit of <m>g</m> as <m>x</m> approaches <m>0</m> may in fact be <m>0</m>?
-          The data misleads us because of the special nature of the sequence of input values <m>\{0.1, 0.01, 0.001, \ldots\}</m>.
-          When we evaluate <m>g(10^{-k})</m>,
-          we get <m>g(10^{-k}) = \sin\left(\frac{\pi}{10^{-k}}\right) = \sin(10^k \pi) = 0</m> for each positive integer value of <m>k</m>.
-          But if we take a different sequence of values approaching zero,
-          say <m>\{0.3, 0.03, 0.003, \ldots\}</m>, then we find that
+          we have just seen that <m>g(x) = x + 1</m>, so the values of <m>g(x)</m> approach <m>1</m>.
+          But when <m>x</m> is negative, <m>|x| = -x</m>, and so
           <me>
-            g(3 \cdot 10^{-k}) = \sin\left(\frac{\pi}{3 \cdot 10^{-k}}\right) = \sin\left(\frac{10^k \pi}{3}\right) = \frac{\sqrt{3}}{2} \approx 0.866025
+            g(x) = x + \frac{-x}{x} = x - 1
           </me>.
+          Thus, when <m>x</m> is negative and approaching zero,
+          the values of <m>g(x)</m> approach <m>-1</m>.
+          There is no single number that <m>g(x)</m> approaches as <m>x</m> gets close to <m>0</m>,
+          so <m>g</m> has no limit as <m>x \to 0</m>.
+          We see this same behavior in the graph, which has a jump at <m>x = 0</m>.
         </p>
 
         <p>
-          That sequence of function values suggests that the value of the limit is <m>\frac{\sqrt{3}}{2}</m>.
-          Clearly the function cannot have two different values for the limit,
-          so <m>g</m> has no limit as <m>x \to 0</m>.
+          Suppose that we had made the righthand table above using only positive values of <m>x</m>,
+          such as <m>\{0.1, 0.01, 0.001, \ldots\}</m>.
+          Those data by themselves strongly suggest that the limit of <m>g</m> as <m>x</m> approaches <m>0</m> is <m>1</m>.
+          They mislead us because they show what happens on only one side of <m>x = 0</m>.
+          The values that result from <m>\{-0.1, -0.01, -0.001, \ldots\}</m> tell a different story,
+          and the function cannot have two different values for its limit.
         </p>        
 
     </solution>

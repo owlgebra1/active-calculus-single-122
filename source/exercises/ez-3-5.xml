@@ -197,8 +197,7 @@
           </li>
           <li permid="WWF">
             <p permid="FCV">
-              <m>s(x) = \sin(kx)</m>,
-              <m>\left[\frac{\pi}{3k}, \frac{5\pi}{6k}\right]</m> (<m>k \gt 0</m>)
+              <m>s(x) = kx - \ln(kx)</m>, <m>\left[\frac{1}{2k}, \frac{3}{k}\right]</m> (<m>k \gt 0</m>)
             </p>
           </li>
         </ol>
@@ -227,8 +226,7 @@
           </li>
           <li permid="vzp">
             <p permid="efF">
-              Absolute max <m>s\left( \frac{\pi}{2k} \right) = 1</m>;
-              absolute min <m>s\left( \frac{5\pi}{6k} \right) = \frac{1}{2}</m>.
+              Absolute max <m>s\left( \frac{3}{k} \right) = 3 - \ln(3) \approx 1.901</m>; absolute min <m>s\left( \frac{1}{k} \right) = 1</m>.
             </p>
           </li>
         </ol>
@@ -302,46 +300,36 @@
           </li>
           <li permid="UbZ">
             <p permid="vdQ">
-              Finally, for <m>s(x) = \sin(kx)</m> on <m>\left[\frac{\pi}{3k}, \frac{5\pi}{6k}\right]</m>,
-              we know <m>s'(x) = k\cos(kx)</m>,
-              and <m>\cos(kx) = 0</m> when
-              <m>kx = \frac{\pi}{2} \pm n\pi</m> for some integer <m>n</m>,
-              so <m>x = \frac{\pi}{2k} \pm n\pi = \frac{\pi \pm 2n\pi}{2k}</m>.
-              These <m>x</m>-values are the critical numbers of <m>s</m>.
-              Note that when <m>n = -1, 0, 1</m>,
-              the corresponding critical numbers are
-              <me permid="uIr">
-                x = -\frac{\pi}{2k}, \frac{\pi}{2k}, \frac{3\pi}{2k}
-              </me>
-              Comparing the values of <m>-\frac{\pi}{2}</m>, <m>\frac{\pi}{2k}</m>,
-              and <m>\frac{3\pi}{2k}</m> to
-              <m>\frac{\pi}{3}</m> and <m>\frac{5\pi}{6}</m>,
-              we see that only <m>\frac{\pi}{2k}</m> lies in the given interval <m>\left[\frac{\pi}{3k}, \frac{5\pi}{6k}\right]</m>,
-              and thus <m>x = \frac{\pi}{2k}</m> is the only critical number at which we need to evaluate <m>s</m>.
+              Finally, for <m>s(x) = kx - \ln(kx)</m> on <m>\left[\frac{1}{2k}, \frac{3}{k}\right]</m>,
+              we know by the chain rule that <m>s'(x) = k - \frac{1}{kx} \cdot k = k - \frac{1}{x}</m>.
+              Setting <m>s'(x) = 0</m>, we find that <m>\frac{1}{x} = k</m>,
+              so <m>x = \frac{1}{k}</m> is the only critical number of <m>s</m>.
+              Since <m>k \gt 0</m>, we have <m>\frac{1}{2k} \lt \frac{1}{k} \lt \frac{3}{k}</m>,
+              and thus the critical number lies within the given interval.
             </p>
             <p permid="bkZ">
-              Evaluating <m>s</m> at the endpoints and relevant critical number, we find:
+              Evaluating <m>s</m> at the endpoints and the critical number, we find:
 
               <ul permid="AEH">
                 <li permid="HdN">
                   <p permid="AxD">
-                    <m>s\left( \frac{\pi}{3k} \right) = \sin\left( k \cdot \frac{\pi}{3k} \right) = \sin\left( \frac{\pi}{3} \right) = \frac{\sqrt{3}}{2}</m>;
+                    <m>s\left( \frac{1}{2k} \right) = \frac{1}{2} - \ln\left( \frac{1}{2} \right) \approx 1.193</m>;
                   </p>
                 </li>
                 <li permid="nkW">
                   <p permid="Hsi">
-                    <m>s\left( \frac{5\pi}{6k} \right) = \sin\left( k \cdot \frac{5\pi}{6k} \right) = \sin\left( \frac{5\pi}{6} \right) = \frac{1}{2}</m>; and
+                    <m>s\left( \frac{1}{k} \right) = 1 - \ln(1) = 1</m>; and
                   </p>
                 </li>
                 <li permid="Tsf">
                   <p permid="nzr">
-                    <m>s\left( \frac{\pi}{2k} \right) = \sin\left( k \cdot \frac{\pi}{2k} \right) = \sin\left( \frac{\pi}{2} \right) = 1</m>.
+                    <m>s\left( \frac{3}{k} \right) = 3 - \ln(3) \approx 1.901</m>.
                   </p>
                 </li>
               </ul>
 
-              Hence the absolute max of <m>s</m> on <m>\left[\frac{\pi}{3k}, \frac{5\pi}{6k}\right]</m> is
-              <m>s\left( \frac{\pi}{2k} \right) = 1</m> and the absolute min of <m>s</m> is <m>s\left( \frac{5\pi}{6k} \right) = \frac{1}{2}</m>.
+              Hence the absolute max of <m>s</m> on <m>\left[\frac{1}{2k}, \frac{3}{k}\right]</m> is
+              <m>s\left( \frac{3}{k} \right) = 3 - \ln(3)</m> and the absolute min of <m>s</m> is <m>s\left( \frac{1}{k} \right) = 1</m>.
             </p>
           </li>
         </ol>
@@ -460,193 +448,119 @@
   </exercise>
   <exercise permid="LdM">
     <statement>
-      <p permid="OBi">
-        Let <m>s(t) = 3\sin(2(t-\frac{\pi}{6})) + 5</m>.
+      <p>
+        Let <m>s(t) = 2t^3 - 15t^2 + 24t + 5</m>.
         Find the exact absolute maximum and minimum of <m>s</m> on the provided intervals by testing the endpoints and finding and evaluating all relevant critical numbers of <m>s</m>.
 
-        <ol marker="a." cols="2" permid="iBd">
-          <li permid="VRm">
-            <p permid="poE">
-              <m>[\frac{\pi}{6}, \frac{7\pi}{6}]</m>
+        <ol marker="a." cols="2">
+          <li>
+            <p>
+              <m>[0,5]</m>
             </p>
           </li>
-          <li permid="BYv">
-            <p permid="VvN">
-              <m>[0, \frac{\pi}{2}]</m>
+          <li>
+            <p>
+              <m>[0,3]</m>
             </p>
           </li>
-          <li permid="ifE">
-            <p permid="BCW">
-              <m>[0, 2\pi]</m>
+          <li>
+            <p>
+              <m>[0,6]</m>
             </p>
           </li>
-          <li permid="OmN">
-            <p permid="hKf">
-              <m>[\frac{\pi}{3}, \frac{5\pi}{6}]</m>
+          <li>
+            <p>
+              <m>[2,5]</m>
             </p>
           </li>
         </ol>
       </p>
     </statement>
-    <answer permid="Ijg">
-      <p permid="pYy">
-        <ol marker="a." permid="JYt">
-          <li permid="utW">
-            <p permid="NRo">
-              Absolute max <m>s(\frac{5\pi}{12}) = 8</m>;
-              absolute min <m>s(\frac{11\pi}{12}) = 2</m>.
+    <answer>
+      <p>
+        
+        <ol marker="a.">
+          <li>
+            <p>
+              Absolute max <m>s(1) = 16</m>; absolute min <m>s(4) = -11</m>.
             </p>
           </li>
-          <li permid="aBf">
-            <p permid="tYx">
-              Absolute max <m>s(\frac{5\pi}{12}) = 8</m>;
-              absolute min <m>s(0) = 5 - \frac{3\sqrt{3}}{2} \approx 2.402</m>.
+          <li>
+            <p>
+              Absolute max <m>s(1) = 16</m>; absolute min <m>s(3) = -4</m>.
             </p>
           </li>
-          <li permid="GIo">
-            <p permid="afG">
-              Absolute max <m>s(\frac{5\pi}{12}) = 8</m>;
-              absolute min <m>s(\frac{11\pi}{12}) = 2</m>.
-              (There are other points at which the function achieves these values on the given interval.)
+          <li>
+            <p>
+              Absolute max <m>s(6) = 41</m>; absolute min <m>s(4) = -11</m>.
             </p>
           </li>
-          <li permid="mPx">
-            <p permid="GmP">
-              Absolute max <m>s(\frac{5\pi}{12}) = 8</m>;
-              absolute min <m>s(\frac{5\pi}{6}) \approx 2.402</m>.
+          <li>
+            <p>
+              Absolute max <m>s(2) = 9</m>; absolute min <m>s(4) = -11</m>.
             </p>
           </li>
         </ol>
       </p>
     </answer>
-    <solution permid="cbX">
-      <p permid="RvO">
-        <ol marker="a." permid="lvJ">
-          <li permid="SWG">
-            <p permid="mtY">
-              For <m>s(t) = 3\sin(2(t-\frac{\pi}{6})) + 5</m>,
-              <m>s'(t) = 3\cos(2(t-\frac{\pi}{6})) \cdot 2 = 6\cos(2(t-\frac{\pi}{6}))</m>.
-              It follows that <m>s'(t) = 0</m> if and only if <m>\cos(2(t-\frac{\pi}{6})) = 0</m>,
-              and thus <m>2(t-\frac{\pi}{6}) = \frac{\pi}{2} \pm k\pi</m> for some integer value of <m>k</m>.
-              Solving this most recent equation for <m>t</m>,
-              we have <m>t-\frac{\pi}{6} = \frac{\pi}{4} \pm \frac{k\pi}{2}</m>, so
-              <me permid="aPA">
-                t = \frac{\pi}{6} + \frac{\pi}{4} \pm \frac{k\pi}{2} = \frac{5\pi}{12} \pm \frac{k\pi}{2}
+    <solution>
+      <p>
+        
+        <ol marker="a.">
+          <li>
+            <p>
+              For <m>s(t) = 2t^3 - 15t^2 + 24t + 5</m>,
+              <me>
+                s'(t) = 6t^2 - 30t + 24 = 6(t^2 - 5t + 4) = 6(t-1)(t-4)
               </me>.
-              Now we consider the given interval <m>[\frac{\pi}{6}, \frac{7\pi}{6}]</m>,
-              which we can think of as <m>[\frac{2\pi}{12}, \frac{14\pi}{12}]</m>.
-              The value <m>t = \frac{5\pi}{12}</m> lies in this interval,
-              as does <m>t = \frac{5\pi}{12} + \frac{\pi}{2} = \frac{11\pi}{12}</m>.
-              Thus, we have two critical numbers in the interval at which to evaluate <m>s</m>,
-              as well as at the endpoints.
-            </p>
-            <p permid="SBh">
+              It follows that <m>s'(t) = 0</m> if and only if <m>t = 1</m> or <m>t = 4</m>.
+              Both of these critical numbers lie in the interval <m>[0,5]</m>,
+              so we evaluate <m>s</m> at each of them, as well as at the endpoints.
               Doing so, we find:
 
-              <ul permid="tai">
-                <li permid="zzo">
-                  <p permid="gEM">
-                    <m>s(\frac{5\pi}{12}) = 8</m>;
-                  </p>
-                </li>
-                <li permid="fGx">
-                  <p permid="yIq">
-                    <m>s(\frac{11\pi}{12}) = 2</m>;
-                  </p>
-                </li>
-                <li permid="LNG">
-                  <p permid="ePz">
-                    <m>s(\frac{\pi}{6}) = 5</m>; and
-                  </p>
-                </li>
-                <li permid="rUP">
-                  <p permid="KWI">
-                    <m>s(\frac{7\pi}{6}) = 5</m>.
-                  </p>
-                </li>
+              <ul>
+                <li><p><m>s(0) = 5</m>;</p></li>
+                <li><p><m>s(1) = 2 - 15 + 24 + 5 = 16</m>;</p></li>
+                <li><p><m>s(4) = 128 - 240 + 96 + 5 = -11</m>; and</p></li>
+                <li><p><m>s(5) = 250 - 375 + 120 + 5 = 0</m>.</p></li>
               </ul>
 
-              The absolute max of <m>s</m> on
-              <m>[\frac{\pi}{6}, \frac{7\pi}{6}]</m> is thus <m>s(\frac{5\pi}{12}) = 8</m>,
-              while the absolute min is <m>s(\frac{11\pi}{12}) = 2</m>.
+              The absolute max of <m>s</m> on <m>[0,5]</m> is thus <m>s(1) = 16</m>,
+              while the absolute min is <m>s(4) = -11</m>.
             </p>
           </li>
-          <li permid="zdP">
-            <p permid="rdR">
+          <li>
+            <p>
               From our work in (a),
-              we know that <m>s</m> has critical numbers at <m>t = \frac{5\pi}{12} \pm \frac{k\pi}{2}</m>.
-              On the interval <m>[0, \frac{\pi}{2}]</m>,
-              only <m>t = \frac{5\pi}{12}</m> lies in the interval.
-              Thus we have three values at which to evaluate <m>s</m>.
-            </p>
-            <p permid="Xla">
-              Doing so:
+              we know that the critical numbers of <m>s</m> are <m>t = 1</m> and <m>t = 4</m>.
+              Only <m>t = 1</m> lies in the interval <m>[0,3]</m>,
+              so we have three values at which to evaluate <m>s</m>:
 
-              <ul permid="Zhr">
-                <li permid="YbY">
-                  <p permid="MLV">
-                    <m>s(\frac{5\pi}{12}) = 8</m>;
-                  </p>
-                </li>
-                <li permid="Ejh">
-                  <p permid="Dsj">
-                    <m>s(0) = 3\sin(2(0-\frac{\pi}{6})) + 5 = 3\sin(-\frac{\pi}{3}) + 5 = 5 - \frac{3\sqrt{3}}{2} \approx 2.402</m>; and
-                  </p>
-                </li>
-                <li permid="kqq">
-                  <p permid="jzs">
-                    <m>s(\frac{\pi}{2}) = 3\sin(2(\frac{\pi}{2}-\frac{\pi}{6})) + 5 = 3\sin(\frac{2\pi}{3}) + 5 = 5 + \frac{3\sqrt{3}}{2} \approx 7.598</m>.
-                  </p>
-                </li>
+              <ul>
+                <li><p><m>s(0) = 5</m>;</p></li>
+                <li><p><m>s(1) = 16</m>; and</p></li>
+                <li><p><m>s(3) = 54 - 135 + 72 + 5 = -4</m>.</p></li>
               </ul>
 
-              The absolute max of <m>s</m> on
-              <m>[0, \frac{\pi}{2}]</m> is thus <m>s(\frac{5\pi}{12}) = 8</m>,
-              while the absolute min is <m>s(0) = 5 - \frac{3\sqrt{3}}{2} \approx 2.402</m>.
+              The absolute max of <m>s</m> on <m>[0,3]</m> is thus <m>s(1) = 16</m>,
+              while the absolute min is <m>s(3) = -4</m>.
             </p>
           </li>
-          <li permid="fkY">
-            <p permid="PGB">
-              On the interval from <m>t = 0</m> to <m>t = 2\pi</m>,
-              <m>s</m> completes nearly two full periods,
-              and thus achieves each of its maximum and minimum values.
-              The absolute maximum is <m>8</m> as determined in (a),
-              and the absolute minimum is <m>2</m>.
-              These occur, for example, at <m>s(\frac{5\pi}{12}) = 8</m>,
-              while the absolute min is <m>s(\frac{11\pi}{12}) = 2</m>.
-              There are other points at which the function achieves these values on the given interval.
+          <li>
+            <p>
+              Both critical numbers lie in the interval <m>[0,6]</m>.
+              We already know that <m>s(0) = 5</m>, <m>s(1) = 16</m>, and <m>s(4) = -11</m>,
+              and at the right endpoint we find <m>s(6) = 432 - 540 + 144 + 5 = 41</m>.
+              Hence the absolute max of <m>s</m> on <m>[0,6]</m> is <m>s(6) = 41</m>,
+              which occurs at an endpoint, while the absolute min is <m>s(4) = -11</m>.
             </p>
           </li>
-          <li permid="Lsh">
-            <p permid="vNK">
-              On the interval <m>[\frac{\pi}{3}, \frac{5\pi}{6}] = [\frac{4\pi}{12}, \frac{10\pi}{12}]</m>,
-              only the critical number <m>t = \frac{5\pi}{12}</m> lies in the interval.
-              Thus we have three values at which to evaluate <m>s</m>.
-            </p>
-            <p permid="bUT">
-              Doing so:
-
-              <ul permid="FoA">
-                <li permid="Qxz">
-                  <p permid="sTe">
-                    <m>s(\frac{5\pi}{12}) = 8</m>;
-                  </p>
-                </li>
-                <li permid="wEI">
-                  <p permid="Icc">
-                    <m>s(\frac{\pi}{3}) = 3\sin(2(\frac{\pi}{3}-\frac{\pi}{6})) + 5 = 3\sin(\frac{\pi}{3}) + 5 = \frac{3\sqrt{3}}{2} + 5 \approx 7.598</m>; and
-                  </p>
-                </li>
-                <li permid="cLR">
-                  <p permid="ojl">
-                    <m>s(\frac{5\pi}{6}) = 3\sin(2(\frac{5\pi}{6}-\frac{\pi}{6})) + 5 = 3\sin(\frac{4\pi}{3}) + 5 = 5 - \frac{3\sqrt{3}}{2} \approx 2.402</m>.
-                  </p>
-                </li>
-              </ul>
-
-              The absolute max of <m>s</m> on
-              <m>[\frac{\pi}{3}, \frac{5\pi}{6}]</m> is thus <m>s(\frac{5\pi}{12}) = 8</m>,
-              while the absolute min is <m>s(\frac{5\pi}{6}) \approx 2.402</m>.
+          <li>
+            <p>
+              Only the critical number <m>t = 4</m> lies in the interval <m>[2,5]</m>.
+              Evaluating <m>s</m>, we find <m>s(2) = 16 - 60 + 48 + 5 = 9</m>, <m>s(4) = -11</m>, and <m>s(5) = 0</m>.
+              Thus the absolute max of <m>s</m> on <m>[2,5]</m> is <m>s(2) = 9</m>,
+              while the absolute min is <m>s(4) = -11</m>.
             </p>
           </li>
         </ol>

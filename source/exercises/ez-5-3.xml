@@ -12,17 +12,14 @@
 <!-- their respective owners.                                              -->
 <!-- **********************************************************************-->
 <exercises xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="ez-5-3" permid="lDN">
-  <exercise label="csafranski__5-_3HW_prob1">
-    <webwork source="csafranski/5.3HW_prob1.pg"/>
+  <exercise label="Library__Michigan__Chap7Sec1__Q31__pg">
+    <webwork source="Library/Michigan/Chap7Sec1/Q31.pg"/>
   </exercise>
-  <exercise label="csafranski__5-_3HW_prob2">
-    <webwork source="csafranski/5.3HW_prob2.pg"/>
+  <exercise label="Library__Michigan__Chap7Sec1__Q37__pg">
+    <webwork source="Library/Michigan/Chap7Sec1/Q37.pg"/>
   </exercise>
   <exercise label="Library__Michigan__Chap7Sec1__Q11">
     <webwork source="Library/Michigan/Chap7Sec1/Q11.pg"/>
-  </exercise>
-  <exercise label="Library__Michigan__Chap7Sec1__Q49">
-    <webwork source="Library/Michigan/Chap7Sec1/Q49.pg"/>
   </exercise>
   <exercise label="Library__Michigan__Chap7Sec1__Q27">
     <webwork source="Library/Michigan/Chap7Sec1/Q27.pg"/>
@@ -30,193 +27,146 @@
   <exercise label="Library__Michigan__Chap7Sec1__Q33">
     <webwork source="Library/Michigan/Chap7Sec1/Q33.pg"/>
   </exercise>
-  <exercise label="Library__Michigan__Chap7Sec1__Q55">
-    <webwork source="Library/Michigan/Chap7Sec1/Q55.pg"/>
+  <exercise label="Library__Michigan__Chap7Sec1__Q57__pg">
+    <webwork source="Library/Michigan/Chap7Sec1/Q57.pg"/>
   </exercise>
   <exercise label="Library__Michigan__Chap7Sec1__Q83">
     <webwork source="Library/Michigan/Chap7Sec1/Q83.pg"/>
   </exercise>
-  <exercise label="Library__UCSB__Stewart5_5_5__Stewart5_5_5_26">
-    <webwork source="Library/UCSB/Stewart5_5_5/Stewart5_5_5_26.pg"/>
-  </exercise>
-  <exercise label="Library__UCSB__Stewart5_7_5__Stewart5_7_5_27">
-    <webwork source="Library/UCSB/Stewart5_7_5/Stewart5_7_5_27.pg"/>
+  <exercise label="Library__Michigan__Chap7Sec1__Q87__pg">
+    <webwork source="Library/Michigan/Chap7Sec1/Q87.pg"/>
   </exercise>
   <exercise permid="dwy">
     <statement>
-      <p permid="pDM">
-        This problem centers on finding antiderivatives for the basic trigonometric functions other than <m>\sin(x)</m> and <m>\cos(x)</m>.
-
-        <ol marker="a." permid="wjW">
-          <li permid="UMG">
-            <p permid="Ayq">
-              Consider the indefinite integral <m>\int \tan(x) \, dx</m>.
-              By rewriting the integrand as
-              <m>\tan(x) = \frac{\sin(x)}{\cos(x)}</m> and identifying an appropriate function-derivative pair,
-              make a <m>u</m>-substitution and hence evaluate <m>\int \tan(x) \, dx</m>.
+      <p>
+        This problem centers on integrals in which a little algebra reveals a function-derivative pair.
+        <ol marker="a.">
+          <li>
+            <p>
+              Use a <m>u</m>-substitution to evaluate <m>\int \frac{e^x}{1+e^x} \, dx</m>.
             </p>
           </li>
-          <li permid="ATP">
-            <p permid="gFz">
-              In a similar way, evaluate <m>\int \cot(x) \, dx</m>.
+          <li>
+            <p>
+              Consider the similar integral <m>\int \frac{1}{1+e^x} \, dx</m>. Explain why the substitution you used in (a) does not directly help with this integral.
             </p>
           </li>
-          <li permid="haY">
-            <p permid="MMI">
-              Consider the indefinite integral
-              <me permid="unF">
-                \int \frac{\sec^2(x) + \sec(x) \tan(x)}{\sec(x) + \tan(x)} \, dx
-              </me>.
-              Evaluate this integral using the substitution <m>u = \sec(x) + \tan(x)</m>.
+          <li>
+            <p>
+              Show that <m>\frac{1}{1+e^x} = 1 - \frac{e^x}{1+e^x}</m>.
             </p>
           </li>
-          <li permid="Nih">
-            <p permid="sTR">
-              Simplify the integrand in (c) by factoring the numerator.
-              What is a far simpler way to write the integrand?
+          <li>
+            <p>
+              Combine your work in (a) and (c) to determine <m>\int \frac{1}{1+e^x} \, dx</m>.
             </p>
           </li>
-          <li permid="tpq">
-            <p permid="Zba">
-              Combine your work in (c) and (d) to determine <m>\int \sec(x) \, dx</m>.
+          <li>
+            <p>
+              Here is another approach. Multiply the numerator and denominator of <m>\frac{1}{1+e^x}</m> by <m>e^{-x}</m>, identify a function-derivative pair in the result, and use a <m>u</m>-substitution to evaluate <m>\int \frac{1}{1+e^x} \, dx</m> a second time.
             </p>
           </li>
-          <li permid="Zwz">
-            <p permid="Fij">
-              Using (c)-(e) as a guide,
-              evaluate <m>\int \csc(x) \, dx</m>.
+          <li>
+            <p>
+              Your answers in (d) and (e) probably look different. Use properties of logarithms to explain why they agree.
             </p>
           </li>
         </ol>
       </p>
     </statement>
-    <answer permid="igr">
-      <p permid="Rbc">
-        <ol marker="a." permid="XHm">
-          <li permid="FDI">
-            <p permid="lps">
-              <m>\int \tan(x) \, dx = \ln\left(|\sec(x)|\right) + C</m>.
+    <answer>
+      <p>
+        
+        <ol marker="a.">
+          <li>
+            <p>
+              <m>\int \frac{e^x}{1+e^x} \, dx = \ln(1+e^x) + C</m>.
             </p>
           </li>
-          <li permid="lKR">
-            <p permid="RwB">
-              <m>\int \cot(x) \, dx = -\ln\left(|\csc(x)|\right) + C</m>.
+          <li>
+            <p>
+              With <m>u = 1+e^x</m>, we need a factor of <m>e^x</m> in the numerator to form <m>du = e^x \, dx</m>, and that factor is missing.
             </p>
           </li>
-          <li permid="RSa">
-            <p permid="xDK">
-              <m>\int \frac{\sec^2(x) + \sec(x) \tan(x)}{\sec(x) + \tan(x)} \, dx = \ln\left(|\sec(x) + \tan(x)|\right) + C</m>.
+          <li>
+            <p>
+              <m>1 - \frac{e^x}{1+e^x} = \frac{(1+e^x) - e^x}{1+e^x} = \frac{1}{1+e^x}</m>.
             </p>
           </li>
-          <li permid="xZj">
-            <p permid="dKT">
-              <m>
-              \frac{\sec^2(x) + \sec(x) \tan(x)}{\sec(x) + \tan(x)} = \sec(x)</m>.
+          <li>
+            <p>
+              <m>\int \frac{1}{1+e^x} \, dx = x - \ln(1+e^x) + C</m>.
             </p>
           </li>
-          <li permid="egs">
-            <p permid="JSc">
-              <m>
-              \int \sec(x) \, dx = \ln\left(|\sec(x) + \tan(x)|\right) + C</m>.
+          <li>
+            <p>
+              <m>\int \frac{1}{1+e^x} \, dx = -\ln(e^{-x}+1) + C</m>.
             </p>
           </li>
-          <li permid="KnB">
-            <p permid="pZl">
-              <m>
-              \int \csc(x) \, dx = -\ln\left(|\csc(x) + \cot(x)|\right) + C</m>.
+          <li>
+            <p>
+              <m>-\ln(e^{-x}+1) = x - \ln(1+e^x)</m>.
             </p>
           </li>
         </ol>
       </p>
     </answer>
-    <solution permid="BZi">
-      <p permid="sys">
-        <ol marker="a." permid="zeC">
-          <li permid="quK">
-            <p permid="Wgu">
-              We let <m>u = \cos(x)</m>, so <m>du = -\sin(x) \ dx</m>.
-              This change of variable transforms the integral into one we can integrate as follows:
-              <md permid="auO">
-                <mrow>\int \tan(x) \, dx &amp;= \int \frac{\sin(x)}{\cos(x)} \ dx</mrow>
-                <mrow>&amp;= -\int \frac{1}{u} \ du</mrow>
-                <mrow>&amp;= -\ln(|u|) + C</mrow>
-                <mrow>&amp;= -\ln(|\cos(x)| + C</mrow>
-                <mrow>&amp;= \ln\left(|\cos(x)|^{-1}\right) + C</mrow>
-                <mrow>&amp;= \ln\left(|\sec(x)|\right) + C</mrow>
-              </md>.
-              Note that we used the property of the logarithm that
-              <m>p \ln (z) = \ln(z^p)</m> as well as the fact that
-              <m>\frac{1}{\cos(x)} = \sec(x)</m> in order to simplify the result.
-            </p>
-          </li>
-          <li permid="WBT">
-            <p permid="CnD">
-              We let <m>u = \sin(x)</m>, so <m>du = \cos(x) \ dx</m>.
-              This change of variable transforms the integral into one we can integrate as follows:
-              <md permid="GBX">
-                <mrow>\int \cot(x) \, dx &amp;= \int \frac{\cos(x)}{\sin(x)} \ dx</mrow>
-                <mrow>&amp;= \int \frac{1}{u} \ du</mrow>
+    <solution>
+      <p>
+        
+        <ol marker="a.">
+          <li>
+            <p>
+              We let <m>u = 1+e^x</m>, so <m>du = e^x \, dx</m>.
+              This change of variable transforms the integral into one we can evaluate as follows:
+              <md>
+                <mrow>\int \frac{e^x}{1+e^x} \, dx &amp;= \int \frac{1}{u} \, du</mrow>
                 <mrow>&amp;= \ln(|u|) + C</mrow>
-                <mrow>&amp;= \ln(|\sin(x)| + C</mrow>
-                <mrow>&amp;= -\ln\left(|\sin(x)|^{-1}\right) + C</mrow>
-                <mrow>&amp;= -\ln\left(|\csc(x)|\right) + C</mrow>
+                <mrow>&amp;= \ln(1+e^x) + C</mrow>
               </md>.
-              Note that here we used the fact that
-              <m>\ln(z) = (-1)(-1)\ln(z) = (-1) \ln(z^{-1})</m> in order to simplify the result.
+              We may omit the absolute value because <m>1+e^x</m> is always positive.
             </p>
           </li>
-          <li permid="CJc">
-            <p permid="iuM">
-              We let <m>u = \sec(x) + \tan(x)</m>,
-              so it follows that <m>du = \left(\sec(x)\tan(x)+\sec^2(x)\right) \ dx</m>.
-              This change of variable shows that the basic structure of the integrand is simple and can be integrated as follows:
-              <md permid="mJg">
-                <mrow>\int \frac{\sec^2(x) + \sec(x) \tan(x)}{\sec(x) + \tan(x)} \, dx &amp;= \int \frac{1}{u} \ du</mrow>
-                <mrow>&amp;= \ln(|u|) + C</mrow>
-                <mrow>&amp;= \ln\left(|\sec(x) + \tan(x)|\right) + C</mrow>
-              </md>.
+          <li>
+            <p>
+              If we let <m>u = 1+e^x</m>, then <m>du = e^x \, dx</m>. The integrand <m>\frac{1}{1+e^x}</m> has no factor of <m>e^x</m> in its numerator, so we do not have the function-derivative pair that we need.
             </p>
           </li>
-          <li permid="iQl">
-            <p permid="OBV">
-              The numerator of <m>\frac{\sec^2(x) + \sec(x) \tan(x)}{\sec(x) + \tan(x)}</m> can be rewritten by removing the common factor of <m>\sec(x)</m> to obtain
-              <me permid="SQp">
-                \sec(x)\left(\sec(x) + \tan(x)\right)
-              </me>.
-              The integrand can then be simplified to
-              <me permid="yXy">
-                \frac{\sec^2(x) + \sec(x) \tan(x)}{\sec(x) + \tan(x)} = \frac{\sec(x)\left(\sec(x) + \tan(x)\right)}{\sec(x) + \tan(x)} = \sec(x)
+          <li>
+            <p>
+              Using <m>1+e^x</m> as a common denominator,
+              <me>
+                1 - \frac{e^x}{1+e^x} = \frac{1+e^x}{1+e^x} - \frac{e^x}{1+e^x} = \frac{1}{1+e^x}
               </me>.
             </p>
           </li>
-          <li permid="OXu">
-            <p permid="uJe">
-              Using the results of (c) and (d), we see that
-              <me permid="feH">
-                \int \sec(x) \, dx = \int \frac{\sec^2(x) + \sec(x) \tan(x)}{\sec(x) + \tan(x)} \, dx = \ln\left(|\sec(x) + \tan(x)|\right) + C
+          <li>
+            <p>
+              By our work in (a) and (c),
+              <me>
+                \int \frac{1}{1+e^x} \, dx = \int 1 \, dx - \int \frac{e^x}{1+e^x} \, dx = x - \ln(1+e^x) + C
               </me>.
             </p>
           </li>
-          <li permid="veD">
-            <p permid="aQn">
-              Following (c)-(e) we can evaluate <m>int \csc(x) \, dx</m> as follows.
-              First, rewrite <m>\csc(x)</m> by multiplying by <m>1 = \frac{\csc(x) + \cot(x)}{\csc(x) + \cot(x)}</m>, so that
-              <me permid="LlQ">
-                \int \csc(x) \, dx = \int \frac{\csc(x)\left(\csc(x) + \cot(x)\right)}{\csc(x) + \cot(x)} \, dx = \int \frac{\csc^2(x) + \csc(x) \cot(x)}{\csc(x) + \cot(x)} \, dx
+          <li>
+            <p>
+              Since <m>e^{-x} \cdot (1 + e^x) = e^{-x} + 1</m>, we can write
+              <me>
+                \int \frac{1}{1+e^x} \, dx = \int \frac{e^{-x}}{e^{-x}+1} \, dx
               </me>.
-              Now we evaluate the last integral in the preceding equation with the substitution <m>u = \csc(x) + \cot(x)</m>.
-              Then <m>du = -\left(\csc(x)\cot(x)+\csc^2(x)\right) \ dx</m>.
-              This change of variable transforms the integral so that we can integrate:
-              <md permid="XAi">
-                <mrow>\int \frac{\csc^2(x) + \csc(x) \cot(x)}{\csc(x) + \cot(x)} \, dx &amp;= - \int \frac{1}{u} \ dx</mrow>
-                <mrow>&amp;= -\ln(|u|) + C</mrow>
-                <mrow>&amp;= -\ln\left(|\csc(x) + \cot(x)|\right) + C</mrow>
-              </md>.
-              Connecting the equalities we have established in our work,
-              we have shown that
-              <me permid="rsZ">
-                \int \csc(x) \, dx = -\ln\left(|\csc(x) + \cot(x)|\right) + C
+              Now we let <m>u = e^{-x}+1</m>, so that <m>du = -e^{-x} \, dx</m>, and find
+              <me>
+                \int \frac{e^{-x}}{e^{-x}+1} \, dx = -\int \frac{1}{u} \, du = -\ln(|u|) + C = -\ln(e^{-x}+1) + C
               </me>.
+            </p>
+          </li>
+          <li>
+            <p>
+              We first note that <m>e^{-x} + 1 = \frac{1}{e^x} + 1 = \frac{1+e^x}{e^x}</m>. Hence,
+              <me>
+                -\ln(e^{-x}+1) = -\ln\left( \frac{1+e^x}{e^x} \right) = -\left( \ln(1+e^x) - \ln(e^x) \right) = x - \ln(1+e^x)
+              </me>,
+              which is the result we found in (d).
             </p>
           </li>
         </ol>
@@ -362,126 +312,113 @@
   </exercise>
   <exercise permid="pKQ">
     <statement>
-      <p permid="BSe">
-        Consider the indefinite integral <m>\int \sin^3(x) \, dx</m>.
-
-        <ol marker="a." permid="Iyo">
-          <li permid="QMH">
-            <p permid="Vbb">
-              Explain why the substitution
-              <m>u = \sin(x)</m> will not work to help evaluate the given integral.
+      <p>
+        Consider the indefinite integral <m>\int x^3\sqrt{x^2+1} \, dx</m>.
+        <ol marker="a.">
+          <li>
+            <p>
+              Explain why the substitution <m>u = x^3</m> will not work to help evaluate the given integral.
             </p>
           </li>
-          <li permid="wTQ">
-            <p permid="Bik">
-              Recall the Fundamental Trigonometric Identity,
-              which states that <m>\sin^2(x) + \cos^2(x) = 1</m>.
-              By observing that <m>\sin^3(x) = \sin(x) \cdot \sin^2(x)</m>,
-              use the Fundamental Trigonometric Identity to rewrite the integrand as the product of <m>\sin(x)</m> with another function.
+          <li>
+            <p>
+              By observing that <m>x^3 = x \cdot x^2</m>, rewrite the integrand as the product of <m>x\sqrt{x^2+1}</m> with another function.
             </p>
           </li>
-          <li permid="daZ">
-            <p permid="hpt">
-              Explain why the substitution
-              <m>u = \cos(x)</m> now provides a possible way to evaluate the integral in (b).
+          <li>
+            <p>
+              Explain why the substitution <m>u = x^2+1</m> now provides a possible way to evaluate the integral. What is <m>x^2</m> in terms of <m>u</m>?
             </p>
           </li>
-          <li permid="Jii">
-            <p permid="NwC">
-              Use your work in (a)-(c) to evaluate the indefinite integral <m>\int \sin^3(x) \, dx</m>.
+          <li>
+            <p>
+              Use your work in (a)-(c) to evaluate the indefinite integral <m>\int x^3\sqrt{x^2+1} \, dx</m>.
             </p>
           </li>
-          <li permid="ppr">
-            <p permid="tDL">
-              Use a similar approach to evaluate <m>\int \cos^3(x) \, dx</m>.
+          <li>
+            <p>
+              Use a similar approach to evaluate <m>\int \frac{x^3}{x^2+4} \, dx</m>.
             </p>
           </li>
         </ol>
       </p>
     </statement>
-    <answer permid="GJb">
-      <p permid="dpu">
-        <ol marker="a." permid="jVE">
-          <li permid="VwA">
-            <p permid="ZKU">
+    <answer>
+      <p>
+        
+        <ol marker="a.">
+          <li>
+            <p>
               We don't have a function-derivative pair.
             </p>
           </li>
-          <li permid="BDJ">
-            <p permid="FSd">
-              <m>
-              \sin^3(x) = \sin(x) (1-\cos^2(x))</m>.
+          <li>
+            <p>
+              <m>x^3\sqrt{x^2+1} = x\sqrt{x^2+1} \cdot x^2</m>.
             </p>
           </li>
-          <li permid="hKS">
-            <p permid="lZm">
-              <m>u = \cos(x)</m> and <m>du = -\sin(x) \, dx</m>.
+          <li>
+            <p>
+              <m>u = x^2+1</m> and <m>du = 2x \, dx</m>, with <m>x^2 = u - 1</m>.
             </p>
           </li>
-          <li permid="NSb">
-            <p permid="Sgv">
-              <m>
-              \int \sin^3(x) \, dx = \frac{1}{3}\cos^3(x) - \cos(x) + C</m>.
+          <li>
+            <p>
+              <m>\int x^3\sqrt{x^2+1} \, dx = \frac{1}{5}(x^2+1)^{5/2} - \frac{1}{3}(x^2+1)^{3/2} + C</m>.
             </p>
           </li>
-          <li permid="tZk">
-            <p permid="ynE">
-              <m>
-              \int \cos^3(x) \, dx = \sin(x) - \frac{1}{3}\sin^3(x) + C</m>.
+          <li>
+            <p>
+              <m>\int \frac{x^3}{x^2+4} \, dx = \frac{1}{2}(x^2+4) - 2\ln(x^2+4) + C</m>.
             </p>
           </li>
         </ol>
       </p>
     </answer>
-    <solution permid="aBS">
-      <p permid="EMK">
-        <ol marker="a." permid="LsU">
-          <li permid="agt">
-            <p permid="euN">
-              If we let <m>u = \sin(x)</m>,
-              then <m>du = \cos(x) \, dx</m>.
-              Since there is no cosine function present in the integrand,
-              we don't have the needed function-derivative pair present in order to transform the integral into one we can evaluate.
+    <solution>
+      <p>
+        
+        <ol marker="a.">
+          <li>
+            <p>
+              If we let <m>u = x^3</m>, then <m>du = 3x^2 \, dx</m>. Since there is no factor of <m>x^2</m> that multiplies the rest of the integrand, we don't have the needed function-derivative pair present in order to transform the integral into one we can evaluate.
             </p>
           </li>
-          <li permid="GnC">
-            <p permid="KBW">
-              Using the Fundamental Trigonometric Identity,
-              we observe that <m>\sin^2(x) = 1-\cos^2(x)</m>, and thus
-              <me permid="ckb">
-                \sin^3(x) = \sin(x) \cdot \sin^2(x) = \sin(x) (1-\cos^2(x))
+          <li>
+            <p>
+              Since <m>x^3 = x \cdot x^2</m>, we have
+              <me>
+                x^3\sqrt{x^2+1} = x\sqrt{x^2+1} \cdot x^2
               </me>.
             </p>
           </li>
-          <li permid="muL">
-            <p permid="qJf">
-              By our work in (b),
-              we see that <m>\int \sin^3(x) \, dx = \int \sin(x) (1-\cos^2(x)) \, dx</m>,
-              and in this integral we have the function-derivative pair that corresponds to
-              <m>u = \cos(x)</m> and <m>du = -\sin(x) \, dx</m>.
+          <li>
+            <p>
+              By our work in (b), the integrand includes the composite function <m>\sqrt{x^2+1}</m> and the factor <m>x</m>, which is a constant multiple of the derivative of <m>x^2+1</m>. So we have the function-derivative pair that corresponds to <m>u = x^2+1</m> and <m>du = 2x \, dx</m>. The remaining factor can also be written in terms of <m>u</m>, because <m>x^2 = u - 1</m>.
             </p>
           </li>
-          <li permid="SBU">
-            <p permid="WQo">
+          <li>
+            <p>
               Using this substitution and evaluating the resulting integral,
-              <md permid="Irk">
-                <mrow>\int \sin^3(x) \, dx &amp;= \int \sin(x) (1-\cos^2(x)) \, dx</mrow>
-                <mrow>&amp;= \int (-1)(1-u^2) \, du</mrow>
-                <mrow>&amp;= \int (u^2-1) \, du</mrow>
-                <mrow>&amp;= \frac{1}{3}u^3 - u + C</mrow>
-                <mrow>&amp;= \frac{1}{3}\cos^3(x) - \cos(x) + C</mrow>
+              <md>
+                <mrow>\int x^3\sqrt{x^2+1} \, dx &amp;= \int \sqrt{x^2+1} \cdot x^2 \cdot x \, dx</mrow>
+                <mrow>&amp;= \int \sqrt{u} \, (u-1) \cdot \frac{1}{2} \, du</mrow>
+                <mrow>&amp;= \frac{1}{2} \int \left( u^{3/2} - u^{1/2} \right) \, du</mrow>
+                <mrow>&amp;= \frac{1}{2} \left( \frac{2}{5}u^{5/2} - \frac{2}{3}u^{3/2} \right) + C</mrow>
+                <mrow>&amp;= \frac{1}{5}(x^2+1)^{5/2} - \frac{1}{3}(x^2+1)^{3/2} + C</mrow>
               </md>.
             </p>
           </li>
-          <li permid="yJd">
-            <p permid="CXx">
-              Here we observe that <m>\cos^3(x) = \cos(x) \cdot \cos^2(x) = \cos(x) (1-\sin^2(x))</m>,
-              so letting <m>u = \sin(x)</m> and thus <m>du = \cos(x) \, dx</m>, we have
-              <md permid="oyt">
-                <mrow>\int \cos^3(x) \, dx &amp;= \int \cos(x) (1-\sin^2(x)) \, dx</mrow>
-                <mrow>&amp;= \int (1-u^2) \, du</mrow>
-                <mrow>&amp;= u - \frac{1}{3}u^3 + C</mrow>
-                <mrow>&amp;= \sin(x) - \frac{1}{3}\sin^3(x) + C</mrow>
+          <li>
+            <p>
+              Here we again write <m>x^3 = x^2 \cdot x</m> and let <m>u = x^2+4</m>,
+              so that <m>du = 2x \, dx</m> and <m>x^2 = u - 4</m>. Then
+              <md>
+                <mrow>\int \frac{x^3}{x^2+4} \, dx &amp;= \int \frac{x^2}{x^2+4} \cdot x \, dx</mrow>
+                <mrow>&amp;= \int \frac{u-4}{u} \cdot \frac{1}{2} \, du</mrow>
+                <mrow>&amp;= \frac{1}{2} \int \left( 1 - \frac{4}{u} \right) \, du</mrow>
+                <mrow>&amp;= \frac{1}{2}u - 2\ln(|u|) + C</mrow>
+                <mrow>&amp;= \frac{1}{2}(x^2+4) - 2\ln(x^2+4) + C</mrow>
               </md>.
             </p>
           </li>
@@ -496,7 +433,7 @@
         Based on data reflecting average usage,
         engineers at the power company have modeled the town's rate of energy consumption by the function
         <me permid="UFC">
-          r(t) = 4 + \sin(0.263t + 4.7) + \cos(0.526t+9.4)
+          r(t) = 4 + 0.03(t-12)^2 - 0.0003(t-12)^4
         </me>.
       </p>
       <p permid="Ogw">
@@ -542,13 +479,13 @@
         <ol marker="a." permid="QcN">
           <li permid="DsW">
             <p permid="HHq">
-              The model is reasonable because it appears to be periodic and the rate of consumption seems to peak at the times of day where people are most active in their homes.
+              The model is reasonable because it takes the same value at the start and at the end of the day and the rate of consumption seems to peak at the times of day where people are most active in their homes.
             </p>
             <sidebyside width="50%" permid="gre">
-              <image source="images/5_3_Ez4Soln">
+              <image source="images/5_3_Ez4_quartic">
                 <description>
                   <p>
-                    A plot of <m>r(t) = 4 + \sin(0.263t + 4.7) + \cos(0.526t+9.4)</m> on the interval <m>-2 \lt t \lt 26</m>.  The function has equal global minimums at <m>t = 0</m> and <m>t = 24</m>, equal global maxnimums at <m>t \approx 7</m> and <m>t \approx 17</m>, and a local minimum at <m>t = 12</m>.
+                    A plot of <m>r(t) = 4 + 0.03(t-12)^2 - 0.0003(t-12)^4</m> on the interval <m>0 \le t \le 24</m>.  The function has equal global minimums at <m>t = 0</m> and <m>t = 24</m>, equal global maximums at <m>t \approx 5</m> and <m>t \approx 19</m>, and a local minimum at <m>t = 12</m>.
                   </p>
                 </description>
               </image>
@@ -563,16 +500,13 @@
           <li permid="PHo">
             <p permid="TVI">
               <m>
-              \int_0^{24} r(t) \, dt \approx 95.7809 
-              </m>
+              \int_0^{24} r(t) \, dt \approx 100.7002 </m>
               megawatt-hours of power used in <m>24</m> hours.
             </p>
           </li>
           <li permid="vOx">
             <m>
-            \displaystyle r_{\operatorname{AVG} [0,24]} \approx 3.99087
-            </m>
-            megawatt-hours.
+            \displaystyle r_{\operatorname{AVG} [0,24]} \approx 4.19584 </m> megawatts.
           </li>
         </ol>
       </p>
@@ -583,15 +517,15 @@
           <li permid="bVG">
             <p permid="AcR">
               In the following plot,
-              we see that the model is reasonable because it appears to be periodic and repeats every <m>24</m> hours,
+              we see that the model is reasonable because it takes the same value at the start and at the end of the <m>24</m>-hour day,
               as well as that the rate of consumption seems to peak at the times of day where people are most active in their homes:
-              around <m>7</m> a.m. and around <m>5</m> p.m.
+              around <m>5</m> a.m. and around <m>7</m> p.m.
             </p>
             <sidebyside width="50%" permid="Myn">
-              <image source="images/5_3_Ez4Soln">
+              <image source="images/5_3_Ez4_quartic">
                 <description>
                   <p>
-                    A plot of <m>r(t) = 4 + \sin(0.263t + 4.7) + \cos(0.526t+9.4)</m> on the interval <m>-2 \lt t \lt 26</m>.  The function has equal global minimums at <m>t = 0</m> and <m>t = 24</m>, equal global maxnimums at <m>t \approx 7</m> and <m>t \approx 17</m>, and a local minimum at <m>t = 12</m>.
+                    A plot of <m>r(t) = 4 + 0.03(t-12)^2 - 0.0003(t-12)^4</m> on the interval <m>0 \le t \le 24</m>.  The function has equal global minimums at <m>t = 0</m> and <m>t = 24</m>, equal global maximums at <m>t \approx 5</m> and <m>t \approx 19</m>, and a local minimum at <m>t = 12</m>.
                   </p>
                 </description></image>
             </sidebyside>
@@ -613,26 +547,17 @@
               <m>\int_0^{24} r(t) \, dt</m> megawatt-hours of power,
               and thus we seek to evaluate the integral
               <me permid="AML">
-                \int_0^{24} r(t) \, dt = \int_0^{24} \left[ 4 + \sin(0.263t + 4.7) + \cos(0.526t+9.4) \right] \, dt
+                \int_0^{24} r(t) \, dt = \int_0^{24} \left[ 4 + 0.03(t-12)^2 - 0.0003(t-12)^4 \right] \, dt
               </me>.
-              To do so, we use the subtitutions <m>u = 0.263t + 4.7</m>
-              (so <m>du = 0.263 \, dt</m>)
-              and <m>w = 0.526t + 9.4</m>
-              (so <m>dw = 0.526 \, dt</m>)
-              to help us antidifferentiate the two trigonometric expressions,
-              and thus we find that
-              <me permid="gTU">
-                \int \sin(0.263t + 4.7) \, dt = \frac{1}{0.263} \int \sin(u) \, du = -\frac{1}{0.263} \cos(u) = -\frac{1}{0.263} \cos(0.263t + 4.7)
-              </me>
-              and
-              <me permid="Nbd">
-                \int \cos(0.526t + 9.4) \, dt = \frac{1}{0.526} \int \cos(w) \, dw = \frac{1}{0.526} \sin(w) = \frac{1}{0.526} \sin(0.526t + 9.4)
-              </me>.
-              Putting this all together and using the Fundamental Theorem of Calculus, we have
-              <md permid="tim">
-                <mrow>\int_0^{24} r(t) \, dt &amp;= \left. 4t -\frac{1}{0.263} \cos(0.263t + 4.7) + \frac{1}{0.526} \sin(0.526t + 9.4) \right|_0^{24}</mrow>
-                <mrow>&amp;= \left[ 4 \cdot 24 -\frac{1}{0.263} \cos(0.263 \cdot 24 + 4.7) + \frac{1}{0.526} \sin(0.526 \cdot 24 + 9.4) \right] - \left[ -\frac{1}{0.263} \cos(4.7) + \frac{1}{0.526} \sin(9.4) \right]</mrow>
-                <mrow>&amp;\approx 95.7809</mrow>
+              To do so, we use the substitution <m>u = t-12</m>,
+              so <m>du = dt</m>.
+              Note that <m>t = 0</m> corresponds to <m>u = -12</m> and <m>t = 24</m> corresponds to <m>u = 12</m>.
+              Using this substitution and the Fundamental Theorem of Calculus, we have
+              <md>
+                <mrow>\int_0^{24} r(t) \, dt &amp;= \int_{-12}^{12} \left( 4 + 0.03u^2 - 0.0003u^4 \right) \, du</mrow>
+                <mrow>&amp;= \left. 4u + 0.01u^3 - 0.00006u^5 \right|_{-12}^{12}</mrow>
+                <mrow>&amp;= \left( 48 + 17.28 - 14.92992 \right) - \left( -48 - 17.28 + 14.92992 \right)</mrow>
+                <mrow>&amp;= 100.70016</mrow>
               </md>
               megawatt-hours of power used in <m>24</m> hours.
             </p>
@@ -644,7 +569,7 @@
             </me>.
             Thus, by our work in (c), we have that
             <me permid="FwE">
-              \displaystyle r_{\operatorname{AVG} [0,24]}  \approx \frac{1}{24} \cdot 95.7809 = 3.99087
+              \displaystyle r_{\operatorname{AVG} [0,24]}  \approx \frac{1}{24} \cdot 100.70016 = 4.19584
             </me>
             which is measured in megawatts.
           </li>

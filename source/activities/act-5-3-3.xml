@@ -74,7 +74,7 @@
       <task workspace="10cm" xml:id="act-5-3-3-task-2">
         <statement>
           <p>
-            <m>\displaystyle \int_{2/\pi}^{4/\pi} \frac{\cos\left(\frac{1}{x}\right)}{x^{2}} \,dx</m>
+            <m>\displaystyle \int_{1}^{2} \frac{e^{1/x}}{x^{2}} \,dx</m>
           </p>
         </statement>
         <hint>
@@ -83,15 +83,13 @@
           </p>
         </hint>
         <answer>
-          <p><m>\displaystyle \int_{2/\pi}^{4/\pi} \frac{\cos\left(\frac{1}{x}\right)}{x^{2}} \,dx = 1 - \frac{\sqrt{2}}{2}</m>.
+          <p>
+            <m>\displaystyle \int_{1}^{2} \frac{e^{1/x}}{x^{2}} \,dx = e - \sqrt{e}</m>.
           </p>
         </answer>
         <solution>
           <p>
-            Using the substitution <m>u=\frac{1}{x}</m>,
-            it follows that <m>\int \frac{\cos\left(\frac{1}{x}\right)}{x^{2}} \,dx = -\int \cos(u) \, du = -\sin(u) + C</m>.
-            Hence,
-            <m>\int_{2/\pi}^{4/\pi} \frac{\cos\left(\frac{1}{x}\right)}{x^{2}} \,dx = \left.-\sin\left(\frac{1}{x}\right) \right|_{2/\pi}^{4/\pi} = -\sin(\frac{\pi}{4} + \sin(\frac{\pi}{2}) = 1 - \frac{\sqrt{2}}{2}</m>.
+            Using the substitution <m>u=\frac{1}{x}</m>, it follows that <m>\int \frac{e^{1/x}}{x^{2}} \,dx = -\int e^u \, du = -e^u + C</m>. Hence, <m>\int_{1}^{2} \frac{e^{1/x}}{x^{2}} \,dx = \left.-e^{1/x} \right|_{1}^{2} = -e^{1/2} + e^{1} = e - \sqrt{e}</m>.
           </p>
         </solution>
       </task>

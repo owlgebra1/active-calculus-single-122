@@ -30,9 +30,6 @@
   <exercise label="Library__Michigan__Chap3Sec3__Q37.pg">
     <webwork source="Library/Michigan/Chap3Sec3/Q37.pg"/>
   </exercise>
-  <exercise label="Library__Michigan__Chap3Sec5__Q03.pg">
-    <webwork source="Library/Michigan/Chap3Sec5/Q03.pg"/>
-  </exercise>
   <exercise label="Library__UVA-Stew5e__setUVA-Stew5e-C03S02-ProdQuotRules__3-2-25.pg">
     <webwork source="Library/UVA-Stew5e/setUVA-Stew5e-C03S02-ProdQuotRules/3-2-25.pg"/>
   </exercise>
@@ -308,94 +305,90 @@
 
   <exercise permid="CHC">
     <statement>
-      <p permid="ZXP">
-        Consider the functions <m>r(t) = t^t</m> and <m>s(t) = \arccos(t)</m>,
+      <p>
+        Consider the functions <m>r(t) = t^t</m> and <m>s(t) = \sqrt{1-t^2}</m>,
         for which you are given the facts that
-        <m>r'(t) = t^t(\ln(t) + 1)</m> and <m>s'(t) = -\frac{1}{\sqrt{1-t^2}}</m>.
+        <m>r'(t) = t^t(\ln(t) + 1)</m> and <m>s'(t) = -\frac{t}{\sqrt{1-t^2}}</m>.
         Do not be concerned with where these derivative formulas come from.
         We restrict our interest in both functions to the domain <m>0 \lt t \lt 1</m>.
 
-        <ol marker="a." permid="mtl">
-          <li permid="sSr">
-            <p permid="xgL">
-              Let <m>w(t) = t^t \arccos(t)</m>.
-              Determine <m>w'(t)</m>.
+        <ol marker="a.">
+          <li>
+            <p>
+              Let <m>w(t) = t^t \sqrt{1-t^2}</m>. Determine <m>w'(t)</m>.
             </p>
           </li>
-          <li permid="YZA">
-            <p permid="dnU">
-              Find an equation for the tangent line to
-              <m>y = w(t)</m> at the point <m>(\frac{1}{2}, w(\frac{1}{2}))</m>.
+          <li>
+            <p>
+              Find an equation for the tangent line to <m>y = w(t)</m> at the point <m>(\frac{1}{2}, w(\frac{1}{2}))</m>.
             </p>
           </li>
-          <li permid="FgJ">
-            <p permid="Jvd">
-              Let <m>v(t) = \frac{t^t}{\arccos(t)}</m>.
-              Is <m>v</m> increasing or decreasing at the instant <m>t = \frac{1}{2}</m>?
-              Why?
+          <li>
+            <p>
+              Let <m>v(t) = \frac{t^t}{\sqrt{1-t^2}}</m>. Is <m>v</m> increasing or decreasing at the instant <m>t = \frac{1}{2}</m>? Why?
             </p>
           </li>
         </ol>
       </p>
     </statement>
-    <answer permid="TFN">
-      <p permid="IZE">
-        <ol marker="a." permid="BCj">
-          <li permid="lnS">
-            <p permid="pCm">
-              <m>
-              w'(t) = t^t\left(\ln t+1\right)\cdot\left(\arccos t\right)+t^t\cdot\frac{-1}{\sqrt{1-t^2}}
-              </m>.
+    <answer>
+      <p>
+        
+        <ol marker="a.">
+          <li>
+            <p>
+              <m>w'(t) = t^t\left(\ln(t)+1\right)\sqrt{1-t^2}+t^t\cdot\frac{-t}{\sqrt{1-t^2}}</m>.
             </p>
           </li>
-          <li permid="Rvb">
-            <p permid="VJv">
-              <m>L(t) \approx 0.740-0.589(t-0.5)</m>.
+          <li>
+            <p>
+              <m>L(t) \approx 0.612-0.220(t-0.5)</m>.
             </p>
           </li>
-          <li permid="xCk">
-            <p permid="BQE">
+          <li>
+            <p>
               Increasing.
             </p>
           </li>
         </ol>
       </p>
     </answer>
-    <solution permid="nyE">
-      <p permid="EpL">
-        <ol marker="a." permid="QLh">
-          <li permid="dJt">
-            <p permid="hXN">
-              Using the Product Rule and the information given,
-              <md permid="yAz">
-                <mrow>w'(t) &amp;= \frac{d}{dt}\left(t^t\right)\cdot\left(\arccos t\right)+t^t\cdot\frac{d}{dt}\left(\arccos t\right)</mrow>
-                <mrow>&amp;= t^t\left(\ln t+1\right)\cdot\left(\arccos t\right)+t^t\cdot\frac{-1}{\sqrt{1-t^2}}</mrow>
-              </md>
+    <solution>
+      <p>
+        
+        <ol marker="a.">
+          <li>
+            <p>
+              Using the product rule and the information given,
+              <md>
+                <mrow>w'(t) &amp;= \frac{d}{dt}\left[t^t\right]\cdot\sqrt{1-t^2}+t^t\cdot\frac{d}{dt}\left[\sqrt{1-t^2}\right]</mrow>
+                <mrow>&amp;= t^t\left(\ln(t)+1\right)\sqrt{1-t^2}+t^t\cdot\frac{-t}{\sqrt{1-t^2}}</mrow>
+              </md>.
             </p>
           </li>
-          <li permid="JQC">
-            <p permid="OeW">
+          <li>
+            <p>
               Using the local linearization formula,
               we have <m>L(t) = w\left(\frac{1}{2}\right) + w'\left(\frac{1}{2}\right) \left(t-\frac{1}{2}\right)</m>.
               Substituting <m>t=\frac{1}{2}</m> into the formulas for <m>w</m> and <m>w'</m> and using a computational device gives
-              <me permid="eHI">
-                w(2) = \left(\frac{1}{2}\right)^{\left(\frac{1}{2}\right)}\arccos\left(\frac{1}{2}\right) \approx 0.740
+              <me>
+                w\left(\frac{1}{2}\right) = \left(\frac{1}{2}\right)^{\frac{1}{2}}\sqrt{1-\left(\frac{1}{2}\right)^2} \approx 0.612
               </me>
               and
-              <me permid="KOR">
-                w'(2) = \left[\left(\frac{1}{2}\right)^{\left(\frac{1}{2}\right)}\left(\ln t+1\right)\cdot\left(\arccos \left(\frac{1}{2}\right)\right)+\left(\frac{1}{2}\right)^{\left(\frac{1}{2}\right)}\cdot\frac{-1}{\sqrt{1-\left(\frac{1}{2}\right)^2}}\right] \approx -0.589
+              <me>
+                w'\left(\frac{1}{2}\right) = \left(\frac{1}{2}\right)^{\frac{1}{2}}\left(\ln\left(\frac{1}{2}\right)+1\right)\sqrt{1-\left(\frac{1}{2}\right)^2}+\left(\frac{1}{2}\right)^{\frac{1}{2}}\cdot\frac{-\frac{1}{2}}{\sqrt{1-\left(\frac{1}{2}\right)^2}} \approx -0.220
               </me>.
-              Thus, <m>L(t) \approx 0.740-0.589(t-0.5)</m>.
+              Thus, <m>L(t) \approx 0.612-0.220(t-0.5)</m>.
             </p>
           </li>
-          <li permid="pXL">
-            <p permid="umf">
-              Using the Quotient Rule,
-              <me permid="qWa">
-                v'(t) = frac{(t)^{t}\left(\ln(t)+1\right)\left(\arccos(t)\right)-(t)^{t}\cdot\left(\frac{-1}{\sqrt{1-(t)^2}}\right)}{\arccos^2(t)}
+          <li>
+            <p>
+              Using the quotient rule,
+              <me>
+                v'(t) = \frac{\sqrt{1-t^2} \cdot t^{t}\left(\ln(t)+1\right)-t^{t}\cdot\left(\frac{-t}{\sqrt{1-t^2}}\right)}{1-t^2}
               </me>.
-              Using a computational device to evaluate <m>v'(2)</m>,
-              it follows <m>v'(2) \approx 0.952</m>.
+              Using a computational device to evaluate <m>v'\left(\frac{1}{2}\right)</m>,
+              it follows <m>v'\left(\frac{1}{2}\right) \approx 0.795</m>.
               Since this number is positive,
               the instantaneous rate of change of <m>v</m> at <m>t=\frac{1}{2}</m> is positive,
               which means that <m>v</m> is increasing at that instant.

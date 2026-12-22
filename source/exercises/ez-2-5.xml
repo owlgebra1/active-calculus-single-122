@@ -12,11 +12,11 @@
 <!-- their respective owners.                                              -->
 <!-- **********************************************************************-->
 <exercises xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="ez-2-5" permid="dJG">
-  <exercise label="Library__Michigan__Chap3Sec5__Q45.pg">
-    <webwork source="Library/Michigan/Chap3Sec5/Q45.pg"/>
+  <exercise label="Library__Michigan__Chap3Sec4__Q45__pg">
+    <webwork source="Library/Michigan/Chap3Sec4/Q45.pg"/>
   </exercise>
-  <exercise label="Library__Michigan__Chap3Sec5__Q15.pg">
-    <webwork source="Library/Michigan/Chap3Sec5/Q15.pg"/>
+  <exercise label="Library__Michigan__Chap3Sec4__Q35__pg">
+    <webwork source="Library/Michigan/Chap3Sec4/Q35.pg"/>
   </exercise>
   <exercise label="Library__Michigan__Chap3Sec4__Q71.pg">
     <webwork source="Library/Michigan/Chap3Sec4/Q71.pg"/>
@@ -44,92 +44,85 @@
   </exercise>
   <exercise permid="Wml">
     <statement>
-      <p permid="bUt">
-        Consider the basic functions
-        <m>f(x) = x^3</m> and <m>g(x) = \sin(x)</m>.
-
-        <ol marker="a." permid="oZJ">
-          <li permid="NCt">
-            <p permid="wiJ">
-              Let <m>h(x) = f(g(x))</m>.
-              Find the exact instantaneous rate of change of <m>h</m> at the point where <m>x = \frac{\pi}{4}</m>.
+      <p>
+        Consider the basic functions <m>f(x) = x^3</m> and <m>g(x) = e^x</m>.
+        <ol marker="a.">
+          <li>
+            <p>
+              Let <m>h(x) = f(g(x))</m>. Find the exact instantaneous rate of change of <m>h</m> at the point where <m>x = \ln(2)</m>.
             </p>
           </li>
-          <li permid="tJC">
-            <p permid="cpS">
-              Which function is changing most rapidly at <m>x = 0.25</m>:
-              <m>h(x) = f(g(x))</m> or <m>r(x) = g(f(x))</m>?
-              Why?
+          <li>
+            <p>
+              Which function is changing most rapidly at <m>x = 0.25</m>: <m>h(x) = f(g(x))</m> or <m>r(x) = g(f(x))</m>? Why?
             </p>
           </li>
-          <li permid="ZQL">
-            <p permid="Ixb">
-              Let <m>h(x) = f(g(x))</m> and <m>r(x) = g(f(x))</m>.
-              Which of these functions has a derivative that is periodic?
-              Why?
+          <li>
+            <p>
+              Let <m>h(x) = f(g(x))</m> and <m>r(x) = g(f(x))</m>. Which of these functions has a derivative that is equal to <m>0</m> at some value of <m>x</m>? Why?
             </p>
           </li>
         </ol>
       </p>
     </statement>
-    <answer permid="aWe">
-      <p permid="DrJ">
-        <ol marker="a." permid="QwZ">
-          <li permid="FXU">
-            <p permid="oEk">
-              <m>h'\left( \frac{\pi}{4} \right) = \frac{3}{2\sqrt{2}}</m>.
+    <answer>
+      <p>
+        
+        <ol marker="a.">
+          <li>
+            <p>
+              <m>h'(\ln(2)) = 24</m>.
             </p>
           </li>
-          <li permid="mfd">
-            <p permid="ULt">
-              <m>r'(0.25) = \cos(0.25^3) \cdot 3(0.25)^2 \approx 0.1875 \gt h'(0.25) = 3\sin^2(0.25) \cdot \cos(0.25) \approx 0.1779</m>;
-              <m>r</m> is changing more rapidly.
+          <li>
+            <p>
+              <m>h'(0.25) = 3e^{0.75} \approx 6.351 \gt r'(0.25) = e^{0.25^3} \cdot 3(0.25)^2 \approx 0.1905</m>; <m>h</m> is changing more rapidly.
             </p>
           </li>
-          <li permid="Smm">
-            <p permid="ASC">
-              <m>h'(x)</m> is periodic; <m>r'(x)</m> is not.
+          <li>
+            <p>
+              <m>r'(0) = 0</m>, while <m>h'(x)</m> is never <m>0</m>.
             </p>
           </li>
         </ol>
       </p>
     </answer>
-    <solution permid="uOV">
-      <p permid="eOZ">
-        <ol marker="a." permid="rUp">
-          <li permid="ytv">
-            <p permid="gZL">
+    <solution>
+      <p>
+        
+        <ol marker="a.">
+          <li>
+            <p>
               Since <m>h(x) = f(g(x))</m>,
               by the chain rule we know that <m>h'(x) = f'(g(x)) \cdot g'(x)</m>.
-              Using the facts that <m>f(x)=x^3</m> and <m>g(x) = \sin(x)</m>,
-              it follows <m>f'(x) = 3x^2</m> and <m>f'(g(x)) = 3\sin^2(x)</m>,
-              and <m>g'(x) = \cos(x)</m>.
+              Using the facts that <m>f(x)=x^3</m> and <m>g(x) = e^x</m>,
+              it follows <m>f'(x) = 3x^2</m> and <m>f'(g(x)) = 3(e^x)^2</m>,
+              and <m>g'(x) = e^x</m>.
               Therefore,
-              <me permid="MLv">
-                h'(x) = 3\sin^2(x) \cdot \cos(x)
+              <me>
+                h'(x) = 3(e^x)^2 \cdot e^x = 3(e^x)^3
               </me>
-              and <m>h'\left( \frac{\pi}{4} \right) = 3 \left( \frac{1}{\sqrt{2}} \right)^2 \cdot \frac{1}{\sqrt{2}} = \frac{3}{2\sqrt{2}}</m>.
+              and <m>h'(\ln(2)) = 3 \cdot 2^3 = 24</m>.
             </p>
           </li>
-          <li permid="eAE">
-            <p permid="NgU">
-              Note that <m>r'(x) = g'(f(x)) \cdot f'(x) = \cos(x^3) \cdot 3x^2</m>.
-              Thus, we have <m>r'(0.25) = \cos(0.25^3) \cdot 3(0.25)^2 \approx 0.1875</m>,
+          <li>
+            <p>
+              Note that <m>r'(x) = g'(f(x)) \cdot f'(x) = e^{x^3} \cdot 3x^2</m>.
+              Thus, we have <m>r'(0.25) = e^{0.25^3} \cdot 3(0.25)^2 \approx 0.1905</m>,
               while using our work from (a),
-              <m>h'(0.25) = 3\sin^2(0.25) \cdot \cos(0.25) \approx 0.1779</m>,
-              so since <m>|h'(0.25) \lt r'(0.25)|</m>,
-              we see that <m>r</m> is changing more rapidly.
+              <m>h'(0.25) = 3(e^{0.25})^3 = 3e^{0.75} \approx 6.351</m>.
+              Since <m>h'(0.25) \gt r'(0.25) \gt 0</m>,
+              we see that <m>h</m> is changing more rapidly.
             </p>
           </li>
-          <li permid="KHN">
-            <p permid="tod">
+          <li>
+            <p>
               We have observed in (a) and (b) that
-              <m>h'(x) = 3\sin^2(x) \cdot \cos(x)</m> and <m>r'(x) = \cos(x^3) \cdot 3x^2</m>.
-              Because both parts of the product in <m>h'(x)</m> are periodic functions,
-              <m>h'(x)</m> is periodic
-              (with period <m>2\pi</m>).
-              However, <m>r'(x)</m> is not periodic,
-              since <m>3x^2</m> grows without bound as <m>x</m> increases.
+              <m>h'(x) = 3(e^x)^3</m> and <m>r'(x) = e^{x^3} \cdot 3x^2</m>.
+              Because the exponential function is always positive,
+              <m>h'(x) \gt 0</m> for every value of <m>x</m>.
+              However, <m>r'(x)</m> has <m>3x^2</m> as a factor,
+              so <m>r'(0) = e^0 \cdot 0 = 0</m>.
             </p>
           </li>
         </ol>
@@ -156,12 +149,12 @@
           </li>
           <li permid="Ddo">
             <p permid="lJE">
-              <m>r(x) = \cot(u(x))</m>
+              <m>r(x) = \sqrt{u(x)}</m>
             </p>
           </li>
           <li permid="jkx">
             <p permid="RQN">
-              <m>s(x) = u(\cot(x))</m>
+              <m>s(x) = u(\sqrt{x})</m>
             </p>
           </li>
           <li permid="PrG">
@@ -192,12 +185,12 @@
           </li>
           <li permid="nUq">
             <p permid="WAG">
-              <m>r'(x) = -\csc^2(u(x)) \cdot u'(x)</m>.
+              <m>r'(x) = \frac{1}{2\sqrt{u(x)}} \cdot u'(x)</m>.
             </p>
           </li>
           <li permid="Ubz">
             <p permid="CHP">
-              <m>s'(x) = u'(\cot(x)) \cdot (-\csc^2(x))</m>.
+              <m>s'(x) = u'(\sqrt{x}) \cdot \frac{1}{2\sqrt{x}}</m>.
             </p>
           </li>
           <li permid="AiI">
@@ -228,12 +221,12 @@
           </li>
           <li permid="YLs">
             <p permid="HrI">
-              By the chain rule, <m>r'(x) = -\csc^2(u(x) \cdot u'(x)</m>.
+              By the chain rule, <m>r'(x) = \frac{1}{2\sqrt{u(x)}} \cdot u'(x)</m>.
             </p>
           </li>
           <li permid="ESB">
             <p permid="nyR">
-              By the chain rule, <m>s'(x) = u'(\cot(x)) \cdot (-\csc^2(x))</m>.
+              By the chain rule, <m>s'(x) = u'(\sqrt{x}) \cdot \frac{1}{2\sqrt{x}}</m>.
             </p>
           </li>
           <li permid="kZK">
@@ -385,7 +378,7 @@
           </li>
           <li permid="GHO">
             <p permid="poe">
-              Now suppose that the height of water in the tank is being regulated by an inflow and outflow (e.g., a faucet and a drain) so that the height of the water at time <m>t</m> is given by the rule <m>h(t) = \sin(\pi t) + 1</m>,
+              Now suppose that the height of water in the tank is being regulated by an inflow and outflow (e.g., a faucet and a drain) so that, during a certain <m>3</m>-hour period, the height of the water at time <m>t</m> is given by the rule <m>h(t) = \frac{1}{8}t^3</m>,
               where <m>t</m> is measured in hours
               (and <m>h</m> is still measured in feet).
               At what rate is the height of the water changing with respect to time at the instant <m>t = 2</m>?
@@ -420,13 +413,13 @@
           </li>
           <li permid="fky">
             <p oldpermid="NQO" permid="zHq">
-              <m>h'(2) = \pi \cos(2\pi) = \pi</m> feet per hour.
+              <m>h'(2) = \frac{3}{8}(2)^2 = \frac{3}{2}</m> feet per hour.
             </p>
           </li>
           <li permid="LrH">
             <p permid="tXX">
               <m>
-              \left. \frac{dV}{dt} \right|_{t=2} = 7 \pi^2
+              \left. \frac{dV}{dt} \right|_{t=2} = \frac{21\pi}{2}
               </m>
               cubic feet per hour.
             </p>
@@ -464,7 +457,7 @@
           </li>
           <li permid="DNi">
             <p oldpermid="mty" permid="fOz">
-              Since <m>h(t) = \sin(\pi t) + 1</m>, the instantaneous rate of change of <m>h</m> with respect to <m>t</m> is <m>h'(t) = \pi \cos(\pi t)</m>, and therefore <m>h'(2) = \pi \cos(2\pi) = \pi</m> feet per hour.
+              Since <m>h(t) = \frac{1}{8}t^3</m>, the instantaneous rate of change of <m>h</m> with respect to <m>t</m> is <m>h'(t) = \frac{3}{8}t^2</m>, and therefore <m>h'(2) = \frac{3}{8}(2)^2 = \frac{3}{2}</m> feet per hour.
             </p>
           </li>
           <li permid="jUr">
@@ -472,22 +465,22 @@
               First we want to find <m>\frac{dV}{dt}</m>,
               the derivative of <m>V</m> with respect to the independent variable <m>t</m>.
               Here we can write <m>V</m> as a function of <m>t</m> by writing <m>V(t) = \frac{\pi}{3}\left(12(h(t))^2 - (h(t))^3\right)</m>,
-              where <m>h(t) = \sin(\pi t) + 1</m>.
+              where <m>h(t) = \frac{1}{8}t^3</m>.
               By the chain rule, it follows that
               <me permid="lof">
                 \frac{dV}{dt} = \frac{\pi}{3}\left( 12 \cdot 2 h(t) \cdot h'(t) - 3 (h(t))^2 \cdot h'(t) \right)
               </me>
-              and hence using <m>h(t) = \sin(\pi t) + 1</m> and <m>h'(t) = \pi \cos(\pi t)</m>,
+              and hence using <m>h(t) = \frac{1}{8}t^3</m> and <m>h'(t) = \frac{3}{8}t^2</m>,
               <me permid="Rvo">
-                \frac{dV}{dt} = \frac{\pi}{3}\left[ 12 \cdot 2 (\sin(\pi t) + 1) \cdot \pi \cos(\pi t) - 3 (\sin(\pi t) + 1)^2 \cdot \pi \cos(\pi t) \right]
+                \frac{dV}{dt} = \frac{\pi}{3}\left[ 12 \cdot 2 \left(\frac{1}{8}t^3\right) \cdot \frac{3}{8}t^2 - 3 \left(\frac{1}{8}t^3\right)^2 \cdot \frac{3}{8}t^2 \right]
               </me>
-              with units <q> feet per hour</q>.
+              with units <q>cubic feet per hour</q>.
             </p>
             <p permid="SAH">
               Now we want to find <m>\frac{dV}{dt}</m> when <m>t=2</m>.
               Using our most recent work, we have
               <me permid="xCx">
-                \left. \frac{dV}{dt} \right|_{t=2} = \frac{\pi}{3}\left[ 12 \cdot 2 (\sin(2\pi) + 1) \cdot \pi \cos(2\pi) - 3 (\sin(2\pi) + 1)^2 \cdot \pi \cos(2\pi) \right] = 7 \pi^2
+                \left. \frac{dV}{dt} \right|_{t=2} = \frac{\pi}{3}\left[ 12 \cdot 2 (1) \cdot \frac{3}{2} - 3 (1)^2 \cdot \frac{3}{2} \right] = \frac{21\pi}{2}
               </me>
               cubic feet per hour.
             </p>

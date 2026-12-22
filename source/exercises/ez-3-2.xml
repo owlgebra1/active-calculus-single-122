@@ -12,11 +12,11 @@
 <!-- their respective owners.                                              -->
 <!-- **********************************************************************-->
 <exercises xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="ez-2-8" permid="qtK">
-  <exercise label="Library__Michigan__Chap4Sec7__Q07.pg">
-    <webwork source="Library/Michigan/Chap4Sec7/Q07.pg"/>
+  <exercise label="Library__Michigan__Chap4Sec7__Q17__pg">
+    <webwork source="Library/Michigan/Chap4Sec7/Q17.pg"/>
   </exercise>
-  <exercise label="Library__ma122DB__set8__s4_4_13.pg">
-    <webwork source="Library/ma122DB/set8/s4_4_13.pg"/>
+  <exercise label="Library__Michigan__Chap4Sec7__Q21__pg">
+    <webwork source="Library/Michigan/Chap4Sec7/Q21.pg"/>
   </exercise>
   <exercise label="Library__UMN__calculusStewartCCC__s_4_5_28.pg">
     <webwork source="Library/UMN/calculusStewartCCC/s_4_5_28.pg"/>

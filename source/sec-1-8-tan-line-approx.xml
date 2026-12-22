@@ -254,22 +254,23 @@
       For example, by approximating a function with its local linearization,
       it is possible to develop an effective algorithm to estimate the zeroes of a function.
       Local linearity also helps us to make further sense of certain challenging limits.
-      For instance, we have seen that the limit
+      For instance, the limit
       <me>
-        \lim_{x \to 0} \frac{\sin(x)}{x}
+        \lim_{x \to 0} \frac{e^x - 1}{x}
       </me>
       is indeterminate, because both its numerator and denominator tend to 0.
-      While there is no algebra that we can do to simplify <m>\frac{\sin(x)}{x}</m>,
-      it is straightforward to show that the linearization of
-      <m>f(x) = \sin(x)</m> at the point <m>(0,0)</m> is given by <m>L(x) = x</m>.
-      Hence, for values of <m>x</m> near 0, <m>\sin(x) \approx x</m>,
+      While there is no algebra that we can do to simplify <m>\frac{e^x - 1}{x}</m>,
+      it turns out that the slope of the tangent line to
+      <m>f(x) = e^x</m> at the point <m>(0,1)</m> is <m>f'(0) = 1</m>,
+      so the linearization of <m>f</m> there is given by <m>L(x) = 1 + x</m>.
+      Hence, for values of <m>x</m> near 0, <m>e^x \approx 1 + x</m>,
       and therefore
       <me>
-        \frac{\sin(x)}{x} \approx \frac{x}{x} = 1
+        \frac{e^x - 1}{x} \approx \frac{(1 + x) - 1}{x} = \frac{x}{x} = 1
       </me>,
       which makes plausible the fact that
       <me>
-        \lim_{x \to 0} \frac{\sin(x)}{x} = 1
+        \lim_{x \to 0} \frac{e^x - 1}{x} = 1
       </me>.
     </p>
 

@@ -74,7 +74,7 @@
       <em>without</em>
       using the limit definition directly.
       For example,
-      we would like to apply shortcuts to differentiate a function such as <m>g(x) = 4x^7 - \sin(x) + 3e^x</m> simply by observation.
+      we would like to apply shortcuts to differentiate a function such as <m>g(x) = 4x^7 - \sqrt{x} + 3e^x</m> simply by observation.
     </p>
 
     <xi:include href="./previews/PA-2-1-WW.xml"/>
@@ -194,7 +194,7 @@
     <p>
       It will be helpful to have a derivative formula for one more type of basic function.
       For now, we simply state this rule without explanation or justification;
-      we explore why this rule is true in one of the exercises and we will encounter graphical reasoning for why the rule is plausible in <xref ref="PA-2-2">Preview Activity</xref>.
+      we explore why this rule is true in one of the exercises.
     </p>
 
     <assemblage xml:id="exp-fxns">

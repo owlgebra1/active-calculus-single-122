@@ -43,7 +43,7 @@
       <p permid="tKP">
         The tide removes sand from the beach at a small ocean park at a rate modeled by the function
         <me permid="eBR">
-          R(t) = 2 + 5\sin \left( \frac{4\pi t}{25} \right)
+          R(t) = 2 + 3t - \frac{1}{2}t^2
         </me>
       </p>
       <p permid="ZRY">
@@ -95,7 +95,7 @@
             <p permid="RZp">
               The total sand removed on this time interval is
               <me permid="HAk">
-                \int_0^6 \left[2 + 5\sin \left( \frac{4\pi t}{25} \right) \right] \, dt
+                \int_0^6 \left[2 + 3t - \frac{1}{2}t^2 \right] \, dt
               </me>.
             </p>
           </li>
@@ -103,18 +103,18 @@
             <p permid="ygy">
               The total amount of sand on the beach at time <m>x</m> is given by
               <me permid="nHt">
-                Y(x) = 2500 + \int_0^x \left[ S(t) - R(t) \right] \, dt = 2500 + \int_0^x \left[ \frac{15t}{1+3t} - \left( 2 + 5\sin \left( \frac{4\pi t}{25} \right) \right) \right] \, dt
+                Y(x) = 2500 + \int_0^x \left[ S(t) - R(t) \right] \, dt = 2500 + \int_0^x \left[ \frac{15t}{1+3t} - \left( 2 + 3t - \frac{1}{2}t^2 \right) \right] \, dt
               </me>.
             </p>
           </li>
           <li permid="Bbe">
             <p permid="enH">
-              <m>Y'(4) = S(4) - R(4) \approx -1.90875</m> cubic yards per hour.
+              <m>Y'(4) = S(4) - R(4) \approx -1.38462</m> cubic yards per hour.
             </p>
           </li>
           <li permid="hin">
             <p permid="KuQ">
-              <m>Y</m> has an absolute minimum on <m>[0,6]</m> of <m>Y(5.118) \approx 2492.368</m>.
+              <m>Y</m> has an absolute minimum on <m>[0,6]</m> of <m>Y(4.907) \approx 2493.704</m>.
             </p>
           </li>
         </ol>
@@ -126,12 +126,12 @@
           <li permid="XsR">
             <p permid="dRX">
               Since the tide removes sand at a rate of
-              <m>R(t) = 2 + 5\sin \left( \frac{4\pi t}{25} \right)</m> cubic yards of sand per hour,
+              <m>R(t) = 2 + 3t - \frac{1}{2}t^2</m> cubic yards of sand per hour,
               on the time interval <m>[0,6]</m>,
               it follows that since the units on
               <m>R(t) \cdot \triangle t</m> are <q>cubic yards</q>, the total sand removed on this time interval is
               <me permid="qQj">
-                \int_0^6 \left[2 + 5\sin \left( \frac{4\pi t}{25} \right) \right] \, dt
+                \int_0^6 \left[2 + 3t - \frac{1}{2}t^2 \right] \, dt
               </me>.
             </p>
           </li>
@@ -143,7 +143,7 @@
               since the total change in sand on the beach is the integral of the rate of change,
               we have that the total amount of sand on the beach at time <m>x</m> is given by the original amount (2500 cubic yards) plus the total change:
               <me permid="WXs">
-                Y(x) = 2500 + \int_0^x \left[ S(t) - R(t) \right] \, dt = 2500 + \int_0^x \left[ \frac{15t}{1+3t} - \left( 2 + 5\sin \left( \frac{4\pi t}{25} \right) \right) \right] \, dt
+                Y(x) = 2500 + \int_0^x \left[ S(t) - R(t) \right] \, dt = 2500 + \int_0^x \left[ \frac{15t}{1+3t} - \left( 2 + 3t - \frac{1}{2}t^2 \right) \right] \, dt
               </me>.
             </p>
           </li>
@@ -156,7 +156,7 @@
               <me permid="DeB">
                 Y'(x) = S(x) - R(x)
               </me>,
-              and thus <m>Y'(4) = S(4) - R(4) \approx -1.90875</m> cubic yards per hour.
+              and thus <m>Y'(4) = S(4) - R(4) \approx -1.38462</m> cubic yards per hour.
             </p>
           </li>
           <li permid="POs">
@@ -164,13 +164,13 @@
               To find where the total sand function <m>Y(x)</m> has its minimum value on <m>[0,6]</m>,
               we look at the behavior of <m>Y'(x) = S(x) - R(x)</m>.
               Plotting <m>Y'(x)</m> on the interval,
-              we see that <m>Y'(x) = 0</m> at <m>x \approx 5.118</m>,
-              and for <m>0 \le x \lt 5.118</m>,
+              we see that <m>Y'(x) = 0</m> at <m>x \approx 4.907</m>,
+              and for <m>0 \le x \lt 4.907</m>,
               <m>Y'(x) \lt 0</m>,
-              and for <m>5.118 \lt x \le 6</m>, <m>Y'(x) \gt 0</m>.
+              and for <m>4.907 \lt x \le 6</m>, <m>Y'(x) \gt 0</m>.
               Thus, <m>Y</m> changes from decreasing to increasing at
-              <m>x \approx 5.118</m> and has an absolute minimum there on the interval <m>[0,6]</m>.
-              Furthermore, <m>Y(5.118) \approx 2492.368</m>.
+              <m>x \approx 4.907</m> and has an absolute minimum there on the interval <m>[0,6]</m>.
+              Furthermore, <m>Y(4.907) \approx 2493.704</m>.
             </p>
           </li>
         </ol>

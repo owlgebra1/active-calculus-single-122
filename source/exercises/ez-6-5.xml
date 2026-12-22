@@ -21,8 +21,8 @@
   <exercise label="Library__Michigan__Chap7Sec7__Q15">
     <webwork source="Library/Michigan/Chap7Sec7/Q15.pg"/>
   </exercise>
-  <exercise label="Library__Michigan__Chap7Sec7__Q34">
-    <webwork source="Library/Michigan/Chap7Sec7/Q34.pg"/>
+  <exercise label="Library__Michigan__Chap7Sec7__Q33__pg">
+    <webwork source="Library/Michigan/Chap7Sec7/Q33.pg"/>
   </exercise>
   <exercise label="csafranski__6-_5HW_prob5">
     <webwork source="csafranski/6.5HW_prob5.pg"/>
@@ -39,8 +39,8 @@
   <exercise label="Library__UMN__calculusStewartET__s_7_8_prob01">
     <webwork source="Library/UMN/calculusStewartET/s_7_8_prob01.pg"/>
   </exercise>
-  <exercise label="csafranski__6-_5HW_prob10">
-    <webwork source="csafranski/6.5HW_prob10.pg"/>
+  <exercise label="Library__Michigan__Chap7Sec7__Q25__pg">
+    <webwork source="Library/Michigan/Chap7Sec7/Q25.pg"/>
   </exercise>
   <!-- Uses EV2 and incompatible with PTX -->
   <!--

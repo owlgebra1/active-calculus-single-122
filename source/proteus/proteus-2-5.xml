@@ -25,26 +25,26 @@
   </statement>
   <cardsort>
     <match>
-    <premise order="1"><m>g(x) = \dfrac{\sin(x)}{e^x}</m></premise>
-    <response>the quotient of <m>\sin(x)</m> and <m>e^x</m></response> <!-- numerator denominator? -->
+    <premise order="1"><m>g(x) = \dfrac{x^3}{e^x}</m></premise>
+    <response>the quotient of <m>x^3</m> and <m>e^x</m></response> <!-- numerator denominator? -->
     </match>
     <match>
-    <premise order="4"><m>h(x) = \sin(e^x)</m></premise>
-    <response>the composition of <m>e^x</m> and <m>\sin(x)</m>, where the sine function is evaluated at the exponential function</response>
+    <premise order="4"><m>h(x) = (e^x)^3</m></premise>
+    <response>the composition of <m>e^x</m> and <m>x^3</m>, where the cubing function is evaluated at the exponential function</response>
     </match>
     <match>
-    <premise order="2"><m>r(x) = e^x - \sin(x)</m></premise>
-    <response>the difference of <m>e^x</m> and <m>\sin(x)</m></response>
+    <premise order="2"><m>r(x) = e^x - x^3</m></premise>
+    <response>the difference of <m>e^x</m> and <m>x^3</m></response>
     </match>
     <match>
-    <premise order="3"><m>s(x) = e^{\sin(x)}</m></premise>
-    <response>the composition of <m>e^x</m> and <m>\sin(x)</m>, where the exponential function is evaluated at the sine function</response>
+    <premise order="3"><m>s(x) = e^{x^3}</m></premise>
+    <response>the composition of <m>e^x</m> and <m>x^3</m>, where the exponential function is evaluated at the cubing function</response>
     </match>
     <match>
-      <response>the product of <m>e^x</m> and <m>\sin(x)</m></response>
+      <response>the product of <m>e^x</m> and <m>x^3</m></response>
     </match>
     <match>
-      <response>the sum of <m>e^x</m> and <m>\sin(x)</m></response>
+      <response>the sum of <m>e^x</m> and <m>x^3</m></response>
     </match>
   </cardsort>
 </exercise>

@@ -67,28 +67,30 @@
       </task>
       <task workspace="10cm" xml:id="act-2-7-3-task-1">
         <statement>
-          <p><m>\sin(y) + y = x^3 + x</m>, <nbsp/><m>(0,0)</m></p>
+          <p>
+            <m>e^y + y = x^3 + x + 1</m>, <nbsp/><m>(0,0)</m>
+          </p>
         </statement>
         <hint>
           <p>
-            With <m>y</m> being a function of <m>x</m>,
-            <m>\frac{d}{dx}[\sin(y)]</m> requires the chain rule.
+            With <m>y</m> being a function of <m>x</m>, <m>\frac{d}{dx}[e^y]</m> requires the chain rule.
           </p>
         </hint>
         <answer>
-          <p><m> \frac{dy}{dx} = \frac{3x^2 + 1}{\cos(y) + 1}</m> and the tangent line has equation <m>y = \frac{1}{2}x</m>.
+          <p>
+            <m>\frac{dy}{dx} = \frac{3x^2 + 1}{e^y + 1}</m> and the tangent line has equation <m>y = \frac{1}{2}x</m>.
           </p>
         </answer>
         <solution>
           <p>
             After differentiating with respect to <m>x</m>, we have
             <me>
-              \cos(y) \frac{dy}{dx} + \frac{dy}{dx} = 3x^2 + 1
+              e^y \frac{dy}{dx} + \frac{dy}{dx} = 3x^2 + 1
             </me>.
             Taking the usual steps to solve for <m>\frac{dy}{dx}</m>,
             we find that
             <me>
-              \frac{dy}{dx} = \frac{3x^2 + 1}{\cos(y) + 1}
+              \frac{dy}{dx} = \frac{3x^2 + 1}{e^y + 1}
             </me>.
             Evaluating the slope of the tangent line at
             <m>(0,0)</m>, we have

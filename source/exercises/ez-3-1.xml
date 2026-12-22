@@ -186,66 +186,61 @@
   </exercise>
   <exercise permid="gTh">
     <statement>
-      <p permid="cTi">
+      <p>
         A baseball diamond is a square with sides <m>90</m> feet long.
         Suppose a baseball player is advancing from second to third base at the rate of <m>24</m> feet per second,
         and an umpire is standing on home plate.
-        Let <m>\theta</m> be the angle between the third baseline and the line of sight from the umpire to the runner.
-        How fast is <m>\theta</m> changing when the runner is <m>30</m> feet from third base?
+        How fast is the distance between the umpire and the runner changing when the runner is <m>30</m> feet from third base?
       </p>
     </statement>
-    <answer permid="xRs">
-      <p permid="scg">
+    <answer>
+      <p>
         <m>
-        \left. \frac{d\theta}{dt} \right|_{x = 30} = -0.24
+        \left. \frac{dz}{dt} \right|_{x = 30} = -\frac{24}{\sqrt{10}} \approx -7.59
         </m>
-        radians per second.
+        feet per second, where <m>z</m> is the distance between the umpire and the runner and <m>x</m> is the distance between the runner and third base.
       </p>
     </answer>
-    <solution permid="RKj">
-      <p permid="bdV">
+    <solution>
+      <p>
         Let <m>x</m> represent the distance from the runner to third base along the path from second to third,
-        let <m>z</m> be the distance from the umpire at home plate to the runner,
-        and call <m>\theta</m> the angle between the third baseline and the line of sight from the umpire to the runner.
+        and let <m>z</m> be the distance from the umpire at home plate to the runner.
         See the figure below.
       </p>
-      <sidebyside permid="wcf">
-        <image source="images/3_5_Ez3Soln"><description><p>ADD ALT TEXT TO THIS IMAGE</p></description></image>
+      <sidebyside width="55%">
+        <image source="images/3_5_Ez3Soln_dist"><description><p>A square baseball diamond with home plate at the lower left, third base at the upper left, and second base at the upper right.  The runner is a marked point on the top side of the square, at distance <m>x</m> from third base.  The side from home plate to third base has length <m>90</m>, and the segment from home plate to the runner has length <m>z</m>.  These three segments form a right triangle with its right angle at third base.</p></description></image>
       </sidebyside>
-      <p permid="Hle">
-        Each of <m>x</m>, <m>z</m>,
-        and <m>\theta</m> is implicitly a function of <m>t</m>.
-        We are given that the runner is advancing at a rate of <m>24</m> feet per second,
+      <p>
+        Both <m>x</m> and <m>z</m> are implicitly functions of <m>t</m>.
+        We are given that the runner is advancing toward third base at a rate of <m>24</m> feet per second,
         so <m>\frac{dx}{dt} = -24</m>.
-        Since we want to know <m>\left. \frac{d\theta}{dt} \right|_{x = 30}</m>,
-        we want to relate <m>x</m> and <m>\theta</m>.
+        Since we want to know <m>\left. \frac{dz}{dt} \right|_{x = 30}</m>,
+        we want to relate <m>x</m> and <m>z</m>.
       </p>
-      <p permid="nsn">
-        We first observe that by definition,
-        <me permid="Sud">
-          \tan(\theta) = \frac{x}{90} = \frac{1}{90}x
+      <p>
+        By the Pythagorean Theorem,
+        <me>
+          x^2 + 90^2 = z^2
         </me>.
-        Having related <m>x</m> and <m>\theta</m>,
-        we can differentiate both sides of the preceding equation with respect  to <m>t</m>.
+        Having related <m>x</m> and <m>z</m>,
+        we can differentiate both sides of the preceding equation with respect to <m>t</m>.
         By the chain rule,
-        <me permid="yBm">
-          \sec^2 (\theta) \frac{d\theta}{dt} = \frac{1}{90} \frac{dx}{dt}
+        <me>
+          2x \frac{dx}{dt} = 2z \frac{dz}{dt}
         </me>,
         and thus
-        <me permid="eIv">
-          \frac{d\theta}{dt} = \frac{1}{90 \sec^2 (\theta)} \frac{dx}{dt}
-        </me>
+        <me>
+          \frac{dz}{dt} = \frac{x}{z} \cdot \frac{dx}{dt}
+        </me>.
         At the instant <m>x = 30</m>,
-        since <m>x^2 + 90^2 = z^2</m>,
         <m>z = \sqrt{90^2 + 30^2} = \sqrt{9000} = 30\sqrt{10}</m>.
-        Hence, at this same instance,
-        <m>\sec(\theta) = \frac{1}{\cos(\theta)} = \frac{30\sqrt{10}}{90} = \frac{\sqrt{10}}{3}</m>.
         Recall we also know that <m>\frac{dx}{dt} = -24</m>.
-        Applying this information to the equation that relates the rates of change of <m>x</m> and <m>\theta</m>,
-        <me permid="KPE">
-          \left. \frac{d\theta}{dt} \right|_{x = 30} = \frac{1}{90 \left( \frac{\sqrt{10}}{3} \right)^2} (-24) = -\frac{1}{100}(24) = -0.24
+        Applying this information to the equation that relates the rates of change of <m>x</m> and <m>z</m>,
+        <me>
+          \left. \frac{dz}{dt} \right|_{x = 30} = \frac{30}{30\sqrt{10}} (-24) = -\frac{24}{\sqrt{10}} \approx -7.59
         </me>
-        radians per second.
+        feet per second.
+        The negative sign tells us that the runner is getting closer to the umpire at this instant.
       </p>
     </solution>
   </exercise>

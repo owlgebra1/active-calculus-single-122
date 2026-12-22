@@ -279,7 +279,7 @@
     <p>
       This approach of substituting an input value to evaluate a limit works whenever we know that the function being considered is continuous.
       Besides polynomial functions,
-      all exponential functions and the sine and cosine functions are continuous at every point,
+      all exponential functions are continuous at every point,
       as are many other familiar functions and combinations thereof.
     </p>
 

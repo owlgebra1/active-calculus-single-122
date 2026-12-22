@@ -11,12 +11,12 @@
 <!-- "share and share alike".  All trademarks are the registered marks of  -->
 <!-- their respective owners.                                              -->
 <!-- **********************************************************************-->
-<worksheet component="static" label="ws-PA-5-3">
+<worksheet label="ws-PA-5-3">
    
     <exploration xml:id="PA-5-3">
       <introduction>
         <p>
-          In Section 2.5,
+          In <xref ref="sec-2-5-chain">Section</xref>,
           we learned the Chain Rule and how it can be applied to find the derivative of a composite function.
           In particular,
           if <m>u</m> is a differentiable function of <m>x</m>,
@@ -50,12 +50,12 @@
               </li>
               <li>
                 <p>
-                  <m>h(x) = \sin(5x+1)</m>
+                  <m>h(x) = \sqrt{5x+1}</m>
                 </p>
               </li>
               <li>
                 <p>
-                  <m>p(x) = \arctan(2x)</m>
+                  <m>p(x) = \ln(2x+3)</m>
                 </p>
               </li>
               <li>
@@ -85,7 +85,7 @@
           In addition,
           check your work by computing the derivative of each proposed antiderivative.
 
-          <ol marker="i." cols="2"><li><p><m>m(x) = e^{3x}</m></p></li><li><p><m>n(x) = \cos(5x+1)</m></p></li><li><p><m>s(x) = \frac{1}{1+4x^2}</m></p></li><li><p><m>v(x) = (2-7x)^3</m></p></li><li><p><m>w(x) = 3^{4-11x}</m></p></li></ol></p>
+          <ol marker="i." cols="2"><li><p><m>m(x) = e^{3x}</m></p></li><li><p><m>n(x) = \frac{1}{\sqrt{5x+1}}</m></p></li><li><p><m>s(x) = \frac{1}{2x+3}</m></p></li><li><p><m>v(x) = (2-7x)^3</m></p></li><li><p><m>w(x) = 3^{4-11x}</m></p></li></ol></p>
         </statement>
         <hint/>
          
@@ -98,7 +98,7 @@
           conjecture an antiderivative for each of the following functions.
           Test your conjectures by computing the derivative of each proposed antiderivative.
 
-          <ol marker="i." cols="2"><li><p><m>a(x) = \cos(\pi x)</m></p></li><li><p><m>b(x) = (4x+7)^{11}</m></p></li><li><p><m>c(x) = xe^{x^2}</m></p></li></ol></p>
+          <ol marker="i." cols="2"><li><p><m>a(x) = e^{\pi x}</m></p></li><li><p><m>b(x) = (4x+7)^{11}</m></p></li><li><p><m>c(x) = xe^{x^2}</m></p></li></ol></p>
         </statement>
         <hint/>
          

@@ -23,7 +23,7 @@
       <task workspace="6cm" xml:id="act-5-4-3-task-0">
         <statement>
           <p>
-            <m>\displaystyle \int x^2 \sin(x) \, dx</m>
+            <m>\displaystyle \int x^2 e^{-x} \, dx</m>
           </p>
         </statement>
         <hint>
@@ -32,22 +32,24 @@
           </p>
         </hint>
         <answer>
-          <p><m>\displaystyle  \int x^2 \sin(x) dx = -x^2 \cos(x) + 2x \sin(x) + 2 \cos(x) + c </m>.
+          <p>
+            <m>\displaystyle \int x^2 e^{-x} \, dx = -x^2 e^{-x} - 2x e^{-x} - 2 e^{-x} + c</m>.
           </p>
         </answer>
         <solution>
           <p>
-            First, using <m>u = x^2</m> and <m>dv = \sin(x) dx</m>,
-            we get <m>du = 2x dx</m> and <m>v = -\cos(x)</m>.
+            First, using <m>u = x^2</m> and <m>dv = e^{-x} \, dx</m>,
+            we get <m>du = 2x \, dx</m> and <m>v = -e^{-x}</m>.
             So
             <me>
-              \int x^2 \sin(x) dx = -x^2 \cos(x) + 2 \int x \cos(x) dx
+              \int x^2 e^{-x} \, dx = -x^2 e^{-x} + 2 \int x e^{-x} \, dx
             </me>.
-            Now, for <m>\int x \cos(x) dx</m>,
+            Now, for <m>\int x e^{-x} \, dx</m>,
             we use <m>u = x</m> and
-            <m>dv = \cos(x)</m> and get <m>du = dx</m> and <m>v =\sin(x)</m>.
+            <m>dv = e^{-x} \, dx</m> and get <m>du = dx</m> and <m>v =-e^{-x}</m>.
             So
-            <md><mrow>\int x^2 \sin(x) dx \amp = -x^2 \cos(x) + 2 \left( x \sin(x) - \int \sin(x) dx \right)</mrow><mrow>\amp = -x^2 \cos(x) + 2x \sin(x) + 2 \cos(x) + c</mrow></md></p>
+            <md><mrow>\int x^2 e^{-x} \, dx \amp = -x^2 e^{-x} + 2 \left( -x e^{-x} + \int e^{-x} \, dx \right)</mrow><mrow>\amp = -x^2 e^{-x} - 2x e^{-x} - 2 e^{-x} + c</mrow></md>
+          </p>
         </solution>
       </task>
       <task workspace="6cm" xml:id="act-5-4-3-task-1">
@@ -58,7 +60,7 @@
         </statement>
         <hint>
           <p>
-            Begin with <m>u=t^3</m>.
+            Begin with <m>u=\ln(t)</m>.
           </p>
         </hint>
         <answer>
@@ -76,29 +78,31 @@
       <task workspace="7cm" xml:id="act-5-4-3-task-2">
         <statement>
           <p>
-            <m>\displaystyle \int e^z \sin(z) \, dz</m>
+            <m>\displaystyle \int \left(\ln(z)\right)^2 \, dz</m>
           </p>
         </statement>
         <hint>
           <p>
-            You'll have to integrate by parts twice.
+            You'll have to integrate by parts twice. Begin with <m>dv = 1 \, dz</m>.
           </p>
         </hint>
         <answer>
-          <p><m>\displaystyle \int e^z \sin(z) dz = -\frac{1}{2}e^z \cos(z) + \frac{1}{2}e^z \sin(z) + c </m>.
+          <p>
+            <m>\displaystyle \int \left(\ln(z)\right)^2 \, dz = z\left(\ln(z)\right)^2 - 2z\ln(z) + 2z + c</m>.
           </p>
         </answer>
         <solution>
           <p>
-            We use <m>u = e^z</m> and <m>dv = \sin(z) dz</m>.
-            This gives <m>du = e^z dz</m> and <m>v = -\cos(z)</m>, and
+            We use <m>u = \left(\ln(z)\right)^2</m> and <m>dv = dz</m>.
+            This gives <m>du = 2\ln(z) \cdot \frac{1}{z} \, dz</m> and <m>v = z</m>, and
             <me>
-              \int e^z \sin(z) dz = -e^z \cos(z) + \int e^z \cos(z) dz
+              \int \left(\ln(z)\right)^2 \, dz = z\left(\ln(z)\right)^2 - 2\int \ln(z) \, dz
             </me>.
-            For <m>\int e^z \cos(z) dz</m>,
-            we use <m>u = e^z</m> and <m>dv = \cos(z) dz</m>.
-            So <m>du = e^z dz</m> and <m>v = \sin(z)</m>, and
-            <md><mrow>\int e^z \sin(z) dz \amp = -e^z \cos(z)  + e^z \sin(z) dz - \int e^z \sin(z) dz</mrow><mrow>2 \int e^z \sin(z) dz \amp = -e^z \cos(z) + e^z \sin(z) + c'</mrow><mrow>\int e^z \sin(z) dz \amp = -\frac{1}{2}e^z \cos(z) + \frac{1}{2}e^z \sin(z) + c'</mrow></md></p>
+            For <m>\int \ln(z) \, dz</m>,
+            we use <m>u = \ln(z)</m> and <m>dv = dz</m>.
+            So <m>du = \frac{1}{z} \, dz</m> and <m>v = z</m>, and
+            <md><mrow>\int \left(\ln(z)\right)^2 \, dz \amp = z\left(\ln(z)\right)^2 - 2\left( z\ln(z) - \int 1 \, dz \right)</mrow><mrow>\amp = z\left(\ln(z)\right)^2 - 2z\ln(z) + 2z + c</mrow></md>
+          </p>
         </solution>
       </task>
       <task workspace="8cm" xml:id="act-5-4-3-task-3">
@@ -132,30 +136,26 @@
       </task>
       <task workspace="8cm" xml:id="act-5-4-3-task-4">
         <statement>
-          <p><m>\displaystyle \int t \arctan(t) \,dt</m> (<em>Hint:</em>
-            At a certain point in this problem,
-            it is very helpful to note that <m>\frac{t^2}{1+t^2} = 1 - \frac{1}{1+t^2}</m>.)
+          <p>
+            <m>\displaystyle \int t \ln(t+1) \,dt</m> (<em>Hint:</em> At a certain point in this problem, it is very helpful to note that <m>\frac{t^2}{t+1} = t - 1 + \frac{1}{t+1}</m>.)
           </p>
         </statement>
         <hint>
           <p>
-            Try <m>u=\arctan(x)</m>.
+            Try <m>u=\ln(t+1)</m>.
           </p>
         </hint>
         <answer>
-          <p><m>\displaystyle \int t \arctan(t) dt = \frac{1}{2}t^2 \arctan(t) - \frac{1}{2}t + \frac{1}{2} \arctan(t) + c </m>.
+          <p>
+            <m>\displaystyle \int t \ln(t+1) \, dt = \frac{1}{2}t^2 \ln(t+1) - \frac{1}{4}t^2 + \frac{1}{2}t - \frac{1}{2}\ln(t+1) + c</m>.
           </p>
         </answer>
         <solution>
           <p>
-            Using <m>u = \arctan(t)</m>, <m>dv = t dt</m>,
-            <m>du = \dfrac{1}{1+t^2} dt</m>,
-            and <m>v = \dfrac{1}{2} t^2</m>, we get
-            <md>
-              <mrow>\int t \arctan(t) dt \amp = \frac{1}{2}t^2 \arctan(t) - \frac{1}{2} \int \frac{t^2}{1 + t^2} dt</mrow>
-              <mrow>\amp = \frac{1}{2}t^2 \arctan(t) - \frac{1}{2} \int \left( 1 - \frac{1}{1 + t^2} \right) dt</mrow>
-              <mrow>\amp = \frac{1}{2}t^2 \arctan(t) - \frac{1}{2}t + \frac{1}{2} \arctan(t) + c</mrow>
-            </md>
+            Using <m>u = \ln(t+1)</m>, <m>dv = t \, dt</m>,
+            <m>du = \frac{1}{t+1} \, dt</m>,
+            and <m>v = \frac{1}{2} t^2</m>, we get
+            <md><mrow>\int t \ln(t+1) \, dt \amp = \frac{1}{2}t^2 \ln(t+1) - \frac{1}{2} \int \frac{t^2}{t+1} \, dt</mrow><mrow>\amp = \frac{1}{2}t^2 \ln(t+1) - \frac{1}{2} \int \left( t - 1 + \frac{1}{t+1} \right) \, dt</mrow><mrow>\amp = \frac{1}{2}t^2 \ln(t+1) - \frac{1}{4}t^2 + \frac{1}{2}t - \frac{1}{2}\ln(t+1) + c</mrow></md>
           </p>
         </solution>
       </task>

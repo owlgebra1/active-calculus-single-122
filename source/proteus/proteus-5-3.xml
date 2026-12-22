@@ -62,14 +62,14 @@
     <statement>
         <p>
             <me>
-                \sin(2^x) 2^x \ln(2)= f(g(x)) g'(x)
+                \frac{1}{2^x + 1} \cdot 2^x \ln(2) = f(g(x)) g'(x)
             </me>
             Drag the cards from the left column into the correct labels in the right column.
         </p>
     </statement>
     <cardsort>
         <match>
-            <premise><m>2^x</m></premise>
+            <premise><m>2^x + 1</m></premise>
             <response>Inner function <m>g(x)</m></response>
         </match>
         <match>
@@ -77,15 +77,15 @@
             <response>Derivative of inner function <m>g'(x)</m></response>
         </match>
         <match>
-            <premise><m>\sin(x)</m></premise>
+            <premise><m>\frac{1}{x}</m></premise>
             <response>Outer function <m>f(x)</m></response>
         </match>
         <!-- <match>
-            <premise><m>-\cos(x)</m></premise>
+            <premise><m>\ln(|x|)</m></premise>
             <response><m>F(x)</m></response>
         </match>
         <match>
-            <premise><m>-\cos(2^x)</m></premise>
+            <premise><m>\ln(2^x + 1)</m></premise>
             <response><m>F(g(x))</m></response>
         </match> -->
     </cardsort>

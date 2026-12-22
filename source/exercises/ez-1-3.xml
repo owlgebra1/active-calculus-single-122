@@ -440,8 +440,7 @@
             <m>f(x) = 2 - |x-1|</m>, <m>a = 1</m>
           </li>
           <li permid="Weh">
-            <m>f(x) = \sin(x)</m>,
-            <m>a = \frac{\pi}{2}</m>
+            <m>f(x) = x^3 - 3x</m>, <m>a = 1</m>
           </li>
         </ol>
       </p>
@@ -471,7 +470,7 @@
           </li>
           <li permid="aOa">
             <p permid="KzJ">
-              The first two approaches show that <m>f'(\frac{\pi}{2}) = 0</m>.
+              All three approaches show that <m>f'(1) = 0</m>.
             </p>
           </li>
         </ol>
@@ -820,7 +819,7 @@
           <li permid="fxT">
             <p permid="MoW">
               The data in the following table indicate that
-              <m>\frac{f(\frac{\pi}{2}+h)-f(\frac{\pi}{2})}{h}</m> approaches <m>0</m> as <m>h \to 0</m>.
+              <m>\frac{f(1+h)-f(1)}{h}</m> approaches <m>0</m> as <m>h \to 0</m>.
             </p>
             <sidebyside permid="coS">
               <tabular top="minor" bottom="minor" permid="qlt">
@@ -852,61 +851,52 @@
                     <m>\frac{f(1+h)-f(1)}{h}</m>
                   </cell>
                   <cell>
-                    <m>0.00005</m>
+                    <m>-0.0003</m>
                   </cell>
                   <cell>
-                    <m>0.0005</m>
+                    <m>-0.0030</m>
                   </cell>
                   <cell>
-                    <m>0.005</m>
+                    <m>-0.0299</m>
                   </cell>
                   <cell>
-                    <m>-0.005</m>
+                    <m>0.0301</m>
                   </cell>
                   <cell>
-                    <m>-0.0005</m>
+                    <m>0.0030</m>
                   </cell>
                   <cell>
-                    <m>-0.00005</m>
+                    <m>0.0003</m>
                   </cell>
                 </row>
               </tabular>
             </sidebyside>
             <p permid="swf">
-              The graph of <m>f</m> in the figure below shows a horizontal tangent line at the point <m>(\frac{\pi}{2},f(\frac{\pi}{2}))</m>,
-              which also suggests that <m>f'(\frac{\pi}{2}) = 0</m>.
+              The graph of <m>f</m> in the figure below shows a horizontal tangent line at the point <m>(1,f(1))</m>,
+              which also suggests that <m>f'(1) = 0</m>.
             </p>
             <sidebyside width="50%" permid="Iwb">
-              <image source="images/1_3_Ez4e_soln">
+              <image source="images/1_3_Ez4e_cubic">
                 <description>
                   <p>
-                    A plot of <m>f(x) = \sin(x)</m> on the interval <m>-1.5 \lt x \lt 6.5</m> with a focus on the point <m>(\frac{\pi}{2},1)</m> on the curve.  The graph has a <q>hump</q> at <m>x = \frac{\pi}{2}</m> and thus a horizontal tangent line at that <m>x</m>-value.
+                    A plot of <m>f(x) = x^3 - 3x</m> on the interval <m>-1 \lt x \lt 2.4</m> with a focus on the point <m>(1,-2)</m> on the curve.  The graph has a low point at <m>x = 1</m> and thus a horizontal tangent line at that <m>x</m>-value.
                   </p>
                 </description></image>
             </sidebyside>
             <p permid="YDo">
-              Finally, we attempt to verify these approximations using an algebraic approach.
-              Notice first that
+              Finally, we verify these approximations using an algebraic approach.
+              Since <m>f(1) = -2</m>, we have
               <md permid="Fur">
-                <mrow>\frac{f(\frac{\pi}{2}+h)-f(\frac{\pi}{2})}{h} &amp;= \frac{\sin(\frac{\pi}{2}+h) - \sin \frac{\pi}{2}}{h}</mrow>
-                <mrow>&amp;= \frac{\sin(\frac{\pi}{2}+h) - 1}{h}</mrow>
+                <mrow>\frac{f(1+h)-f(1)}{h} &amp;= \frac{(1+h)^3 - 3(1+h) - (-2)}{h}</mrow>
+                <mrow>&amp;= \frac{1 + 3h + 3h^2 + h^3 - 3 - 3h + 2}{h}</mrow>
+                <mrow>&amp;= \frac{3h^2 + h^3}{h}</mrow>
+                <mrow>&amp;= 3h + h^2</mrow>
               </md>
-              Using the sum of two angles identity for the sine function,
-              it follows that
-              <me permid="Zni">
-                \sin(\frac{\pi}{2}+h) = \sin \frac{\pi}{2} \cos(h) + \cos \frac{\pi}{2} \sin(h) =  1 \cdot \cos(h) + 0 \cdot \sin(h) =  \cos(h)
-              </me>.
+              as long as <m>h \ne 0</m>.
               Hence,
-              <md permid="lBA">
-                <mrow>f'(\frac{\pi}{2}) &amp;= \lim_{h \to 0} \frac{f(\frac{\pi}{2}+h)-f(\frac{\pi}{2})}{h}</mrow>
-                <mrow>&amp;= \lim_{h \to 0} \frac{\cos(h) - 1}{h}</mrow>
-              </md>
-              At this point,
-              we encounter a limit that we are unable to evaluate further using algebraic means.
-              Like the earlier limit above,
-              we can estimate the limit using small values of <m>h</m>.
-              Doing so confirms that this limit also approaches <m>0</m>,
-              and we hence conclude that <m>f'(\frac{\pi}{2}) = 0</m>.
+              <me permid="lBA">
+                f'(1) = \lim_{h \to 0} \frac{f(1+h)-f(1)}{h} = \lim_{h \to 0} (3h + h^2) = 0
+              </me>.
             </p>
           </li>
         </ol>

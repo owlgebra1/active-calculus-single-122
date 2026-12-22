@@ -23,8 +23,8 @@
 
       <li>
         <p>
-          What are the derivatives of the inverse trigonometric functions
-          <m>\arcsin(x)</m> and <m>\arctan(x)</m>?
+          What is the derivative of a logarithm function whose base is not <m>e</m>,
+          such as <m>\log_2(x)</m>?
         </p>
       </li>
 
@@ -60,7 +60,7 @@
       First, we review some of the basic concepts surrounding functions and their inverses.
     </p>
 
-    <xi:include href="./previews/PA-2-6-WW.xml"/>
+    
     <xi:include href="./previews/PA-2-6.xml"/>
   </subsection>
   <xi:include href="./proteus/proteus-2-6.xml"/>
@@ -285,143 +285,73 @@
       so the slope of the inverse function at the reflected point is the reciprocal of the slope of the original function.
     </p>
 
-    <xi:include href="./activities/act-2-6-1.xml"/>
+    <xi:include href="./activities/act-2-6-1-wb.xml"/>
   </subsection>
 
   <subsection>
-    <title>Inverse trigonometric functions and their derivatives</title>
+    <title>Logarithms with other bases</title>
     <p>
-      Trigonometric functions are periodic,
-      so they fail to be one-to-one,
-      and thus do not have inverse functions.
-      However, we can restrict the domain of each trigonometric function
-      so that it is one-to-one on that domain.
-    </p>
-
-    <sidebyside widths="44% 50%" margins="0%" valign="middle">
-      <p>
-        For instance,
-        consider the sine function on the domain <m>[-\frac{\pi}{2}, \frac{\pi}{2}]</m>.
-        Because no output of the sine function is repeated on this interval,
-        the function is one-to-one and thus has an inverse.
-        Thus, the function <m>f(x) = \sin(x)</m> with
-        <m>[-\frac{\pi}{2}, \frac{\pi}{2}]</m> and codomain <m>[-1,1]</m>
-        has an inverse function <m>f^{-1}</m> such that
-        <me>
-        f^{-1} : [-1,1] \to [-\frac{\pi}{2}, \frac{\pi}{2}]
-        </me>, as we see in <xref ref="F-2-6-arcsine">Figure</xref>.  We call <m>f^{-1}</m> the <em>arcsine</em>
-            <idx><h>arcsine</h></idx>
-        (or inverse sine) function and write <m>f^{-1}(y) = \arcsin(y)</m>.
-        <q>The arcsine of <m>y</m></q>
-        means <q>the angle whose sine is <m>y</m>.</q>  It is especially important to remember that
-        <me>
-          y = \sin(x) \ \ \text{and}  \ \ x = \arcsin(y)
-        </me>
+      The natural logarithm is the inverse of the natural exponential function.
+      In the same way, each exponential function <m>f(x) = a^x</m>,
+      where <m>a</m> is a positive constant and <m>a \ne 1</m>, has an inverse:
+      the <em>base-<m>a</m> logarithm</em>,
+          <idx><h>logarithm</h><h>base <m>a</m></h></idx>
+      which we write as <m>f^{-1}(x) = \log_a(x)</m>.
+      It is especially important to remember that
+      <me>
+        y = a^x \ \ \text{and}  \ \ x = \log_a(y)
+      </me>
       say the same thing.
-      </p>
-
-      <figure xml:id="F-2-6-arcsine">
-        <caption>A graph of <m>f(x) = \sin(x)</m> (in blue), restricted to the domain <m>[-\frac{\pi}{2}, \frac{\pi}{2}]</m>, along with its inverse, <m>f^{-1}(x) = \arcsin(x)</m> (in magenta).</caption>
-        <image source="images/2_6_arcsine"><description><p>A graph of <m>f(x) = \sin(x)</m> (in blue), restricted to the domain <m>[-\frac{\pi}{2}, \frac{\pi}{2}]</m>, along with its inverse, <m>f^{-1}(x) = \arcsin(x)</m> (in magenta).</p>
-        </description></image>
-      </figure>
-    </sidebyside>
-
-    <p>
-      For example,
-      <m>\arcsin(\frac{1}{2}) = \frac{\pi}{6}</m> means that
-      <m>\frac{\pi}{6}</m> is the angle whose sine is <m>\frac{1}{2}</m>,
-      which is equivalent to writing <m>\sin(\frac{\pi}{6}) = \frac{1}{2}</m>.
+      For example, <m>\log_2(8) = 3</m> means that <m>3</m> is the power to which we raise <m>2</m> in order to get <m>8</m>,
+      which is equivalent to writing <m>2^3 = 8</m>.
     </p>
 
     <p>
-      Next, we determine the derivative of the arcsine function.
-      Letting <m>h(x) = \arcsin(x)</m>,
+      Next, we determine the derivative of the base-<m>2</m> logarithm.
+      Letting <m>h(x) = \log_2(x)</m>,
       our goal is to find <m>h'(x)</m>.
-      Since <m>h(x)</m> is the angle whose sine is <m>x</m>,
+      Since <m>h(x)</m> is the power to which we raise <m>2</m> in order to get <m>x</m>,
       it is equivalent to write
       <me>
-        \sin(h(x)) = x
+        2^{h(x)} = x
       </me>.
     </p>
 
     <p>
       Differentiating both sides of the previous equation, we have
       <me>
-        \frac{d}{dx}[\sin(h(x))] = \frac{d}{dx}[x]
+        \frac{d}{dx}\left[ 2^{h(x)} \right] = \frac{d}{dx}[x]
       </me>.
       The righthand side is simply <m>1</m>,
-      and by applying the chain rule applied to the left side,
+      and by applying the chain rule to the left side,
       <me>
-        \cos(h(x)) h'(x) = 1
+        2^{h(x)} \ln(2) \cdot h'(x) = 1
       </me>.
     </p>
 
     <p>
       Solving for <m>h'(x)</m>, it follows that
-      <men xml:id="eq-2-6-arcsin-der">
-        h'(x) = \frac{1}{\cos(h(x))}
-      </men>.
-    </p>
-
-    <p>
-      Finally, we recall that <m>h(x) = \arcsin(x)</m>,
-      so the denominator of <m>h'(x)</m> is the function <m>\cos(\arcsin(x))</m>,
-      or in other words,
-      <q>the cosine of the angle whose sine is <m>x</m>.</q>
-      A bit of right triangle trigonometry allows us to simplify this expression considerably.
-    </p>
-
-    <sidebyside widths="52% 42%" margins="0%" valign="middle">
-      <p>
-        Let's say that <m>\theta = \arcsin(x)</m>,
-        so that <m>\theta</m> is the angle whose sine is <m>x</m>.
-        We can picture <m>\theta</m> as an angle in a right triangle with hypotenuse <m>1</m> and a vertical leg of length <m>x</m>,
-        as shown in <xref ref="F-2-6-cosarcsin">Figure</xref>.
-        The horizontal leg must be <m>\sqrt{1-x^2}</m>,
-        by the Pythagorean Theorem.
-        Now, because
-        <m>\theta = \arcsin(x)</m>, it follows that
-        <md>
-          <mrow>\cos(\arcsin(x)) \amp=  \cos(\theta)</mrow>
-          <mrow>  \amp= \sqrt{1-x^2}</mrow>
-        </md>
-        with the last equality holding from the relationships in the right triangle in <xref ref="F-2-6-cosarcsin">Figure</xref>.
-      </p>
-
-      <figure width="80%" xml:id="F-2-6-cosarcsin">
-        <caption>The right triangle that corresponds to <m>\theta = \arcsin(x)</m>.</caption>
-        <image source="images/2_6_cosarcsin"><description><p>The right triangle that corresponds to <m>\theta = \arcsin(x)</m>.</p>
-        </description></image>
-      </figure>
-    </sidebyside>
-
-    <p>
-      Substituting this most recent expression for <m>\cos(\arcsin(x))</m> into <xref ref="eq-2-6-arcsin-der">Equation</xref>, we have now shown that
       <me>
-        h'(x) = \frac{1}{\cos(\arcsin(x))} = \frac{1}{\sqrt{1-x^2}}
+        h'(x) = \frac{1}{2^{h(x)} \ln(2)}
       </me>.
     </p>
 
-    <assemblage xml:id="inverse-sine">
-      <title>The derivative of the arcsine function</title>
-      <p>
-            <idx><h>derivative</h><h>arcsine</h></idx>
-        For all real numbers <m>x</m> such that <m>-1 \lt  x \lt  1</m>,
-        <me>
-          \frac{d}{dx}[\arcsin(x)] = \frac{1}{\sqrt{1-x^2}}
-        </me>.
-      </p>
-    </assemblage>
-
-    <xi:include href="./activities/act-2-6-2.xml"/>
-
     <p>
-      While derivatives for other inverse trigonometric functions can be established similarly,
-      for now we limit ourselves to the arcsine and arctangent functions.
+      Finally, we recall that <m>2^{h(x)} = x</m>.
+      Substituting this into the denominator, we have now shown that
+      <me>
+        \frac{d}{dx}[\log_2(x)] = \frac{1}{x \ln(2)}
+      </me>.
+      In the next activity, we use the same reasoning for a logarithm with any base.
     </p>
 
-    <xi:include href="./activities/act-2-6-3.xml"/>
+    <xi:include href="./activities/act-2-6-2-wb.xml"/>
+
+    <p>
+      When <m>a = e</m>, the rule we found in <xref ref="act-2-6-2">Activity</xref> agrees with the rule we already know for the natural logarithm, since <m>\ln(e) = 1</m>.
+    </p>
+
+    <xi:include href="./activities/act-2-6-3-wb.xml"/>
   </subsection>
 
   <subsection>
@@ -504,8 +434,7 @@
     </p>
 
     <p>
-      The rules we derived for <m>\ln(x)</m>, <m>\arcsin(x)</m>,
-      and <m>\arctan(x)</m> are all examples of this general property of the derivative of an inverse function.
+      The rules we derived for <m>\ln(x)</m> and <m>\log_a(x)</m> are both examples of this general property of the derivative of an inverse function.
       For instance,
       with <m>g(x) = \ln(x)</m> and <m>f(x) = e^x</m>, it follows that
       <me>
@@ -527,10 +456,8 @@
 
         <li>
           <p>
-            For all real numbers <m>x</m> such that <m>-1 \lt x \lt 1</m>,
-            <m>\frac{d}{dx}[\arcsin(x)] = \frac{1}{\sqrt{1-x^2}}</m>.
-            In addition, for all real numbers <m>x</m>,
-            <m>\frac{d}{dx}[\arctan(x)] = \frac{1}{1+x^2}</m>.
+            For any positive constant <m>a \ne 1</m> and all positive real numbers <m>x</m>,
+            <m>\frac{d}{dx}[\log_a(x)] = \frac{1}{x \ln(a)}</m>.
           </p>
         </li>
 

@@ -26,25 +26,25 @@
 
   <cardsort>
     <match>
-      <premise order="1"><m>\small{f(x) = \sin(x) \cdot \cos(x) + e^x  \sqrt{x}}</m></premise>
+      <premise order="1"><m>\small{f(x) = 2^x \cdot x^3 + e^x  \sqrt{x}}</m></premise>
       <response>The sum of two products</response>
     </match>
     <match>
       <!-- Renders fine in Firefox on Windows and Linux -->
       <!-- Too wide in Firefox on Mac -->
-      <premise order="4"><m>\small{g(x) = (\sin(x) + \cos(x)) \cdot (e^x + \sqrt{x})}</m></premise>
+      <premise order="4"><m>\small{g(x) = (2^x + x^3) \cdot (e^x + \sqrt{x})}</m></premise>
       <response>The product of two sums</response>
     </match>
     <match>
-      <premise order="2"><m>h(x) = \dfrac{\sin(x) \cdot \cos(x)}{e^x \sqrt{x}}</m></premise>
+      <premise order="2"><m>h(x) = \dfrac{2^x \cdot x^3}{e^x \sqrt{x}}</m></premise>
       <response>The quotient of two products</response>
     </match>
     <match>
-      <premise order="5"><m>r(x) = \dfrac{\sin(x) + \cos(x)}{e^x - \sqrt{x}}</m></premise>
+      <premise order="5"><m>r(x) = \dfrac{2^x + x^3}{e^x - \sqrt{x}}</m></premise>
       <response>The quotient of a sum and a difference</response>
     </match>
     <match>
-      <premise order="3"><m>s(x) = \dfrac{\sin(x)}{e^x} + \dfrac{\cos(x)}{\sqrt{x}}</m></premise>
+      <premise order="3"><m>s(x) = \dfrac{2^x}{e^x} + \dfrac{x^3}{\sqrt{x}}</m></premise>
       <response>The sum of two quotients</response>
     </match>
     <match>
@@ -73,7 +73,7 @@
 <exercise component="proteus" label="proteus-short-answer-algebraic-difference" attachment="yes">
   <statement>
     <p>
-      Describe the algebraic differences between the two functions <m>f(x)=x^2 \sin x</m>  and <m>g(x)=x^2- \sin x</m>.
+      Describe the algebraic differences between the two functions <m>f(x)=x^2 \cdot 2^x</m>  and <m>g(x)=x^2 - 2^x</m>.
     </p>
   </statement>
   <response/>

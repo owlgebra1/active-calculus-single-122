@@ -134,7 +134,7 @@
 
     <figure xml:id="F-6-3-VelArea">
       <caption>At left, estimating a small amount of distance traveled, <m>v(t) \Delta t</m>, and at right, a small amount of area under the curve, <m>f(x) \Delta x</m>.</caption>
-      <image width="100%" source="images/6_3_VelArea"><description><p>At left, a plot of an oscillating positive velocity function <m>v(t)</m> on axes without scale (the function looks similar to <m>g(t) = \sin(t) + 2</m>), and a small rectangular vertical slice is shown with height <m>v(t)</m> and width <m>\Delta t</m>.</p>
+      <image width="100%" source="images/6_3_VelArea"><description><p>At left, a plot of an oscillating positive velocity function <m>v(t)</m> on axes without scale, and a small rectangular vertical slice is shown with height <m>v(t)</m> and width <m>\Delta t</m>.</p>
       <p>At right, a plot of a positive, increasing, concave up function <m>f(x)</m> along with a small rectangular vertical slice with height <m>f(x)</m> and width <m>\Delta x</m>.</p>
       </description></image>
     </figure>
@@ -210,7 +210,7 @@
       </p>
     </assemblage>
 
-    <xi:include href="./activities/act-6-3-1.xml"/>
+    <xi:include href="./activities/act-6-3-1-wb.xml"/>
   </subsection>
 
   <subsection>

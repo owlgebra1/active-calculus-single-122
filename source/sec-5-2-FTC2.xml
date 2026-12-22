@@ -158,20 +158,20 @@
       nor to the choice of <q><m>1</m></q>
       as the lower bound in the integral that defines the function <m>A</m>.
       For instance,
-      if we let <m>f(t) = \cos(t) - t</m> and set <m>A(x) = \int_2^x f(t) \, dt</m>,
+      if we let <m>f(t) = e^t - t</m> and set <m>A(x) = \int_2^x f(t) \, dt</m>,
       we can determine a formula for <m>A</m> by the First FTC. Specifically,
       <md>
-        <mrow>A(x) \amp=  \int_2^x (\cos(t) - t) \, dt</mrow>
-        <mrow>\amp=  \sin(t) - \frac{1}{2}t^2 \bigg\vert_2^x</mrow>
-        <mrow>\amp=  \sin(x) -  \frac{1}{2}x^2 - \left(\sin(2) - 2 \right)</mrow>
+        <mrow>A(x) \amp=  \int_2^x (e^t - t) \, dt</mrow>
+        <mrow>\amp=  e^t - \frac{1}{2}t^2 \bigg\vert_2^x</mrow>
+        <mrow>\amp=  e^x -  \frac{1}{2}x^2 - \left(e^2 - 2 \right)</mrow>
       </md>.
     </p>
 
     <p>
       Differentiating <m>A(x)</m>,
-      since <m>(\sin(2) - 2)</m> is constant, it follows that
+      since <m>(e^2 - 2)</m> is constant, it follows that
       <me>
-        A'(x) = \cos(x) - x
+        A'(x) = e^x - x
       </me>,
       and thus we see that <m>A'(x) = f(x)</m>,
       so <m>A</m> is an antiderivative of <m>f</m>.
@@ -352,7 +352,7 @@
       </solution>
     </example>
 
-    <xi:include href="./activities/act-5-2-2.xml"/>
+    <xi:include href="./activities/act-5-2-2-wb.xml"/>
   </subsection>
 
   <subsection>
@@ -366,11 +366,11 @@
       are nonetheless particularly simple to differentiate.
       For instance, if
       <me>
-        F(x) = \int_{\pi}^x \sin(t^2) \, dt
+        F(x) = \int_{4}^x e^{t^2} \, dt
       </me>,
       then by the Second FTC, we know immediately that
       <me>
-        F'(x) = \sin(x^2)
+        F'(x) = e^{x^2}
       </me>.
     </p>
 
@@ -429,7 +429,7 @@
       and any two of those antiderivatives differ only by a constant.
     </p>
 
-    <xi:include href="./activities/act-5-2-3.xml"/>
+    <xi:include href="./activities/act-5-2-3-wb.xml"/>
   </subsection>
 
   <subsection>
