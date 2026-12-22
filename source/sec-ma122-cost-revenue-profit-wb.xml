@@ -1,0 +1,9 @@
+<!-- Added for MA 122, University of South Carolina -->
+<section xmlns:xi="http://www.w3.org/2001/XInclude" xml:id="sec-ma122-cost-revenue-profit">
+  <title>Cost, revenue, and profit</title>
+    <xi:include href="./activities/act-ma122-biz-01.xml"/>
+    <xi:include href="./activities/act-ma122-biz-02.xml"/>
+    <xi:include href="./activities/act-ma122-biz-03.xml"/>
+    <xi:include href="./activities/act-ma122-biz-04.xml"/>
+    <xi:include href="./activities/act-ma122-biz-05.xml"/>
+</section>

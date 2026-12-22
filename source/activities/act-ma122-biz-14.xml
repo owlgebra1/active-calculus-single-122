@@ -1,0 +1,20 @@
+<!-- MA 122: cost, revenue, and profit practice, problem 14 -->
+<!-- Added for MA 122, University of South Carolina -->
+<worksheet label="ws-act-ma122-biz-14">
+    <activity xml:id="act-ma122-biz-14">
+      <title>Exponential marginal cost</title>
+      <introduction>
+          <p>A manufacturer has <m>\MC(q)=9+3e^{-q/20}</m> and <m>C(10)=200</m>.</p>
+      </introduction>
+      <task workspace="9cm" xml:id="act-ma122-biz-14-task-0">
+        <statement>
+          <p>Find the increase in cost from 10 to 30 units by evaluating a definite integral.</p>
+        </statement>
+      </task>
+      <task workspace="5cm" xml:id="act-ma122-biz-14-task-1">
+        <statement>
+          <p>Find the total cost <m>C(30)</m>.</p>
+        </statement>
+      </task>
+    </activity>
+</worksheet>

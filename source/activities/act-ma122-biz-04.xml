@@ -1,0 +1,41 @@
+<!-- MA 122: cost, revenue, and profit practice, problem 4 -->
+<!-- Added for MA 122, University of South Carolina -->
+<worksheet label="ws-act-ma122-biz-04">
+    <activity xml:id="act-ma122-biz-04">
+      <title>Quadratic revenue from a price-demand function</title>
+      <introduction>
+          <p>Suppose the selling price per unit depends on quantity: <me>p(q)=38-0.2q,\qquad C(q)=600+12q,\qquad 0\le q\le130</me>.</p>
+      </introduction>
+      <task workspace="7cm" xml:id="act-ma122-biz-04-task-0">
+        <statement>
+          <p>Use <m>R(q)=q\,p(q)</m> to find revenue. Write the profit function.</p>
+        </statement>
+      </task>
+      <task workspace="11.5cm" xml:id="act-ma122-biz-04-task-1">
+        <statement>
+          <p>Find both break-even quantities and the profit at 50 units.</p>
+        </statement>
+      </task>
+      <task workspace="0.5cm" xml:id="act-ma122-biz-04-task-2">
+        <statement>
+          <p>Use the grid to sketch <m>\pi(q)</m> on its domain. Label the vertical intercept, both break-even quantities, and the vertex.</p>
+          <image width="84%">
+            <description><p>Blank axes for graphing profit, with quantity from <m>0</m> to <m>130</m> on the horizontal axis and dollars from <m>-800</m> to <m>400</m> on the vertical axis.</p></description>
+            <latex-image>
+\begin{tikzpicture}
+\begin{axis}[blankgrid,height=3.0in,
+  xmin=0,xmax=130,ymin=-800,ymax=400,xtick={10,20,30,40,50,60,70,80,90,100,110,120,130},
+  ytick={-800,-600,-400,-200,0,200,400},ylabel={$\pi(q)$}]
+\end{axis}
+\end{tikzpicture}
+            </latex-image>
+          </image>
+        </statement>
+      </task>
+      <task workspace="6cm" xml:id="act-ma122-biz-04-task-3">
+        <statement>
+          <p>Use your graph or the vertex formula to find the maximum profit and the quantity that gives it.</p>
+        </statement>
+      </task>
+    </activity>
+</worksheet>

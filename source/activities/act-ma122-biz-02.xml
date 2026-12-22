@@ -1,0 +1,25 @@
+<!-- MA 122: cost, revenue, and profit practice, problem 2 -->
+<!-- Added for MA 122, University of South Carolina -->
+<worksheet label="ws-act-ma122-biz-02">
+    <activity xml:id="act-ma122-biz-02">
+      <title>Linear break-even and profit/loss</title>
+      <introduction>
+          <p>A business has <m>C(q)=150+5q</m> and <m>R(q)=11q</m>.</p>
+      </introduction>
+      <task workspace="4cm" xml:id="act-ma122-biz-02-task-0">
+        <statement>
+          <p>Identify the fixed cost, variable cost per unit, and selling price per unit.</p>
+        </statement>
+      </task>
+      <task workspace="6cm" xml:id="act-ma122-biz-02-task-1">
+        <statement>
+          <p>Find the profit function and break-even quantity.</p>
+        </statement>
+      </task>
+      <task workspace="7cm" xml:id="act-ma122-biz-02-task-2">
+        <statement>
+          <p>Find and interpret <m>\pi(10)</m> and <m>\pi(40)</m>. For which quantities is the profit positive?</p>
+        </statement>
+      </task>
+    </activity>
+</worksheet>

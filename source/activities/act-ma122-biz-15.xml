@@ -1,0 +1,25 @@
+<!-- MA 122: cost, revenue, and profit practice, problem 15 -->
+<!-- Added for MA 122, University of South Carolina -->
+<worksheet label="ws-act-ma122-biz-15">
+    <activity xml:id="act-ma122-biz-15">
+      <title>Rational marginal revenue and accumulated profit</title>
+      <introduction>
+          <p>For <m>0\le q\le50</m>, suppose <me>\MR(q)=30+\frac{120}{q+10},\qquad \MC(q)=20+\frac q5,\qquad R(0)=0,\quad C(0)=250</me>.</p>
+      </introduction>
+      <task workspace="8cm" xml:id="act-ma122-biz-15-task-0">
+        <statement>
+          <p>Find <m>R(40)</m> and <m>C(40)</m> by integrating the respective marginal functions.</p>
+        </statement>
+      </task>
+      <task workspace="3cm" xml:id="act-ma122-biz-15-task-1">
+        <statement>
+          <p>Find the total profit <m>\pi(40)</m>.</p>
+        </statement>
+      </task>
+      <task workspace="6cm" xml:id="act-ma122-biz-15-task-2">
+        <statement>
+          <p>Use a definite integral of <m>\MP(q)</m> to find the net change in profit from 10 to 40 units.</p>
+        </statement>
+      </task>
+    </activity>
+</worksheet>

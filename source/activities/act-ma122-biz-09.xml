@@ -1,0 +1,26 @@
+<!-- MA 122: cost, revenue, and profit practice, problem 9 -->
+<!-- Added for MA 122, University of South Carolina -->
+<worksheet label="ws-act-ma122-biz-09">
+    <activity xml:id="act-ma122-biz-09">
+      <title>A logarithmic revenue function</title>
+      <introduction>
+          <p>Recall that <m>\MC(q)=C'(q)</m>, <m>\MR(q)=R'(q)</m>, and <m>\MP(q)=\pi'(q)=\MR(q)-\MC(q)</m>, each measured in dollars per unit.</p>
+          <p>Suppose <m>R(q)=600\ln(1+q/10)</m> and <m>C(q)=80+12q</m>.</p>
+      </introduction>
+      <task workspace="6cm" xml:id="act-ma122-biz-09-task-0">
+        <statement>
+          <p>Find <m>\MC(q)</m>, <m>\MR(q)</m>, and <m>\MP(q)</m>.</p>
+        </statement>
+      </task>
+      <task workspace="4cm" xml:id="act-ma122-biz-09-task-1">
+        <statement>
+          <p>Evaluate all three marginal functions at <m>q=20</m>.</p>
+        </statement>
+      </task>
+      <task workspace="6.5cm" xml:id="act-ma122-biz-09-task-2">
+        <statement>
+          <p>Solve <m>\MR(q)=\MC(q)</m>; determine where profit is increasing and decreasing.</p>
+        </statement>
+      </task>
+    </activity>
+</worksheet>

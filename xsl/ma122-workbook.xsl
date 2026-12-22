@@ -31,7 +31,7 @@
 <xsl:template match="&PROJECT-LIKE;" mode="tcb-style">
     <xsl:text>enhanced,frame hidden,interior hidden, sharp corners,&#xa;</xsl:text>
     <xsl:text>boxrule=0pt,borderline west={3pt}{0pt}{ActiveBlue}, &#xa;</xsl:text>
-    <xsl:text>runintitlestyle, blockspacingstyle, after title={.\space}, &#xa;</xsl:text>
+    <xsl:text>runintitlestyle, blockspacingstyle, after title={\ifnum\spacefactor&gt;1000\else.\fi\space}, &#xa;</xsl:text>
     <xsl:text>colback=white,&#xa;</xsl:text>
     <xsl:text>coltitle=black,before upper app={\setparstyle},after={\clearpage}</xsl:text>
 </xsl:template>

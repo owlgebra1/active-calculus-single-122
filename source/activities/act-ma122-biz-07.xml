@@ -1,0 +1,37 @@
+<!-- MA 122: cost, revenue, and profit practice, problem 7 -->
+<!-- Added for MA 122, University of South Carolina -->
+<worksheet label="ws-act-ma122-biz-07">
+    <activity xml:id="act-ma122-biz-07">
+      <title>Marginal revenue versus marginal cost</title>
+      <introduction>
+          <p>Recall that <m>\MC(q)=C'(q)</m>, <m>\MR(q)=R'(q)</m>, and <m>\MP(q)=\pi'(q)=\MR(q)-\MC(q)</m>, each measured in dollars per unit.</p>
+          <p>Suppose <m>C(q)=80+6q</m> and <m>R(q)=24q-0.3q^2</m>, for <m>0\le q\le80</m>.</p>
+      </introduction>
+      <task workspace="3cm" xml:id="act-ma122-biz-07-task-0">
+        <statement>
+          <p>Find <m>\MC(q)</m>, <m>\MR(q)</m>, and <m>\MP(q)</m>.</p>
+        </statement>
+      </task>
+      <task workspace="1cm" xml:id="act-ma122-biz-07-task-1">
+        <statement>
+          <p>Sketch <m>\MC(q)</m> and <m>\MR(q)</m> on the same axes below. Label and interpret their intersection, and identify where <m>\MR(q)&gt;\MC(q)</m>.</p>
+          <image width="84%">
+            <description><p>Blank axes for graphing marginal cost and marginal revenue, with quantity from <m>0</m> to <m>80</m> on the horizontal axis and dollars per unit from <m>-30</m> to <m>30</m> on the vertical axis.</p></description>
+            <latex-image>
+\begin{tikzpicture}
+\begin{axis}[blankgrid,height=3.0in,
+  xmin=0,xmax=80,ymin=-30,ymax=30,xtick={10,20,30,40,50,60,70,80},
+  ytick={-30,-20,-10,0,10,20,30},ylabel={Dollars per unit}]
+\end{axis}
+\end{tikzpicture}
+            </latex-image>
+          </image>
+        </statement>
+      </task>
+      <task workspace="3.8cm" xml:id="act-ma122-biz-07-task-2">
+        <statement>
+          <p>Use the signs of marginal profit to determine the profit-maximizing quantity. Compute the maximum profit.</p>
+        </statement>
+      </task>
+    </activity>
+</worksheet>

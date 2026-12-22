@@ -19,9 +19,37 @@
 		\newcommand{\dollar}{\$}
 		\DeclareMathOperator{\erf}{erf}
 
+		\newcommand{\MC}{\mathrm{MC}}
+		\newcommand{\MR}{\mathrm{MR}}
+		\newcommand{\MP}{\mathrm{MP}}
+
                 % This macro should only be used in ancillary production!
                 \raggedbottom
   </macros>
+  <latex-image-preamble>
+    \usepackage{pgfplots}
+    \pgfplotsset{compat=1.18}
+    \definecolor{ActiveBlue}{cmyk}{1, 0.5, 0, 0.35}
+    \definecolor{graphgrid}{RGB}{217,221,224}
+    \pgfplotsset{
+      worksheet/.style={
+        axis lines=left, axis line style={black!80},
+        width=14cm,height=2.3in,
+        grid=major, major grid style={graphgrid},
+        tick label style={font=\small},
+        label style={font=\small},
+        xlabel={Quantity, $q$}, ylabel={Dollars},
+        legend style={font=\small,draw=none,fill=white,legend cell align=left},
+        samples=101, scaled ticks=false,
+        /pgf/number format/1000 sep={,}
+      },
+      blankgrid/.style={worksheet, axis lines=middle,
+        axis line style={black!85}, grid=both,
+        minor grid style={graphgrid!65}, minor tick num=1,
+        enlargelimits=false, xlabel style={at={(axis description cs:1,0)},anchor=north east},
+        ylabel style={at={(axis description cs:0,1)},anchor=south west}}
+    }
+  </latex-image-preamble>
   <cross-references text="type-global"/>
   <rename element="exploration" xml:lang="en-US">Preview Activity</rename>
   <rename element="objectives" xml:lang="en-US">Motivating Questions</rename>
@@ -51,7 +79,8 @@
         <p>
           The workbook is adapted from the two-volume Activities Workbook for <pubtitle>Active Calculus Single Variable</pubtitle>, 2nd Edition, by Matthew Boelkins and contributing authors.
           For this course, some sections have been omitted or moved,
-          and problems that involve trigonometric functions have been replaced.
+          and problems that involve trigonometric functions have been replaced,
+          and activities on cost, revenue, and profit have been added.
           Because of these changes, section and activity numbers in this workbook may differ from those in the textbook.
         </p>
 
@@ -61,10 +90,10 @@
       </preface>
     </frontmatter>
 
-    <xi:include href="./chap-1-wb.xml"/>
-    <xi:include href="./chap-2-wb.xml"/>
-    <xi:include href="./chap-3-wb.xml"/>
-    <xi:include href="./chap-4-wb.xml"/>
+    <xi:include href="./chap-1-ma122-wb.xml"/>
+    <xi:include href="./chap-2-ma122-wb.xml"/>
+    <xi:include href="./chap-3-ma122-wb.xml"/>
+    <xi:include href="./chap-4-ma122-wb.xml"/>
     <xi:include href="./chap-5-ma122-wb.xml"/>
 
     <backmatter>

@@ -1,0 +1,25 @@
+<!-- MA 122: cost, revenue, and profit practice, problem 5 -->
+<!-- Added for MA 122, University of South Carolina -->
+<worksheet label="ws-act-ma122-biz-05">
+    <activity xml:id="act-ma122-biz-05">
+      <title>A cubic cost function</title>
+      <introduction>
+          <p>A small factory's cost and revenue are modeled by <me>C(q)=80+6q-0.3q^2+0.01q^3,\qquad R(q)=12q,\qquad 0\le q\le50</me>.</p>
+      </introduction>
+      <task workspace="5cm" xml:id="act-ma122-biz-05-task-0">
+        <statement>
+          <p>Find the profit function and compute <m>\pi(20)</m> and <m>\pi(50)</m>.</p>
+        </statement>
+      </task>
+      <task workspace="7cm" xml:id="act-ma122-biz-05-task-1">
+        <statement>
+          <p>Verify that <m>q=10</m> is a break-even quantity. Find the other break-even quantity in the stated domain. You may factor the cubic or use a graphing calculator.</p>
+        </statement>
+      </task>
+      <task workspace="4cm" xml:id="act-ma122-biz-05-task-2">
+        <statement>
+          <p>Determine the intervals of profit and loss on the stated domain.</p>
+        </statement>
+      </task>
+    </activity>
+</worksheet>

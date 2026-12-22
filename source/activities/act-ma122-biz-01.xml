@@ -1,0 +1,27 @@
+<!-- MA 122: cost, revenue, and profit practice, problem 1 -->
+<!-- Added for MA 122, University of South Carolina -->
+<worksheet label="ws-act-ma122-biz-01">
+    <activity xml:id="act-ma122-biz-01">
+      <title>Linear functions from a business description</title>
+      <introduction>
+          <p>Throughout this section, <m>q\ge 0</m> denotes the quantity produced and sold; assume all units produced are sold. Treat <m>q</m> as continuous when graphing, and interpret whole units when appropriate. Show your calculations and use dollars for monetary quantities.</p>
+          <p>The profit function and the break-even condition are <me>\pi(q)=R(q)-C(q),\qquad \text{break-even: } R(q)=C(q)\quad\Longleftrightarrow\quad\pi(q)=0</me>.</p>
+          <p>A bakery pays $240 in fixed costs, spends $8 per box of pastries, and sells each box for $20.</p>
+      </introduction>
+      <task workspace="4.5cm" xml:id="act-ma122-biz-01-task-0">
+        <statement>
+          <p>Write the cost function <m>C(q)</m>, revenue function <m>R(q)</m>, and profit function <m>\pi(q)</m>.</p>
+        </statement>
+      </task>
+      <task workspace="4cm" xml:id="act-ma122-biz-01-task-1">
+        <statement>
+          <p>Find the break-even quantity and the corresponding revenue.</p>
+        </statement>
+      </task>
+      <task workspace="4cm" xml:id="act-ma122-biz-01-task-2">
+        <statement>
+          <p>Find the cost, revenue, and profit when the bakery sells 35 boxes.</p>
+        </statement>
+      </task>
+    </activity>
+</worksheet>

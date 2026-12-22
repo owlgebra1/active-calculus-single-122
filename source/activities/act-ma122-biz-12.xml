@@ -1,0 +1,41 @@
+<!-- MA 122: cost, revenue, and profit practice, problem 12 -->
+<!-- Added for MA 122, University of South Carolina -->
+<worksheet label="ws-act-ma122-biz-12">
+    <activity xml:id="act-ma122-biz-12">
+      <title>Accumulated revenue and area under a curve</title>
+      <introduction>
+          <p>A seller has marginal revenue <m>\MR(q)=48-0.4q</m> for <m>0\le q\le120</m>, with <m>R(0)=0</m>.</p>
+      </introduction>
+      <task workspace="4cm" xml:id="act-ma122-biz-12-task-0">
+        <statement>
+          <p>Find <m>R(40)</m> by integration.</p>
+        </statement>
+      </task>
+      <task workspace="4.5cm" xml:id="act-ma122-biz-12-task-1">
+        <statement>
+          <p>Find the net revenue gained by increasing sales from 40 to 70 units. Explain what the shaded region in the graph represents.</p>
+          <image width="78%">
+            <description><p>The graph of the decreasing line <m>\MR(q)</m> for <m>0 \le q \le 120</m>.  The region between the line and the horizontal axis from <m>q=40</m> to <m>q=70</m> is shaded.</p></description>
+            <latex-image>
+\begin{tikzpicture}
+\begin{axis}[worksheet,height=2.6in,xmin=0,xmax=120,ymin=0,ymax=52,
+  xtick={0,20,40,70,100,120},ytick={0,10,20,30,40,50},
+  ylabel={Dollars per unit}]
+  \addplot[draw=none,fill=ActiveBlue!20,domain=40:70]{48-0.4*x}\closedcycle;
+  \addplot[very thick,black,domain=0:120]{48-0.4*x};
+  \addplot[black!65,dashed] coordinates {(40,0)(40,32)};
+  \addplot[black!65,dashed] coordinates {(70,0)(70,20)};
+  \node[above right,font=\small] at (axis cs:50,31) {$\MR(q)$};
+\end{axis}
+\end{tikzpicture}
+            </latex-image>
+          </image>
+        </statement>
+      </task>
+      <task workspace="2.5cm" xml:id="act-ma122-biz-12-task-2">
+        <statement>
+          <p>Find <m>R(70)</m>.</p>
+        </statement>
+      </task>
+    </activity>
+</worksheet>

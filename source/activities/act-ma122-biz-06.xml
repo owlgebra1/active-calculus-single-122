@@ -1,0 +1,27 @@
+<!-- MA 122: cost, revenue, and profit practice, problem 6 -->
+<!-- Added for MA 122, University of South Carolina -->
+<worksheet label="ws-act-ma122-biz-06">
+    <activity xml:id="act-ma122-biz-06">
+      <title>Marginal functions and exact changes</title>
+      <introduction>
+          <p>The marginal cost, marginal revenue, and marginal profit functions are the derivatives <me>\MC(q)=C'(q),\qquad \MR(q)=R'(q),\qquad \MP(q)=\pi'(q)=\MR(q)-\MC(q)</me>.</p>
+          <p>A marginal value at <m>q</m> estimates the dollar change associated with one additional unit. Give marginal values in dollars per unit and round numerical answers to the nearest cent when appropriate.</p>
+          <p>Let <m>C(q)=120+8q+0.02q^2</m> and <m>R(q)=15q</m>.</p>
+      </introduction>
+      <task workspace="4.5cm" xml:id="act-ma122-biz-06-task-0">
+        <statement>
+          <p>Find <m>\pi(q)</m>, <m>\MC(q)</m>, <m>\MR(q)</m>, and <m>\MP(q)</m>.</p>
+        </statement>
+      </task>
+      <task workspace="5.5cm" xml:id="act-ma122-biz-06-task-1">
+        <statement>
+          <p>Evaluate the three marginal functions at <m>q=50</m> and interpret each value.</p>
+        </statement>
+      </task>
+      <task workspace="4.5cm" xml:id="act-ma122-biz-06-task-2">
+        <statement>
+          <p>Use <m>\MP(50)</m> to estimate the additional profit from the 51st unit. Compute the exact change <m>\pi(51)-\pi(50)</m> and compare.</p>
+        </statement>
+      </task>
+    </activity>
+</worksheet>

@@ -1,0 +1,28 @@
+<!-- MA 122: cost, revenue, and profit practice, problem 11 -->
+<!-- Added for MA 122, University of South Carolina -->
+<worksheet label="ws-act-ma122-biz-11">
+    <activity xml:id="act-ma122-biz-11">
+      <title>Accumulated cost with fixed costs</title>
+      <introduction>
+          <p>Marginal functions can be integrated to find accumulated change:
+<me>\begin{aligned} C(b)-C(a)&amp;=\int_a^b \MC(q)\,dq, &amp; R(b)-R(a)&amp;=\int_a^b \MR(q)\,dq,\\[3pt] \pi(b)-\pi(a)&amp;=\int_a^b \MP(q)\,dq, &amp; \MP(q)&amp;=\MR(q)-\MC(q). \end{aligned}</me></p>
+          <p>A definite integral gives the <em>net change</em>. Add the starting value to find the total cost, revenue, or profit at the ending quantity. Give exact answers when possible and round dollar amounts to the nearest cent when needed.</p>
+          <p>A shop has marginal cost <m>\MC(q)=12+0.08q</m> and fixed cost <m>C(0)=400</m>.</p>
+      </introduction>
+      <task workspace="5cm" xml:id="act-ma122-biz-11-task-0">
+        <statement>
+          <p>Write and evaluate a definite integral for the additional cost of producing the first 50 units.</p>
+        </statement>
+      </task>
+      <task workspace="3cm" xml:id="act-ma122-biz-11-task-1">
+        <statement>
+          <p>Find the total cost <m>C(50)</m>.</p>
+        </statement>
+      </task>
+      <task workspace="5cm" xml:id="act-ma122-biz-11-task-2">
+        <statement>
+          <p>Find the additional cost of increasing production from 50 to 80 units.</p>
+        </statement>
+      </task>
+    </activity>
+</worksheet>

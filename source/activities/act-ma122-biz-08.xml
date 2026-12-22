@@ -1,0 +1,39 @@
+<!-- MA 122: cost, revenue, and profit practice, problem 8 -->
+<!-- Added for MA 122, University of South Carolina -->
+<worksheet label="ws-act-ma122-biz-08">
+    <activity xml:id="act-ma122-biz-08">
+      <title>An exponential cost function</title>
+      <introduction>
+          <p>Recall that <m>\MC(q)=C'(q)</m>, <m>\MR(q)=R'(q)</m>, and <m>\MP(q)=\pi'(q)=\MR(q)-\MC(q)</m>, each measured in dollars per unit.</p>
+          <p>A producer has <me>C(q)=200+6q+40\bigl(e^{q/20}-1\bigr),\qquad R(q)=18q</me>.</p>
+      </introduction>
+      <task workspace="4cm" xml:id="act-ma122-biz-08-task-0">
+        <statement>
+          <p>Find all three marginal functions.</p>
+        </statement>
+      </task>
+      <task workspace="3cm" xml:id="act-ma122-biz-08-task-1">
+        <statement>
+          <p>Evaluate <m>\MP(20)</m> and <m>\MP(40)</m>. Interpret the signs.</p>
+        </statement>
+      </task>
+      <task workspace="3.2cm" xml:id="act-ma122-biz-08-task-2">
+        <statement>
+          <p>Solve <m>\MP(q)=0</m> exactly and approximately. Use the graph to explain why the marginal-profit sign changes at that quantity.</p>
+          <image width="70%">
+            <description><p>The graphs of the constant function <m>\MR(q)</m> and the increasing function <m>\MC(q)</m> for <m>0 \le q \le 55</m>.  The graphs cross once.</p></description>
+            <latex-image>
+\begin{tikzpicture}
+\begin{axis}[worksheet,xmin=0,xmax=55,ymin=0,ymax=40,
+ xtick={0,10,20,30,40,50},ytick={0,10,20,30,40},
+ ylabel={Dollars per unit},legend pos=north west]
+ \addplot[very thick,black,domain=0:55]{18};\addlegendentry{$\MR(q)$}
+ \addplot[very thick,ActiveBlue,dashed,domain=0:55]{6+2*exp(x/20)};\addlegendentry{$\MC(q)$}
+\end{axis}
+\end{tikzpicture}
+            </latex-image>
+          </image>
+        </statement>
+      </task>
+    </activity>
+</worksheet>

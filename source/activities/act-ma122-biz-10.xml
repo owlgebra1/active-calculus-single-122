@@ -1,0 +1,26 @@
+<!-- MA 122: cost, revenue, and profit practice, problem 10 -->
+<!-- Added for MA 122, University of South Carolina -->
+<worksheet label="ws-act-ma122-biz-10">
+    <activity xml:id="act-ma122-biz-10">
+      <title>A rational revenue function</title>
+      <introduction>
+          <p>Recall that <m>\MC(q)=C'(q)</m>, <m>\MR(q)=R'(q)</m>, and <m>\MP(q)=\pi'(q)=\MR(q)-\MC(q)</m>, each measured in dollars per unit.</p>
+          <p>A company has <m>R(q)=\dfrac{200q}{q+10}</m> and <m>C(q)=10+2q</m>.</p>
+      </introduction>
+      <task workspace="6cm" xml:id="act-ma122-biz-10-task-0">
+        <statement>
+          <p>Find <m>\MC(q)</m>, <m>\MR(q)</m>, and <m>\MP(q)</m>.</p>
+        </statement>
+      </task>
+      <task workspace="4.5cm" xml:id="act-ma122-biz-10-task-1">
+        <statement>
+          <p>Estimate the additional revenue and profit from selling the 11th unit.</p>
+        </statement>
+      </task>
+      <task workspace="6cm" xml:id="act-ma122-biz-10-task-2">
+        <statement>
+          <p>Compute the exact revenue and profit changes from <m>q=10</m> to <m>q=11</m>. Compare with your estimates.</p>
+        </statement>
+      </task>
+    </activity>
+</worksheet>

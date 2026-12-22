@@ -1,0 +1,37 @@
+<!-- MA 122: cost, revenue, and profit practice, problem 3 -->
+<!-- Added for MA 122, University of South Carolina -->
+<worksheet label="ws-act-ma122-biz-03">
+    <activity xml:id="act-ma122-biz-03">
+      <title>Quadratic cost and two break-even points</title>
+      <introduction>
+          <p>A manufacturer has <m>C(q)=400+4q+0.04q^2</m> and <m>R(q)=14q</m> for <m>0\le q\le250</m>.</p>
+      </introduction>
+      <task workspace="5.5cm" xml:id="act-ma122-biz-03-task-0">
+        <statement>
+          <p>Find the profit function. Solve <m>\pi(q)=0</m> algebraically.</p>
+        </statement>
+      </task>
+      <task workspace="0.5cm" xml:id="act-ma122-biz-03-task-1">
+        <statement>
+          <p>Mark both break-even points on the cost/revenue graph below.</p>
+          <image width="78%">
+            <description><p>The graphs of the line <m>R(q)</m> and the parabola <m>C(q)</m> for <m>0 \le q \le 250</m>, with quantity on the horizontal axis and dollars on the vertical axis.  The graphs cross twice.</p></description>
+            <latex-image>
+\begin{tikzpicture}
+\begin{axis}[worksheet,xmin=0,xmax=250,ymin=0,ymax=4200,
+  xtick={0,50,100,150,200,250},ytick={0,1000,2000,3000,4000},legend pos=north west]
+  \addplot[very thick,black,domain=0:250]{14*x};\addlegendentry{$R(q)$}
+  \addplot[very thick,ActiveBlue,dashed,domain=0:250]{400+4*x+0.04*x^2};\addlegendentry{$C(q)$}
+\end{axis}
+\end{tikzpicture}
+            </latex-image>
+          </image>
+        </statement>
+      </task>
+      <task workspace="5cm" xml:id="act-ma122-biz-03-task-2">
+        <statement>
+          <p>Determine where the company makes a profit and find <m>\pi(100)</m>.</p>
+        </statement>
+      </task>
+    </activity>
+</worksheet>

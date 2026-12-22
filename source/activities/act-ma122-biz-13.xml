@@ -1,0 +1,42 @@
+<!-- MA 122: cost, revenue, and profit practice, problem 13 -->
+<!-- Added for MA 122, University of South Carolina -->
+<worksheet label="ws-act-ma122-biz-13">
+    <activity xml:id="act-ma122-biz-13">
+      <title>Signed area and net profit</title>
+      <introduction>
+          <p>Suppose <me>\MC(q)=15+\frac q4,\qquad \MR(q)=55-\frac{3q}4,\qquad C(0)=300,\quad R(0)=0,\quad 0\le q\le60</me>.</p>
+      </introduction>
+      <task workspace="1.5cm" xml:id="act-ma122-biz-13-task-0">
+        <statement>
+          <p>Find <m>\MP(q)</m>.</p>
+        </statement>
+      </task>
+      <task workspace="0.5cm" xml:id="act-ma122-biz-13-task-1">
+        <statement>
+          <p>Sketch <m>\MP(q)</m> on <m>20\le q\le60</m> below. Shade the regions between the curve and the quantity axis; label each region as positive or negative.</p>
+          <image width="80%">
+            <description><p>Blank axes for graphing marginal profit, with quantity from <m>20</m> to <m>60</m> on the horizontal axis and dollars per unit from <m>-25</m> to <m>25</m> on the vertical axis.</p></description>
+            <latex-image>
+\begin{tikzpicture}
+\begin{axis}[blankgrid,height=2.5in,
+ xmin=20,xmax=60,ymin=-25,ymax=25,xtick={20,25,30,35,40,45,50,55,60},
+ ytick={-20,-10,0,10,20},ylabel={$\MP(q)$},clip=false]
+  \node[font=\small,anchor=north west,inner sep=2pt] at (axis cs:20,0) {20};
+\end{axis}
+\end{tikzpicture}
+            </latex-image>
+          </image>
+        </statement>
+      </task>
+      <task workspace="4cm" xml:id="act-ma122-biz-13-task-2">
+        <statement>
+          <p>Find the net change in profit from 20 to 60 units by integration. Explain how the signed areas contribute.</p>
+        </statement>
+      </task>
+      <task workspace="3.5cm" xml:id="act-ma122-biz-13-task-3">
+        <statement>
+          <p>Find <m>\pi(40)</m> and the quantity that maximizes profit on <m>[0,60]</m>.</p>
+        </statement>
+      </task>
+    </activity>
+</worksheet>
