@@ -42,7 +42,7 @@
       <preface>
         <p>
           This workbook is for MA 122 at the University of South Carolina.
-          It collects the Preview Activities and Activities for the course in one volume, covering Chapters 1<ndash/>6,
+          It collects the Preview Activities and Activities for the course in one volume, covering Chapters 1<ndash/>5,
           and provides space for students to write and organize their work.
           Each Preview Activity and Activity starts on a new page.
           A quick reference guide for the TI-84 calculator is in <xref ref="app-ti84" text="type-global"/>.
@@ -50,7 +50,7 @@
 
         <p>
           The workbook is adapted from the two-volume Activities Workbook for <pubtitle>Active Calculus Single Variable</pubtitle>, 2nd Edition, by Matthew Boelkins and contributing authors.
-          For this course, some sections have been omitted,
+          For this course, some sections have been omitted or moved,
           and problems that involve trigonometric functions have been replaced.
           Because of these changes, section and activity numbers in this workbook may differ from those in the textbook.
         </p>
@@ -65,8 +65,7 @@
     <xi:include href="./chap-2-wb.xml"/>
     <xi:include href="./chap-3-wb.xml"/>
     <xi:include href="./chap-4-wb.xml"/>
-    <xi:include href="./chap-5-wb.xml"/>
-    <xi:include href="./chap-6-wb.xml"/>
+    <xi:include href="./chap-5-ma122-wb.xml"/>
 
     <backmatter>
       <xi:include href="./app-ti84-quick-reference.xml"/>

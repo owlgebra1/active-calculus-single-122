@@ -86,7 +86,7 @@
       publication="publication-workbook-58.ptx"
       latex-engine="xelatex"
       xsl="acs-activity-workbook.xsl" />
-    <!-- MA 122 (University of South Carolina) workbook: chapters 1-6 in one volume -->
+    <!-- MA 122 (University of South Carolina) workbook: chapters 1-5 in one volume -->
     <target
       name="ma122-workbook"
       format="pdf"
